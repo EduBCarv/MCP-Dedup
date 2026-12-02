@@ -478,6 +478,3 @@ There is no `UNIQUE` constraint on `(run_id, request_no)`, on purpose.
   experiment gives close but not identical values. The C-atraso delay draw is
   seeded; with the sequential client and strict round-robin, the same run should
   repeat the same decisions.
-
----
-
