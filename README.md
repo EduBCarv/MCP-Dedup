@@ -1,11 +1,5 @@
 # Preliminary experiment: duplicate charges with stateless MCP replicas
 
-[English](#english) | [Portugu√™s](#portugu√™s)
-
-<a id="english"></a>
-
-## English
-
 This experiment reproduces, with no solution in place, the problem the thesis
 addresses. In the 2026-07-28 revision of the MCP specification there is no
 session: when the response to a `tools/call` is lost, the client has to repeat
