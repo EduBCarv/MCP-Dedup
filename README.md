@@ -303,6 +303,11 @@ The SDK's DNS rebinding protection is turned off: behind nginx and Toxiproxy the
 `Host` header is not `localhost`, and the SDK documentation says to turn it off
 when there is a proxy in front.
 
+> **Warning:** do not copy `enable_dns_rebinding_protection=False` into a server
+> that runs locally or without a proxy that controls the `Host` header. It is
+> only acceptable here because the replicas sit behind nginx on a Docker network
+> and publish no ports on the host. Anywhere else, keep the protection on.
+
 #### Experiment client (the thesis test client)
 
 `client/ensaio.py` runs one repetition. For each logical request
@@ -461,6 +466,9 @@ There is no `UNIQUE` constraint on `(run_id, request_no)`, on purpose.
   another balancing algorithm, the "other replica" percentages and the effect of
   the per-replica cache would differ. With N replicas and a random balancer, the
   chance of a retry landing on the same replica would be about 1/N.
+- **It only covers retries of one request.** Two agents, or two separate calls,
+  that independently decide to perform the same action are a different problem and
+  are not tested here.
 - **There are no concurrent requests.** Two attempts of the same request are
   never in flight at the same time. The check-then-insert race is not tested
   either.
@@ -780,6 +788,11 @@ A proteção contra DNS rebinding do SDK está desligada: atrás do nginx e do
 Toxiproxy o cabeçalho `Host` não é `localhost`, e a documentação do SDK indica
 desligá-la quando há um proxy à frente.
 
+> **Aviso:** não copiar `enable_dns_rebinding_protection=False` para um servidor
+> que corra localmente ou sem um proxy que controle o cabeçalho `Host`. Aqui só é
+> aceitável porque as réplicas estão atrás do nginx, numa rede Docker, e não
+> publicam portas no anfitrião. Nos outros casos, manter a proteção ligada.
+
 #### Cliente de ensaio (cliente de teste da dissertação)
 
 `client/ensaio.py` corre uma repetição. Para cada pedido lógico
@@ -930,6 +943,9 @@ Não há restrição `UNIQUE` em `(run_id, request_no)`, de propósito.
   da cache por réplica seriam diferentes. Com N réplicas e um balanceador
   aleatório, a probabilidade de a repetição cair na mesma réplica seria cerca de
   1/N.
+- **Só cobre repetições de um mesmo pedido.** Dois agentes, ou duas chamadas
+  separadas, que decidem de forma independente fazer a mesma ação são um problema
+  diferente, que não é testado aqui.
 - **Não há pedidos concorrentes.** Duas tentativas do mesmo pedido nunca estão em
   curso ao mesmo tempo. Também não se testa a corrida de verificar e depois
   inserir.
