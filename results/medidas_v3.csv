@@ -1,0 +1,10 @@
+condicao,repeticoes,pedidos,tentativas,linhas,linhas_a_mais,pedidos_duplicados,pct_pedidos_duplicados,dup_ic95_inf,dup_ic95_sup,pedidos_sem_efeito,pct_pedidos_sem_efeito,sem_ic95_inf,sem_ic95_sup,pedidos_dup_com_ok,pedidos_falha_com_efeito,acertos_dedup,operacoes_incertas,segundas_tentativas,segundas_apanhadas,pct_segundas_apanhadas,timeouts,cortes_antes,cortes_depois,pct_cortes_antes,pct_cortes_depois,chegadas_server_a,chegadas_server_b,chegadas_server_c
+C-controlo,30,600,600,600,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,0,0,,,0,,,0,0,0,0.0,0.0,300,300,0
+C-atraso,30,600,852,852,252,191,31.83,28.67,35.17,0,0.0,0.0,0.0,176,15,,,191,,,267,0,0,0.0,0.0,425,427,0
+C-rede,30,600,841,841,241,184,30.67,27.0,34.5,0,0.0,0.0,0.0,172,12,,,184,,,0,0,253,0.0,30.08,420,421,0
+C-atraso-cache,30,600,858,792,192,192,32.0,28.0,36.5,0,0.0,0.0,0.0,192,0,66,0,192,0,0.0,258,0,0,0.0,0.0,425,433,0
+C-atraso-partilhado,30,600,793,600,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,0,0,193,0,193,193,100.0,193,0,0,0.0,0.0,396,397,0
+C-cache-2r-aleatorio,30,600,824,701,101,101,16.83,13.83,20.0,0,0.0,0.0,0.0,101,0,123,0,190,89,46.8,224,0,0,0.0,0.0,421,403,0
+C-cache-3r-aleatorio,30,600,848,747,147,134,22.33,19.67,25.17,0,0.0,0.0,0.0,133,1,101,0,200,66,33.0,249,0,0,0.0,0.0,282,297,269
+C-mista-1t,30,600,600,498,0,0,0.0,0.0,0.0,102,17.0,14.17,20.0,0,93,,,0,,,0,102,93,17.0,15.5,253,245,0
+C-mista-3t,30,600,817,706,109,98,16.33,13.33,19.5,3,0.5,0.0,1.0,91,14,,,166,,,0,111,123,13.59,15.06,353,353,0

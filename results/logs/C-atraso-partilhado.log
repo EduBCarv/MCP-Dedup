@@ -1,0 +1,883 @@
+ Container ensaio-mcp-client-run-e4a8c5a83731 Creating 
+ Container ensaio-mcp-client-run-e4a8c5a83731 Created 
+2026-12-26 17:59:21,817 C-atraso-partilhado-01 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.024 s) [charge_id=3086 replica=server-b]
+2026-12-26 17:59:21,822 C-atraso-partilhado-01 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.005 s) [charge_id=3087 replica=server-a]
+2026-12-26 17:59:21,825 C-atraso-partilhado-01 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3088 replica=server-b]
+2026-12-26 17:59:23,832 C-atraso-partilhado-01 pedido 4 tentativa 1/3 jsonrpc_id=5 -> timeout (2.007 s)
+2026-12-26 17:59:23,839 C-atraso-partilhado-01 pedido 4 tentativa 2/3 jsonrpc_id=6 -> ok (0.007 s) [charge_id=3089 replica=server-a]
+2026-12-26 17:59:25,841 C-atraso-partilhado-01 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.002 s)
+2026-12-26 17:59:25,845 C-atraso-partilhado-01 pedido 5 tentativa 2/3 jsonrpc_id=8 -> ok (0.003 s) [charge_id=3090 replica=server-a]
+2026-12-26 17:59:25,848 C-atraso-partilhado-01 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=3091 replica=server-a]
+2026-12-26 17:59:25,851 C-atraso-partilhado-01 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.003 s) [charge_id=3092 replica=server-b]
+2026-12-26 17:59:25,854 C-atraso-partilhado-01 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.003 s) [charge_id=3093 replica=server-a]
+2026-12-26 17:59:25,857 C-atraso-partilhado-01 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=3094 replica=server-b]
+2026-12-26 17:59:25,859 C-atraso-partilhado-01 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=3095 replica=server-a]
+2026-12-26 17:59:25,862 C-atraso-partilhado-01 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.002 s) [charge_id=3096 replica=server-b]
+2026-12-26 17:59:25,864 C-atraso-partilhado-01 pedido 12 tentativa 1/3 jsonrpc_id=15 -> ok (0.002 s) [charge_id=3097 replica=server-a]
+2026-12-26 17:59:25,867 C-atraso-partilhado-01 pedido 13 tentativa 1/3 jsonrpc_id=16 -> ok (0.002 s) [charge_id=3098 replica=server-b]
+2026-12-26 17:59:27,870 C-atraso-partilhado-01 pedido 14 tentativa 1/3 jsonrpc_id=17 -> timeout (2.004 s)
+2026-12-26 17:59:27,877 C-atraso-partilhado-01 pedido 14 tentativa 2/3 jsonrpc_id=18 -> ok (0.007 s) [charge_id=3099 replica=server-a]
+2026-12-26 17:59:27,884 C-atraso-partilhado-01 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.007 s) [charge_id=3100 replica=server-a]
+2026-12-26 17:59:27,890 C-atraso-partilhado-01 pedido 16 tentativa 1/3 jsonrpc_id=20 -> ok (0.007 s) [charge_id=3101 replica=server-b]
+2026-12-26 17:59:27,895 C-atraso-partilhado-01 pedido 17 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=3102 replica=server-a]
+2026-12-26 17:59:27,899 C-atraso-partilhado-01 pedido 18 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=3103 replica=server-b]
+2026-12-26 17:59:29,904 C-atraso-partilhado-01 pedido 19 tentativa 1/3 jsonrpc_id=23 -> timeout (2.005 s)
+2026-12-26 17:59:29,913 C-atraso-partilhado-01 pedido 19 tentativa 2/3 jsonrpc_id=24 -> ok (0.009 s) [charge_id=3104 replica=server-a]
+2026-12-26 17:59:31,917 C-atraso-partilhado-01 pedido 20 tentativa 1/3 jsonrpc_id=25 -> timeout (2.004 s)
+2026-12-26 17:59:31,929 C-atraso-partilhado-01 pedido 20 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=3105 replica=server-a]
+2026-12-26 17:59:31,931 C-atraso-partilhado-01: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-dccd90eb33e8 Creating 
+ Container ensaio-mcp-client-run-dccd90eb33e8 Created 
+2026-12-26 17:59:34,774 C-atraso-partilhado-02 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.015 s)
+2026-12-26 17:59:34,824 C-atraso-partilhado-02 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.050 s) [charge_id=3106 replica=server-b]
+2026-12-26 17:59:34,829 C-atraso-partilhado-02 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.005 s) [charge_id=3107 replica=server-b]
+2026-12-26 17:59:36,839 C-atraso-partilhado-02 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.009 s)
+2026-12-26 17:59:36,851 C-atraso-partilhado-02 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.012 s) [charge_id=3108 replica=server-a]
+2026-12-26 17:59:38,855 C-atraso-partilhado-02 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.004 s)
+2026-12-26 17:59:38,860 C-atraso-partilhado-02 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.005 s) [charge_id=3109 replica=server-a]
+2026-12-26 17:59:38,865 C-atraso-partilhado-02 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=3110 replica=server-a]
+2026-12-26 17:59:40,868 C-atraso-partilhado-02 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.003 s)
+2026-12-26 17:59:40,871 C-atraso-partilhado-02 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=3111 replica=server-b]
+2026-12-26 17:59:40,875 C-atraso-partilhado-02 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3112 replica=server-b]
+2026-12-26 17:59:40,879 C-atraso-partilhado-02 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=3113 replica=server-a]
+2026-12-26 17:59:42,883 C-atraso-partilhado-02 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.004 s)
+2026-12-26 17:59:42,896 C-atraso-partilhado-02 pedido 9 tentativa 2/3 jsonrpc_id=15 -> ok (0.013 s) [charge_id=3114 replica=server-b]
+2026-12-26 17:59:42,908 C-atraso-partilhado-02 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.011 s) [charge_id=3115 replica=server-b]
+2026-12-26 17:59:42,917 C-atraso-partilhado-02 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.009 s) [charge_id=3116 replica=server-a]
+2026-12-26 17:59:44,923 C-atraso-partilhado-02 pedido 12 tentativa 1/3 jsonrpc_id=18 -> timeout (2.006 s)
+2026-12-26 17:59:44,936 C-atraso-partilhado-02 pedido 12 tentativa 2/3 jsonrpc_id=19 -> ok (0.013 s) [charge_id=3117 replica=server-b]
+2026-12-26 17:59:44,948 C-atraso-partilhado-02 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.012 s) [charge_id=3118 replica=server-b]
+2026-12-26 17:59:46,953 C-atraso-partilhado-02 pedido 14 tentativa 1/3 jsonrpc_id=21 -> timeout (2.006 s)
+2026-12-26 17:59:46,965 C-atraso-partilhado-02 pedido 14 tentativa 2/3 jsonrpc_id=22 -> ok (0.011 s) [charge_id=3119 replica=server-a]
+2026-12-26 17:59:46,975 C-atraso-partilhado-02 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.010 s) [charge_id=3120 replica=server-a]
+2026-12-26 17:59:46,982 C-atraso-partilhado-02 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.006 s) [charge_id=3121 replica=server-b]
+2026-12-26 17:59:46,987 C-atraso-partilhado-02 pedido 17 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=3122 replica=server-a]
+2026-12-26 17:59:48,996 C-atraso-partilhado-02 pedido 18 tentativa 1/3 jsonrpc_id=26 -> timeout (2.009 s)
+2026-12-26 17:59:49,008 C-atraso-partilhado-02 pedido 18 tentativa 2/3 jsonrpc_id=27 -> ok (0.012 s) [charge_id=3123 replica=server-b]
+2026-12-26 17:59:51,013 C-atraso-partilhado-02 pedido 19 tentativa 1/3 jsonrpc_id=28 -> timeout (2.005 s)
+2026-12-26 17:59:51,018 C-atraso-partilhado-02 pedido 19 tentativa 2/3 jsonrpc_id=29 -> ok (0.005 s) [charge_id=3124 replica=server-b]
+2026-12-26 17:59:51,022 C-atraso-partilhado-02 pedido 20 tentativa 1/3 jsonrpc_id=30 -> ok (0.004 s) [charge_id=3125 replica=server-b]
+2026-12-26 17:59:51,023 C-atraso-partilhado-02: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-89f47309dc69 Creating 
+ Container ensaio-mcp-client-run-89f47309dc69 Created 
+2026-12-26 17:59:53,813 C-atraso-partilhado-03 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.003 s)
+2026-12-26 17:59:53,836 C-atraso-partilhado-03 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.022 s) [charge_id=3126 replica=server-b]
+2026-12-26 17:59:53,839 C-atraso-partilhado-03 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3127 replica=server-b]
+2026-12-26 17:59:53,842 C-atraso-partilhado-03 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3128 replica=server-a]
+2026-12-26 17:59:53,845 C-atraso-partilhado-03 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.003 s) [charge_id=3129 replica=server-b]
+2026-12-26 17:59:53,847 C-atraso-partilhado-03 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=3130 replica=server-a]
+2026-12-26 17:59:53,849 C-atraso-partilhado-03 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.002 s) [charge_id=3131 replica=server-b]
+2026-12-26 17:59:55,853 C-atraso-partilhado-03 pedido 7 tentativa 1/3 jsonrpc_id=9 -> timeout (2.003 s)
+2026-12-26 17:59:55,857 C-atraso-partilhado-03 pedido 7 tentativa 2/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=3132 replica=server-a]
+2026-12-26 17:59:57,869 C-atraso-partilhado-03 pedido 8 tentativa 1/3 jsonrpc_id=11 -> timeout (2.011 s)
+2026-12-26 17:59:57,880 C-atraso-partilhado-03 pedido 8 tentativa 2/3 jsonrpc_id=12 -> ok (0.011 s) [charge_id=3133 replica=server-a]
+2026-12-26 17:59:57,890 C-atraso-partilhado-03 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.010 s) [charge_id=3134 replica=server-a]
+2026-12-26 17:59:59,898 C-atraso-partilhado-03 pedido 10 tentativa 1/3 jsonrpc_id=14 -> timeout (2.007 s)
+2026-12-26 17:59:59,908 C-atraso-partilhado-03 pedido 10 tentativa 2/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=3135 replica=server-b]
+2026-12-26 17:59:59,919 C-atraso-partilhado-03 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.011 s) [charge_id=3136 replica=server-b]
+2026-12-26 17:59:59,925 C-atraso-partilhado-03 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=3137 replica=server-a]
+2026-12-26 17:59:59,930 C-atraso-partilhado-03 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3138 replica=server-b]
+2026-12-26 17:59:59,934 C-atraso-partilhado-03 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=3139 replica=server-a]
+2026-12-26 18:00:01,947 C-atraso-partilhado-03 pedido 15 tentativa 1/3 jsonrpc_id=20 -> timeout (2.012 s)
+2026-12-26 18:00:01,959 C-atraso-partilhado-03 pedido 15 tentativa 2/3 jsonrpc_id=21 -> ok (0.012 s) [charge_id=3140 replica=server-b]
+2026-12-26 18:00:03,964 C-atraso-partilhado-03 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.005 s)
+2026-12-26 18:00:03,975 C-atraso-partilhado-03 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3141 replica=server-b]
+2026-12-26 18:00:05,982 C-atraso-partilhado-03 pedido 17 tentativa 1/3 jsonrpc_id=24 -> timeout (2.006 s)
+2026-12-26 18:00:05,993 C-atraso-partilhado-03 pedido 17 tentativa 2/3 jsonrpc_id=25 -> ok (0.011 s) [charge_id=3142 replica=server-b]
+2026-12-26 18:00:06,003 C-atraso-partilhado-03 pedido 18 tentativa 1/3 jsonrpc_id=26 -> ok (0.010 s) [charge_id=3143 replica=server-b]
+2026-12-26 18:00:06,009 C-atraso-partilhado-03 pedido 19 tentativa 1/3 jsonrpc_id=27 -> ok (0.006 s) [charge_id=3144 replica=server-a]
+2026-12-26 18:00:06,014 C-atraso-partilhado-03 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.005 s) [charge_id=3145 replica=server-b]
+2026-12-26 18:00:06,015 C-atraso-partilhado-03: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-8180475a68ba Creating 
+ Container ensaio-mcp-client-run-8180475a68ba Created 
+2026-12-26 18:00:06,829 C-atraso-partilhado-04 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=3146 replica=server-b]
+2026-12-26 18:00:08,831 C-atraso-partilhado-04 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.002 s)
+2026-12-26 18:00:08,834 C-atraso-partilhado-04 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3147 replica=server-a]
+2026-12-26 18:00:10,839 C-atraso-partilhado-04 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.004 s)
+2026-12-26 18:00:10,848 C-atraso-partilhado-04 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.009 s) [charge_id=3148 replica=server-a]
+2026-12-26 18:00:10,855 C-atraso-partilhado-04 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.007 s) [charge_id=3149 replica=server-a]
+2026-12-26 18:00:12,861 C-atraso-partilhado-04 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 18:00:12,872 C-atraso-partilhado-04 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3150 replica=server-b]
+2026-12-26 18:00:14,875 C-atraso-partilhado-04 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.003 s)
+2026-12-26 18:00:14,886 C-atraso-partilhado-04 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3151 replica=server-b]
+2026-12-26 18:00:16,891 C-atraso-partilhado-04 pedido 7 tentativa 1/3 jsonrpc_id=12 -> timeout (2.005 s)
+2026-12-26 18:00:16,903 C-atraso-partilhado-04 pedido 7 tentativa 2/3 jsonrpc_id=13 -> ok (0.011 s) [charge_id=3152 replica=server-b]
+2026-12-26 18:00:16,914 C-atraso-partilhado-04 pedido 8 tentativa 1/3 jsonrpc_id=14 -> ok (0.011 s) [charge_id=3153 replica=server-b]
+2026-12-26 18:00:16,920 C-atraso-partilhado-04 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.006 s) [charge_id=3154 replica=server-a]
+2026-12-26 18:00:18,930 C-atraso-partilhado-04 pedido 10 tentativa 1/3 jsonrpc_id=16 -> timeout (2.010 s)
+2026-12-26 18:00:18,941 C-atraso-partilhado-04 pedido 10 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=3155 replica=server-b]
+2026-12-26 18:00:18,951 C-atraso-partilhado-04 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3156 replica=server-b]
+2026-12-26 18:00:18,958 C-atraso-partilhado-04 pedido 12 tentativa 1/3 jsonrpc_id=19 -> ok (0.006 s) [charge_id=3157 replica=server-a]
+2026-12-26 18:00:18,963 C-atraso-partilhado-04 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=3158 replica=server-b]
+2026-12-26 18:00:18,967 C-atraso-partilhado-04 pedido 14 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=3159 replica=server-a]
+2026-12-26 18:00:18,970 C-atraso-partilhado-04 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=3160 replica=server-b]
+2026-12-26 18:00:18,974 C-atraso-partilhado-04 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=3161 replica=server-a]
+2026-12-26 18:00:18,977 C-atraso-partilhado-04 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3162 replica=server-b]
+2026-12-26 18:00:18,980 C-atraso-partilhado-04 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=3163 replica=server-a]
+2026-12-26 18:00:20,983 C-atraso-partilhado-04 pedido 19 tentativa 1/3 jsonrpc_id=26 -> timeout (2.003 s)
+2026-12-26 18:00:20,990 C-atraso-partilhado-04 pedido 19 tentativa 2/3 jsonrpc_id=27 -> ok (0.007 s) [charge_id=3164 replica=server-b]
+2026-12-26 18:00:20,994 C-atraso-partilhado-04 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.004 s) [charge_id=3165 replica=server-b]
+2026-12-26 18:00:20,995 C-atraso-partilhado-04: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-e4b5acfae9b4 Creating 
+ Container ensaio-mcp-client-run-e4b5acfae9b4 Created 
+2026-12-26 18:00:23,782 C-atraso-partilhado-05 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.004 s)
+2026-12-26 18:00:23,825 C-atraso-partilhado-05 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.043 s) [charge_id=3166 replica=server-b]
+2026-12-26 18:00:23,830 C-atraso-partilhado-05 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.005 s) [charge_id=3167 replica=server-b]
+2026-12-26 18:00:23,834 C-atraso-partilhado-05 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.004 s) [charge_id=3168 replica=server-a]
+2026-12-26 18:00:25,839 C-atraso-partilhado-05 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:00:25,851 C-atraso-partilhado-05 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3169 replica=server-b]
+2026-12-26 18:00:25,862 C-atraso-partilhado-05 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.011 s) [charge_id=3170 replica=server-b]
+2026-12-26 18:00:25,868 C-atraso-partilhado-05 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.006 s) [charge_id=3171 replica=server-a]
+2026-12-26 18:00:25,873 C-atraso-partilhado-05 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=3172 replica=server-b]
+2026-12-26 18:00:27,880 C-atraso-partilhado-05 pedido 8 tentativa 1/3 jsonrpc_id=11 -> timeout (2.007 s)
+2026-12-26 18:00:27,889 C-atraso-partilhado-05 pedido 8 tentativa 2/3 jsonrpc_id=12 -> ok (0.009 s) [charge_id=3173 replica=server-a]
+2026-12-26 18:00:27,897 C-atraso-partilhado-05 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.008 s) [charge_id=3174 replica=server-a]
+2026-12-26 18:00:27,901 C-atraso-partilhado-05 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.005 s) [charge_id=3175 replica=server-b]
+2026-12-26 18:00:27,906 C-atraso-partilhado-05 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3176 replica=server-a]
+2026-12-26 18:00:29,911 C-atraso-partilhado-05 pedido 12 tentativa 1/3 jsonrpc_id=16 -> timeout (2.005 s)
+2026-12-26 18:00:29,922 C-atraso-partilhado-05 pedido 12 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=3177 replica=server-b]
+2026-12-26 18:00:29,932 C-atraso-partilhado-05 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3178 replica=server-b]
+2026-12-26 18:00:31,941 C-atraso-partilhado-05 pedido 14 tentativa 1/3 jsonrpc_id=19 -> timeout (2.009 s)
+2026-12-26 18:00:31,952 C-atraso-partilhado-05 pedido 14 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=3179 replica=server-a]
+2026-12-26 18:00:31,964 C-atraso-partilhado-05 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3180 replica=server-a]
+2026-12-26 18:00:31,971 C-atraso-partilhado-05 pedido 16 tentativa 1/3 jsonrpc_id=22 -> ok (0.007 s) [charge_id=3181 replica=server-b]
+2026-12-26 18:00:31,976 C-atraso-partilhado-05 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.005 s) [charge_id=3182 replica=server-a]
+2026-12-26 18:00:31,982 C-atraso-partilhado-05 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=3183 replica=server-b]
+2026-12-26 18:00:31,985 C-atraso-partilhado-05 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=3184 replica=server-a]
+2026-12-26 18:00:31,989 C-atraso-partilhado-05 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.003 s) [charge_id=3185 replica=server-b]
+2026-12-26 18:00:31,989 C-atraso-partilhado-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-2abb7ee59adc Creating 
+ Container ensaio-mcp-client-run-2abb7ee59adc Created 
+2026-12-26 18:00:34,784 C-atraso-partilhado-06 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.004 s)
+2026-12-26 18:00:34,817 C-atraso-partilhado-06 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.033 s) [charge_id=3186 replica=server-b]
+2026-12-26 18:00:34,821 C-atraso-partilhado-06 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3187 replica=server-b]
+2026-12-26 18:00:34,824 C-atraso-partilhado-06 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3188 replica=server-a]
+2026-12-26 18:00:34,827 C-atraso-partilhado-06 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.003 s) [charge_id=3189 replica=server-b]
+2026-12-26 18:00:34,830 C-atraso-partilhado-06 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.003 s) [charge_id=3190 replica=server-a]
+2026-12-26 18:00:34,832 C-atraso-partilhado-06 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.002 s) [charge_id=3191 replica=server-b]
+2026-12-26 18:00:34,835 C-atraso-partilhado-06 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=3192 replica=server-a]
+2026-12-26 18:00:36,838 C-atraso-partilhado-06 pedido 8 tentativa 1/3 jsonrpc_id=10 -> timeout (2.003 s)
+2026-12-26 18:00:36,841 C-atraso-partilhado-06 pedido 8 tentativa 2/3 jsonrpc_id=11 -> ok (0.003 s) [charge_id=3193 replica=server-b]
+2026-12-26 18:00:38,844 C-atraso-partilhado-06 pedido 9 tentativa 1/3 jsonrpc_id=12 -> timeout (2.004 s)
+2026-12-26 18:00:38,851 C-atraso-partilhado-06 pedido 9 tentativa 2/3 jsonrpc_id=13 -> ok (0.007 s) [charge_id=3194 replica=server-b]
+2026-12-26 18:00:40,855 C-atraso-partilhado-06 pedido 10 tentativa 1/3 jsonrpc_id=14 -> timeout (2.004 s)
+2026-12-26 18:00:40,866 C-atraso-partilhado-06 pedido 10 tentativa 2/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=3195 replica=server-b]
+2026-12-26 18:00:42,871 C-atraso-partilhado-06 pedido 11 tentativa 1/3 jsonrpc_id=16 -> timeout (2.005 s)
+2026-12-26 18:00:42,882 C-atraso-partilhado-06 pedido 11 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=3196 replica=server-b]
+2026-12-26 18:00:44,887 C-atraso-partilhado-06 pedido 12 tentativa 1/3 jsonrpc_id=18 -> timeout (2.005 s)
+2026-12-26 18:00:44,897 C-atraso-partilhado-06 pedido 12 tentativa 2/3 jsonrpc_id=19 -> ok (0.010 s) [charge_id=3197 replica=server-b]
+2026-12-26 18:00:46,902 C-atraso-partilhado-06 pedido 13 tentativa 1/3 jsonrpc_id=20 -> timeout (2.004 s)
+2026-12-26 18:00:46,912 C-atraso-partilhado-06 pedido 13 tentativa 2/3 jsonrpc_id=21 -> ok (0.010 s) [charge_id=3198 replica=server-b]
+2026-12-26 18:00:46,922 C-atraso-partilhado-06 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3199 replica=server-b]
+2026-12-26 18:00:46,929 C-atraso-partilhado-06 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.006 s) [charge_id=3200 replica=server-a]
+2026-12-26 18:00:46,934 C-atraso-partilhado-06 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=3201 replica=server-b]
+2026-12-26 18:00:48,940 C-atraso-partilhado-06 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.006 s)
+2026-12-26 18:00:48,951 C-atraso-partilhado-06 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=3202 replica=server-a]
+2026-12-26 18:00:48,964 C-atraso-partilhado-06 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.013 s) [charge_id=3203 replica=server-a]
+2026-12-26 18:00:50,967 C-atraso-partilhado-06 pedido 19 tentativa 1/3 jsonrpc_id=28 -> timeout (2.003 s)
+2026-12-26 18:00:50,973 C-atraso-partilhado-06 pedido 19 tentativa 2/3 jsonrpc_id=29 -> ok (0.006 s) [charge_id=3204 replica=server-b]
+2026-12-26 18:00:50,979 C-atraso-partilhado-06 pedido 20 tentativa 1/3 jsonrpc_id=30 -> ok (0.006 s) [charge_id=3205 replica=server-b]
+2026-12-26 18:00:50,980 C-atraso-partilhado-06: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-5d6a20bec3af Creating 
+ Container ensaio-mcp-client-run-5d6a20bec3af Created 
+2026-12-26 18:00:51,780 C-atraso-partilhado-07 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.024 s) [charge_id=3206 replica=server-b]
+2026-12-26 18:00:53,784 C-atraso-partilhado-07 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.004 s)
+2026-12-26 18:00:53,796 C-atraso-partilhado-07 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.012 s) [charge_id=3207 replica=server-a]
+2026-12-26 18:00:53,807 C-atraso-partilhado-07 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=3208 replica=server-a]
+2026-12-26 18:00:55,810 C-atraso-partilhado-07 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:00:55,821 C-atraso-partilhado-07 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3209 replica=server-b]
+2026-12-26 18:00:55,831 C-atraso-partilhado-07 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.010 s) [charge_id=3210 replica=server-b]
+2026-12-26 18:00:55,838 C-atraso-partilhado-07 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.006 s) [charge_id=3211 replica=server-a]
+2026-12-26 18:00:57,850 C-atraso-partilhado-07 pedido 7 tentativa 1/3 jsonrpc_id=10 -> timeout (2.012 s)
+2026-12-26 18:00:57,862 C-atraso-partilhado-07 pedido 7 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3212 replica=server-b]
+2026-12-26 18:00:57,872 C-atraso-partilhado-07 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.010 s) [charge_id=3213 replica=server-b]
+2026-12-26 18:00:57,879 C-atraso-partilhado-07 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.007 s) [charge_id=3214 replica=server-a]
+2026-12-26 18:00:59,888 C-atraso-partilhado-07 pedido 10 tentativa 1/3 jsonrpc_id=14 -> timeout (2.009 s)
+2026-12-26 18:00:59,900 C-atraso-partilhado-07 pedido 10 tentativa 2/3 jsonrpc_id=15 -> ok (0.012 s) [charge_id=3215 replica=server-b]
+2026-12-26 18:00:59,909 C-atraso-partilhado-07 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=3216 replica=server-b]
+2026-12-26 18:00:59,916 C-atraso-partilhado-07 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=3217 replica=server-a]
+2026-12-26 18:01:01,923 C-atraso-partilhado-07 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.006 s)
+2026-12-26 18:01:01,934 C-atraso-partilhado-07 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3218 replica=server-b]
+2026-12-26 18:01:03,949 C-atraso-partilhado-07 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.015 s)
+2026-12-26 18:01:03,961 C-atraso-partilhado-07 pedido 14 tentativa 2/3 jsonrpc_id=21 -> ok (0.012 s) [charge_id=3219 replica=server-b]
+2026-12-26 18:01:03,971 C-atraso-partilhado-07 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3220 replica=server-b]
+2026-12-26 18:01:03,977 C-atraso-partilhado-07 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.006 s) [charge_id=3221 replica=server-a]
+2026-12-26 18:01:03,982 C-atraso-partilhado-07 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=3222 replica=server-b]
+2026-12-26 18:01:03,987 C-atraso-partilhado-07 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=3223 replica=server-a]
+2026-12-26 18:01:03,990 C-atraso-partilhado-07 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=3224 replica=server-b]
+2026-12-26 18:01:06,001 C-atraso-partilhado-07 pedido 20 tentativa 1/3 jsonrpc_id=27 -> timeout (2.011 s)
+2026-12-26 18:01:06,012 C-atraso-partilhado-07 pedido 20 tentativa 2/3 jsonrpc_id=28 -> ok (0.011 s) [charge_id=3225 replica=server-a]
+2026-12-26 18:01:06,014 C-atraso-partilhado-07: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-83946ca31185 Creating 
+ Container ensaio-mcp-client-run-83946ca31185 Created 
+2026-12-26 18:01:06,825 C-atraso-partilhado-08 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.024 s) [charge_id=3226 replica=server-b]
+2026-12-26 18:01:08,830 C-atraso-partilhado-08 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.005 s)
+2026-12-26 18:01:08,841 C-atraso-partilhado-08 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.011 s) [charge_id=3227 replica=server-a]
+2026-12-26 18:01:10,850 C-atraso-partilhado-08 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.009 s)
+2026-12-26 18:01:10,862 C-atraso-partilhado-08 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.012 s) [charge_id=3228 replica=server-a]
+2026-12-26 18:01:10,872 C-atraso-partilhado-08 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.010 s) [charge_id=3229 replica=server-a]
+2026-12-26 18:01:10,878 C-atraso-partilhado-08 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=3230 replica=server-b]
+2026-12-26 18:01:12,891 C-atraso-partilhado-08 pedido 6 tentativa 1/3 jsonrpc_id=9 -> timeout (2.012 s)
+2026-12-26 18:01:12,902 C-atraso-partilhado-08 pedido 6 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=3231 replica=server-a]
+2026-12-26 18:01:12,913 C-atraso-partilhado-08 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.010 s) [charge_id=3232 replica=server-a]
+2026-12-26 18:01:12,920 C-atraso-partilhado-08 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.007 s) [charge_id=3233 replica=server-b]
+2026-12-26 18:01:14,930 C-atraso-partilhado-08 pedido 9 tentativa 1/3 jsonrpc_id=13 -> timeout (2.010 s)
+2026-12-26 18:01:14,941 C-atraso-partilhado-08 pedido 9 tentativa 2/3 jsonrpc_id=14 -> ok (0.011 s) [charge_id=3234 replica=server-a]
+2026-12-26 18:01:16,945 C-atraso-partilhado-08 pedido 10 tentativa 1/3 jsonrpc_id=15 -> timeout (2.004 s)
+2026-12-26 18:01:16,955 C-atraso-partilhado-08 pedido 10 tentativa 2/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=3235 replica=server-a]
+2026-12-26 18:01:16,962 C-atraso-partilhado-08 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=3236 replica=server-a]
+2026-12-26 18:01:16,967 C-atraso-partilhado-08 pedido 12 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3237 replica=server-b]
+2026-12-26 18:01:18,976 C-atraso-partilhado-08 pedido 13 tentativa 1/3 jsonrpc_id=19 -> timeout (2.009 s)
+2026-12-26 18:01:18,987 C-atraso-partilhado-08 pedido 13 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=3238 replica=server-a]
+2026-12-26 18:01:18,998 C-atraso-partilhado-08 pedido 14 tentativa 1/3 jsonrpc_id=21 -> ok (0.010 s) [charge_id=3239 replica=server-a]
+2026-12-26 18:01:19,004 C-atraso-partilhado-08 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.006 s) [charge_id=3240 replica=server-b]
+2026-12-26 18:01:21,005 C-atraso-partilhado-08 pedido 16 tentativa 1/3 jsonrpc_id=23 -> timeout (2.001 s)
+2026-12-26 18:01:21,008 C-atraso-partilhado-08 pedido 16 tentativa 2/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3241 replica=server-a]
+2026-12-26 18:01:23,012 C-atraso-partilhado-08 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.004 s)
+2026-12-26 18:01:23,028 C-atraso-partilhado-08 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.016 s) [charge_id=3242 replica=server-a]
+2026-12-26 18:01:23,039 C-atraso-partilhado-08 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.011 s) [charge_id=3243 replica=server-a]
+2026-12-26 18:01:23,046 C-atraso-partilhado-08 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=3244 replica=server-b]
+2026-12-26 18:01:23,051 C-atraso-partilhado-08 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.006 s) [charge_id=3245 replica=server-a]
+2026-12-26 18:01:23,052 C-atraso-partilhado-08: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-262cf029c385 Creating 
+ Container ensaio-mcp-client-run-262cf029c385 Created 
+2026-12-26 18:01:23,842 C-atraso-partilhado-09 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=3246 replica=server-a]
+2026-12-26 18:01:25,851 C-atraso-partilhado-09 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.009 s)
+2026-12-26 18:01:25,862 C-atraso-partilhado-09 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.011 s) [charge_id=3247 replica=server-b]
+2026-12-26 18:01:25,872 C-atraso-partilhado-09 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=3248 replica=server-b]
+2026-12-26 18:01:27,878 C-atraso-partilhado-09 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.006 s)
+2026-12-26 18:01:27,889 C-atraso-partilhado-09 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3249 replica=server-a]
+2026-12-26 18:01:29,894 C-atraso-partilhado-09 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 18:01:29,905 C-atraso-partilhado-09 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3250 replica=server-a]
+2026-12-26 18:01:29,915 C-atraso-partilhado-09 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.010 s) [charge_id=3251 replica=server-a]
+2026-12-26 18:01:31,921 C-atraso-partilhado-09 pedido 7 tentativa 1/3 jsonrpc_id=11 -> timeout (2.006 s)
+2026-12-26 18:01:31,930 C-atraso-partilhado-09 pedido 7 tentativa 2/3 jsonrpc_id=12 -> ok (0.009 s) [charge_id=3252 replica=server-b]
+2026-12-26 18:01:31,938 C-atraso-partilhado-09 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.007 s) [charge_id=3253 replica=server-b]
+2026-12-26 18:01:31,942 C-atraso-partilhado-09 pedido 9 tentativa 1/3 jsonrpc_id=14 -> ok (0.005 s) [charge_id=3254 replica=server-a]
+2026-12-26 18:01:31,947 C-atraso-partilhado-09 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3255 replica=server-b]
+2026-12-26 18:01:31,951 C-atraso-partilhado-09 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.004 s) [charge_id=3256 replica=server-a]
+2026-12-26 18:01:31,954 C-atraso-partilhado-09 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=3257 replica=server-b]
+2026-12-26 18:01:33,966 C-atraso-partilhado-09 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.012 s)
+2026-12-26 18:01:33,977 C-atraso-partilhado-09 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3258 replica=server-a]
+2026-12-26 18:01:33,987 C-atraso-partilhado-09 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.010 s) [charge_id=3259 replica=server-a]
+2026-12-26 18:01:33,994 C-atraso-partilhado-09 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.007 s) [charge_id=3260 replica=server-b]
+2026-12-26 18:01:33,999 C-atraso-partilhado-09 pedido 16 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=3261 replica=server-a]
+2026-12-26 18:01:34,005 C-atraso-partilhado-09 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.006 s) [charge_id=3262 replica=server-b]
+2026-12-26 18:01:36,010 C-atraso-partilhado-09 pedido 18 tentativa 1/3 jsonrpc_id=24 -> timeout (2.006 s)
+2026-12-26 18:01:36,021 C-atraso-partilhado-09 pedido 18 tentativa 2/3 jsonrpc_id=25 -> ok (0.011 s) [charge_id=3263 replica=server-a]
+2026-12-26 18:01:38,025 C-atraso-partilhado-09 pedido 19 tentativa 1/3 jsonrpc_id=26 -> timeout (2.004 s)
+2026-12-26 18:01:38,035 C-atraso-partilhado-09 pedido 19 tentativa 2/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=3264 replica=server-a]
+2026-12-26 18:01:38,042 C-atraso-partilhado-09 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.007 s) [charge_id=3265 replica=server-a]
+2026-12-26 18:01:38,043 C-atraso-partilhado-09: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-e1ca98751206 Creating 
+ Container ensaio-mcp-client-run-e1ca98751206 Created 
+2026-12-26 18:01:38,845 C-atraso-partilhado-10 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3266 replica=server-a]
+2026-12-26 18:01:40,853 C-atraso-partilhado-10 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.009 s)
+2026-12-26 18:01:40,863 C-atraso-partilhado-10 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.010 s) [charge_id=3267 replica=server-b]
+2026-12-26 18:01:42,871 C-atraso-partilhado-10 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.007 s)
+2026-12-26 18:01:42,882 C-atraso-partilhado-10 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=3268 replica=server-b]
+2026-12-26 18:01:42,892 C-atraso-partilhado-10 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.010 s) [charge_id=3269 replica=server-b]
+2026-12-26 18:01:44,901 C-atraso-partilhado-10 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.009 s)
+2026-12-26 18:01:44,913 C-atraso-partilhado-10 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3270 replica=server-a]
+2026-12-26 18:01:44,923 C-atraso-partilhado-10 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.010 s) [charge_id=3271 replica=server-a]
+2026-12-26 18:01:44,930 C-atraso-partilhado-10 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.006 s) [charge_id=3272 replica=server-b]
+2026-12-26 18:01:46,936 C-atraso-partilhado-10 pedido 8 tentativa 1/3 jsonrpc_id=12 -> timeout (2.007 s)
+2026-12-26 18:01:46,948 C-atraso-partilhado-10 pedido 8 tentativa 2/3 jsonrpc_id=13 -> ok (0.011 s) [charge_id=3273 replica=server-a]
+2026-12-26 18:01:48,954 C-atraso-partilhado-10 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.006 s)
+2026-12-26 18:01:48,964 C-atraso-partilhado-10 pedido 9 tentativa 2/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=3274 replica=server-a]
+2026-12-26 18:01:48,974 C-atraso-partilhado-10 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=3275 replica=server-a]
+2026-12-26 18:01:48,981 C-atraso-partilhado-10 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=3276 replica=server-b]
+2026-12-26 18:01:48,986 C-atraso-partilhado-10 pedido 12 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3277 replica=server-a]
+2026-12-26 18:01:48,990 C-atraso-partilhado-10 pedido 13 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=3278 replica=server-b]
+2026-12-26 18:01:50,993 C-atraso-partilhado-10 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.003 s)
+2026-12-26 18:01:50,998 C-atraso-partilhado-10 pedido 14 tentativa 2/3 jsonrpc_id=21 -> ok (0.005 s) [charge_id=3279 replica=server-a]
+2026-12-26 18:01:51,003 C-atraso-partilhado-10 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=3280 replica=server-a]
+2026-12-26 18:01:51,010 C-atraso-partilhado-10 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.007 s) [charge_id=3281 replica=server-b]
+2026-12-26 18:01:53,016 C-atraso-partilhado-10 pedido 17 tentativa 1/3 jsonrpc_id=24 -> timeout (2.006 s)
+2026-12-26 18:01:53,034 C-atraso-partilhado-10 pedido 17 tentativa 2/3 jsonrpc_id=25 -> ok (0.018 s) [charge_id=3282 replica=server-a]
+2026-12-26 18:01:55,046 C-atraso-partilhado-10 pedido 18 tentativa 1/3 jsonrpc_id=26 -> timeout (2.011 s)
+2026-12-26 18:01:55,057 C-atraso-partilhado-10 pedido 18 tentativa 2/3 jsonrpc_id=27 -> ok (0.011 s) [charge_id=3283 replica=server-a]
+2026-12-26 18:01:55,067 C-atraso-partilhado-10 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.010 s) [charge_id=3284 replica=server-a]
+2026-12-26 18:01:55,074 C-atraso-partilhado-10 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.006 s) [charge_id=3285 replica=server-b]
+2026-12-26 18:01:55,075 C-atraso-partilhado-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-20fbeb2f509a Creating 
+ Container ensaio-mcp-client-run-20fbeb2f509a Created 
+2026-12-26 18:01:55,871 C-atraso-partilhado-11 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3286 replica=server-b]
+2026-12-26 18:01:55,875 C-atraso-partilhado-11 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=3287 replica=server-a]
+2026-12-26 18:01:57,884 C-atraso-partilhado-11 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.009 s)
+2026-12-26 18:01:57,894 C-atraso-partilhado-11 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=3288 replica=server-b]
+2026-12-26 18:01:57,904 C-atraso-partilhado-11 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.010 s) [charge_id=3289 replica=server-b]
+2026-12-26 18:01:57,910 C-atraso-partilhado-11 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.006 s) [charge_id=3290 replica=server-a]
+2026-12-26 18:01:57,915 C-atraso-partilhado-11 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.005 s) [charge_id=3291 replica=server-b]
+2026-12-26 18:01:57,919 C-atraso-partilhado-11 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=3292 replica=server-a]
+2026-12-26 18:01:57,923 C-atraso-partilhado-11 pedido 8 tentativa 1/3 jsonrpc_id=10 -> ok (0.004 s) [charge_id=3293 replica=server-b]
+2026-12-26 18:01:59,933 C-atraso-partilhado-11 pedido 9 tentativa 1/3 jsonrpc_id=11 -> timeout (2.010 s)
+2026-12-26 18:01:59,943 C-atraso-partilhado-11 pedido 9 tentativa 2/3 jsonrpc_id=12 -> ok (0.010 s) [charge_id=3294 replica=server-a]
+2026-12-26 18:02:01,956 C-atraso-partilhado-11 pedido 10 tentativa 1/3 jsonrpc_id=13 -> timeout (2.012 s)
+2026-12-26 18:02:01,968 C-atraso-partilhado-11 pedido 10 tentativa 2/3 jsonrpc_id=14 -> ok (0.012 s) [charge_id=3295 replica=server-a]
+2026-12-26 18:02:01,978 C-atraso-partilhado-11 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=3296 replica=server-a]
+2026-12-26 18:02:03,985 C-atraso-partilhado-11 pedido 12 tentativa 1/3 jsonrpc_id=16 -> timeout (2.007 s)
+2026-12-26 18:02:03,996 C-atraso-partilhado-11 pedido 12 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=3297 replica=server-b]
+2026-12-26 18:02:04,006 C-atraso-partilhado-11 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3298 replica=server-b]
+2026-12-26 18:02:04,013 C-atraso-partilhado-11 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.007 s) [charge_id=3299 replica=server-a]
+2026-12-26 18:02:04,018 C-atraso-partilhado-11 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=3300 replica=server-b]
+2026-12-26 18:02:06,022 C-atraso-partilhado-11 pedido 16 tentativa 1/3 jsonrpc_id=21 -> timeout (2.004 s)
+2026-12-26 18:02:06,033 C-atraso-partilhado-11 pedido 16 tentativa 2/3 jsonrpc_id=22 -> ok (0.011 s) [charge_id=3301 replica=server-a]
+2026-12-26 18:02:06,045 C-atraso-partilhado-11 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3302 replica=server-a]
+2026-12-26 18:02:06,050 C-atraso-partilhado-11 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.006 s) [charge_id=3303 replica=server-b]
+2026-12-26 18:02:06,055 C-atraso-partilhado-11 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=3304 replica=server-a]
+2026-12-26 18:02:06,059 C-atraso-partilhado-11 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=3305 replica=server-b]
+2026-12-26 18:02:06,060 C-atraso-partilhado-11: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-b366bab06728 Creating 
+ Container ensaio-mcp-client-run-b366bab06728 Created 
+2026-12-26 18:02:06,852 C-atraso-partilhado-12 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=3306 replica=server-b]
+2026-12-26 18:02:06,856 C-atraso-partilhado-12 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=3307 replica=server-a]
+2026-12-26 18:02:08,865 C-atraso-partilhado-12 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.009 s)
+2026-12-26 18:02:08,876 C-atraso-partilhado-12 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.011 s) [charge_id=3308 replica=server-b]
+2026-12-26 18:02:10,888 C-atraso-partilhado-12 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.013 s)
+2026-12-26 18:02:10,899 C-atraso-partilhado-12 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.010 s) [charge_id=3309 replica=server-b]
+2026-12-26 18:02:10,909 C-atraso-partilhado-12 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.010 s) [charge_id=3310 replica=server-b]
+2026-12-26 18:02:10,915 C-atraso-partilhado-12 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.006 s) [charge_id=3311 replica=server-a]
+2026-12-26 18:02:10,920 C-atraso-partilhado-12 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=3312 replica=server-b]
+2026-12-26 18:02:12,931 C-atraso-partilhado-12 pedido 8 tentativa 1/3 jsonrpc_id=11 -> timeout (2.011 s)
+2026-12-26 18:02:12,943 C-atraso-partilhado-12 pedido 8 tentativa 2/3 jsonrpc_id=12 -> ok (0.011 s) [charge_id=3313 replica=server-a]
+2026-12-26 18:02:14,955 C-atraso-partilhado-12 pedido 9 tentativa 1/3 jsonrpc_id=13 -> timeout (2.012 s)
+2026-12-26 18:02:14,966 C-atraso-partilhado-12 pedido 9 tentativa 2/3 jsonrpc_id=14 -> ok (0.010 s) [charge_id=3314 replica=server-a]
+2026-12-26 18:02:14,976 C-atraso-partilhado-12 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=3315 replica=server-a]
+2026-12-26 18:02:14,983 C-atraso-partilhado-12 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.007 s) [charge_id=3316 replica=server-b]
+2026-12-26 18:02:14,988 C-atraso-partilhado-12 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.005 s) [charge_id=3317 replica=server-a]
+2026-12-26 18:02:14,993 C-atraso-partilhado-12 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3318 replica=server-b]
+2026-12-26 18:02:14,997 C-atraso-partilhado-12 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=3319 replica=server-a]
+2026-12-26 18:02:15,000 C-atraso-partilhado-12 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.003 s) [charge_id=3320 replica=server-b]
+2026-12-26 18:02:15,003 C-atraso-partilhado-12 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=3321 replica=server-a]
+2026-12-26 18:02:15,006 C-atraso-partilhado-12 pedido 17 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=3322 replica=server-b]
+2026-12-26 18:02:15,009 C-atraso-partilhado-12 pedido 18 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=3323 replica=server-a]
+2026-12-26 18:02:15,012 C-atraso-partilhado-12 pedido 19 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3324 replica=server-b]
+2026-12-26 18:02:15,015 C-atraso-partilhado-12 pedido 20 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=3325 replica=server-a]
+2026-12-26 18:02:15,016 C-atraso-partilhado-12: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-c7d36b6ad532 Creating 
+ Container ensaio-mcp-client-run-c7d36b6ad532 Created 
+2026-12-26 18:02:15,800 C-atraso-partilhado-13 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3326 replica=server-a]
+2026-12-26 18:02:17,803 C-atraso-partilhado-13 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.003 s)
+2026-12-26 18:02:17,807 C-atraso-partilhado-13 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3327 replica=server-b]
+2026-12-26 18:02:17,811 C-atraso-partilhado-13 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.004 s) [charge_id=3328 replica=server-b]
+2026-12-26 18:02:19,820 C-atraso-partilhado-13 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.008 s)
+2026-12-26 18:02:19,829 C-atraso-partilhado-13 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=3329 replica=server-a]
+2026-12-26 18:02:19,837 C-atraso-partilhado-13 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.008 s) [charge_id=3330 replica=server-a]
+2026-12-26 18:02:19,842 C-atraso-partilhado-13 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.005 s) [charge_id=3331 replica=server-b]
+2026-12-26 18:02:19,846 C-atraso-partilhado-13 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.004 s) [charge_id=3332 replica=server-a]
+2026-12-26 18:02:21,851 C-atraso-partilhado-13 pedido 8 tentativa 1/3 jsonrpc_id=11 -> timeout (2.004 s)
+2026-12-26 18:02:21,862 C-atraso-partilhado-13 pedido 8 tentativa 2/3 jsonrpc_id=12 -> ok (0.011 s) [charge_id=3333 replica=server-b]
+2026-12-26 18:02:21,873 C-atraso-partilhado-13 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.011 s) [charge_id=3334 replica=server-b]
+2026-12-26 18:02:21,880 C-atraso-partilhado-13 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.007 s) [charge_id=3335 replica=server-a]
+2026-12-26 18:02:23,884 C-atraso-partilhado-13 pedido 11 tentativa 1/3 jsonrpc_id=15 -> timeout (2.003 s)
+2026-12-26 18:02:23,895 C-atraso-partilhado-13 pedido 11 tentativa 2/3 jsonrpc_id=16 -> ok (0.011 s) [charge_id=3336 replica=server-b]
+2026-12-26 18:02:23,905 C-atraso-partilhado-13 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.010 s) [charge_id=3337 replica=server-b]
+2026-12-26 18:02:25,910 C-atraso-partilhado-13 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.004 s)
+2026-12-26 18:02:25,921 C-atraso-partilhado-13 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.010 s) [charge_id=3338 replica=server-a]
+2026-12-26 18:02:25,931 C-atraso-partilhado-13 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.010 s) [charge_id=3339 replica=server-a]
+2026-12-26 18:02:25,938 C-atraso-partilhado-13 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.007 s) [charge_id=3340 replica=server-b]
+2026-12-26 18:02:27,942 C-atraso-partilhado-13 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.004 s)
+2026-12-26 18:02:27,952 C-atraso-partilhado-13 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.010 s) [charge_id=3341 replica=server-a]
+2026-12-26 18:02:27,963 C-atraso-partilhado-13 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.010 s) [charge_id=3342 replica=server-a]
+2026-12-26 18:02:27,969 C-atraso-partilhado-13 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.006 s) [charge_id=3343 replica=server-b]
+2026-12-26 18:02:27,974 C-atraso-partilhado-13 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.005 s) [charge_id=3344 replica=server-a]
+2026-12-26 18:02:27,979 C-atraso-partilhado-13 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.005 s) [charge_id=3345 replica=server-b]
+2026-12-26 18:02:27,980 C-atraso-partilhado-13: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-8bb57292bc38 Creating 
+ Container ensaio-mcp-client-run-8bb57292bc38 Created 
+2026-12-26 18:02:28,788 C-atraso-partilhado-14 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3346 replica=server-b]
+2026-12-26 18:02:30,792 C-atraso-partilhado-14 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.004 s)
+2026-12-26 18:02:30,795 C-atraso-partilhado-14 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3347 replica=server-a]
+2026-12-26 18:02:30,799 C-atraso-partilhado-14 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3348 replica=server-a]
+2026-12-26 18:02:32,802 C-atraso-partilhado-14 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:02:32,810 C-atraso-partilhado-14 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.007 s) [charge_id=3349 replica=server-b]
+2026-12-26 18:02:32,815 C-atraso-partilhado-14 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=3350 replica=server-b]
+2026-12-26 18:02:34,825 C-atraso-partilhado-14 pedido 6 tentativa 1/3 jsonrpc_id=9 -> timeout (2.009 s)
+2026-12-26 18:02:34,836 C-atraso-partilhado-14 pedido 6 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=3351 replica=server-a]
+2026-12-26 18:02:34,847 C-atraso-partilhado-14 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3352 replica=server-a]
+2026-12-26 18:02:34,855 C-atraso-partilhado-14 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.007 s) [charge_id=3353 replica=server-b]
+2026-12-26 18:02:34,860 C-atraso-partilhado-14 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.005 s) [charge_id=3354 replica=server-a]
+2026-12-26 18:02:34,864 C-atraso-partilhado-14 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=3355 replica=server-b]
+2026-12-26 18:02:34,868 C-atraso-partilhado-14 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3356 replica=server-a]
+2026-12-26 18:02:34,871 C-atraso-partilhado-14 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=3357 replica=server-b]
+2026-12-26 18:02:34,875 C-atraso-partilhado-14 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=3358 replica=server-a]
+2026-12-26 18:02:34,878 C-atraso-partilhado-14 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.003 s) [charge_id=3359 replica=server-b]
+2026-12-26 18:02:36,882 C-atraso-partilhado-14 pedido 15 tentativa 1/3 jsonrpc_id=19 -> timeout (2.004 s)
+2026-12-26 18:02:36,894 C-atraso-partilhado-14 pedido 15 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=3360 replica=server-a]
+2026-12-26 18:02:38,899 C-atraso-partilhado-14 pedido 16 tentativa 1/3 jsonrpc_id=21 -> timeout (2.005 s)
+2026-12-26 18:02:38,910 C-atraso-partilhado-14 pedido 16 tentativa 2/3 jsonrpc_id=22 -> ok (0.011 s) [charge_id=3361 replica=server-a]
+2026-12-26 18:02:40,913 C-atraso-partilhado-14 pedido 17 tentativa 1/3 jsonrpc_id=23 -> timeout (2.003 s)
+2026-12-26 18:02:40,924 C-atraso-partilhado-14 pedido 17 tentativa 2/3 jsonrpc_id=24 -> ok (0.010 s) [charge_id=3362 replica=server-a]
+2026-12-26 18:02:40,934 C-atraso-partilhado-14 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.010 s) [charge_id=3363 replica=server-a]
+2026-12-26 18:02:40,940 C-atraso-partilhado-14 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.006 s) [charge_id=3364 replica=server-b]
+2026-12-26 18:02:42,949 C-atraso-partilhado-14 pedido 20 tentativa 1/3 jsonrpc_id=27 -> timeout (2.008 s)
+2026-12-26 18:02:42,958 C-atraso-partilhado-14 pedido 20 tentativa 2/3 jsonrpc_id=28 -> ok (0.009 s) [charge_id=3365 replica=server-a]
+2026-12-26 18:02:42,959 C-atraso-partilhado-14: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-f7f13e0f323e Creating 
+ Container ensaio-mcp-client-run-f7f13e0f323e Created 
+2026-12-26 18:02:45,799 C-atraso-partilhado-15 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.004 s)
+2026-12-26 18:02:45,824 C-atraso-partilhado-15 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.024 s) [charge_id=3366 replica=server-b]
+2026-12-26 18:02:45,828 C-atraso-partilhado-15 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3367 replica=server-b]
+2026-12-26 18:02:45,831 C-atraso-partilhado-15 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3368 replica=server-a]
+2026-12-26 18:02:47,844 C-atraso-partilhado-15 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.013 s)
+2026-12-26 18:02:47,860 C-atraso-partilhado-15 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.015 s) [charge_id=3369 replica=server-b]
+2026-12-26 18:02:49,866 C-atraso-partilhado-15 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.006 s)
+2026-12-26 18:02:49,877 C-atraso-partilhado-15 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3370 replica=server-b]
+2026-12-26 18:02:51,883 C-atraso-partilhado-15 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.006 s)
+2026-12-26 18:02:51,895 C-atraso-partilhado-15 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.012 s) [charge_id=3371 replica=server-b]
+2026-12-26 18:02:51,906 C-atraso-partilhado-15 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.011 s) [charge_id=3372 replica=server-b]
+2026-12-26 18:02:51,914 C-atraso-partilhado-15 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.007 s) [charge_id=3373 replica=server-a]
+2026-12-26 18:02:51,919 C-atraso-partilhado-15 pedido 9 tentativa 1/3 jsonrpc_id=14 -> ok (0.005 s) [charge_id=3374 replica=server-b]
+2026-12-26 18:02:51,923 C-atraso-partilhado-15 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3375 replica=server-a]
+2026-12-26 18:02:51,927 C-atraso-partilhado-15 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.004 s) [charge_id=3376 replica=server-b]
+2026-12-26 18:02:53,940 C-atraso-partilhado-15 pedido 12 tentativa 1/3 jsonrpc_id=17 -> timeout (2.013 s)
+2026-12-26 18:02:53,953 C-atraso-partilhado-15 pedido 12 tentativa 2/3 jsonrpc_id=18 -> ok (0.012 s) [charge_id=3377 replica=server-a]
+2026-12-26 18:02:53,964 C-atraso-partilhado-15 pedido 13 tentativa 1/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3378 replica=server-a]
+2026-12-26 18:02:53,971 C-atraso-partilhado-15 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.007 s) [charge_id=3379 replica=server-b]
+2026-12-26 18:02:53,977 C-atraso-partilhado-15 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.005 s) [charge_id=3380 replica=server-a]
+2026-12-26 18:02:53,981 C-atraso-partilhado-15 pedido 16 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=3381 replica=server-b]
+2026-12-26 18:02:53,985 C-atraso-partilhado-15 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=3382 replica=server-a]
+2026-12-26 18:02:53,988 C-atraso-partilhado-15 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3383 replica=server-b]
+2026-12-26 18:02:53,991 C-atraso-partilhado-15 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=3384 replica=server-a]
+2026-12-26 18:02:55,998 C-atraso-partilhado-15 pedido 20 tentativa 1/3 jsonrpc_id=26 -> timeout (2.007 s)
+2026-12-26 18:02:56,010 C-atraso-partilhado-15 pedido 20 tentativa 2/3 jsonrpc_id=27 -> ok (0.011 s) [charge_id=3385 replica=server-b]
+2026-12-26 18:02:56,011 C-atraso-partilhado-15: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-86bd8046aa43 Creating 
+ Container ensaio-mcp-client-run-86bd8046aa43 Created 
+2026-12-26 18:02:58,806 C-atraso-partilhado-16 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.010 s)
+2026-12-26 18:02:58,828 C-atraso-partilhado-16 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.023 s) [charge_id=3386 replica=server-a]
+2026-12-26 18:02:58,832 C-atraso-partilhado-16 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3387 replica=server-a]
+2026-12-26 18:03:00,836 C-atraso-partilhado-16 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.004 s)
+2026-12-26 18:03:00,840 C-atraso-partilhado-16 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.004 s) [charge_id=3388 replica=server-b]
+2026-12-26 18:03:02,842 C-atraso-partilhado-16 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.002 s)
+2026-12-26 18:03:02,850 C-atraso-partilhado-16 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.007 s) [charge_id=3389 replica=server-b]
+2026-12-26 18:03:04,851 C-atraso-partilhado-16 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.002 s)
+2026-12-26 18:03:04,857 C-atraso-partilhado-16 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.006 s) [charge_id=3390 replica=server-b]
+2026-12-26 18:03:04,866 C-atraso-partilhado-16 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.008 s) [charge_id=3391 replica=server-b]
+2026-12-26 18:03:04,870 C-atraso-partilhado-16 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3392 replica=server-a]
+2026-12-26 18:03:04,873 C-atraso-partilhado-16 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=3393 replica=server-b]
+2026-12-26 18:03:06,877 C-atraso-partilhado-16 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.004 s)
+2026-12-26 18:03:06,883 C-atraso-partilhado-16 pedido 9 tentativa 2/3 jsonrpc_id=15 -> ok (0.006 s) [charge_id=3394 replica=server-a]
+2026-12-26 18:03:08,886 C-atraso-partilhado-16 pedido 10 tentativa 1/3 jsonrpc_id=16 -> timeout (2.003 s)
+2026-12-26 18:03:08,894 C-atraso-partilhado-16 pedido 10 tentativa 2/3 jsonrpc_id=17 -> ok (0.008 s) [charge_id=3395 replica=server-a]
+2026-12-26 18:03:08,900 C-atraso-partilhado-16 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=3396 replica=server-a]
+2026-12-26 18:03:10,903 C-atraso-partilhado-16 pedido 12 tentativa 1/3 jsonrpc_id=19 -> timeout (2.004 s)
+2026-12-26 18:03:10,915 C-atraso-partilhado-16 pedido 12 tentativa 2/3 jsonrpc_id=20 -> ok (0.012 s) [charge_id=3397 replica=server-b]
+2026-12-26 18:03:10,926 C-atraso-partilhado-16 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3398 replica=server-b]
+2026-12-26 18:03:12,937 C-atraso-partilhado-16 pedido 14 tentativa 1/3 jsonrpc_id=22 -> timeout (2.011 s)
+2026-12-26 18:03:12,950 C-atraso-partilhado-16 pedido 14 tentativa 2/3 jsonrpc_id=23 -> ok (0.012 s) [charge_id=3399 replica=server-a]
+2026-12-26 18:03:12,962 C-atraso-partilhado-16 pedido 15 tentativa 1/3 jsonrpc_id=24 -> ok (0.012 s) [charge_id=3400 replica=server-a]
+2026-12-26 18:03:12,969 C-atraso-partilhado-16 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.007 s) [charge_id=3401 replica=server-b]
+2026-12-26 18:03:14,975 C-atraso-partilhado-16 pedido 17 tentativa 1/3 jsonrpc_id=26 -> timeout (2.006 s)
+2026-12-26 18:03:14,986 C-atraso-partilhado-16 pedido 17 tentativa 2/3 jsonrpc_id=27 -> ok (0.011 s) [charge_id=3402 replica=server-a]
+2026-12-26 18:03:14,992 C-atraso-partilhado-16 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.007 s) [charge_id=3403 replica=server-a]
+2026-12-26 18:03:14,997 C-atraso-partilhado-16 pedido 19 tentativa 1/3 jsonrpc_id=29 -> ok (0.005 s) [charge_id=3404 replica=server-b]
+2026-12-26 18:03:15,002 C-atraso-partilhado-16 pedido 20 tentativa 1/3 jsonrpc_id=30 -> ok (0.005 s) [charge_id=3405 replica=server-a]
+2026-12-26 18:03:15,003 C-atraso-partilhado-16: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-b5f804ce4360 Creating 
+ Container ensaio-mcp-client-run-b5f804ce4360 Created 
+2026-12-26 18:03:17,787 C-atraso-partilhado-17 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.006 s)
+2026-12-26 18:03:17,838 C-atraso-partilhado-17 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.050 s) [charge_id=3406 replica=server-a]
+2026-12-26 18:03:19,848 C-atraso-partilhado-17 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.010 s)
+2026-12-26 18:03:19,859 C-atraso-partilhado-17 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.011 s) [charge_id=3407 replica=server-a]
+2026-12-26 18:03:19,870 C-atraso-partilhado-17 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=3408 replica=server-a]
+2026-12-26 18:03:21,875 C-atraso-partilhado-17 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.005 s)
+2026-12-26 18:03:21,886 C-atraso-partilhado-17 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.011 s) [charge_id=3409 replica=server-b]
+2026-12-26 18:03:21,897 C-atraso-partilhado-17 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3410 replica=server-b]
+2026-12-26 18:03:21,904 C-atraso-partilhado-17 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=3411 replica=server-a]
+2026-12-26 18:03:21,909 C-atraso-partilhado-17 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=3412 replica=server-b]
+2026-12-26 18:03:21,914 C-atraso-partilhado-17 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=3413 replica=server-a]
+2026-12-26 18:03:21,918 C-atraso-partilhado-17 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3414 replica=server-b]
+2026-12-26 18:03:23,925 C-atraso-partilhado-17 pedido 10 tentativa 1/3 jsonrpc_id=14 -> timeout (2.007 s)
+2026-12-26 18:03:23,936 C-atraso-partilhado-17 pedido 10 tentativa 2/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=3415 replica=server-a]
+2026-12-26 18:03:23,946 C-atraso-partilhado-17 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=3416 replica=server-a]
+2026-12-26 18:03:23,953 C-atraso-partilhado-17 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=3417 replica=server-b]
+2026-12-26 18:03:25,955 C-atraso-partilhado-17 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.002 s)
+2026-12-26 18:03:25,967 C-atraso-partilhado-17 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3418 replica=server-a]
+2026-12-26 18:03:27,971 C-atraso-partilhado-17 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.004 s)
+2026-12-26 18:03:27,982 C-atraso-partilhado-17 pedido 14 tentativa 2/3 jsonrpc_id=21 -> ok (0.010 s) [charge_id=3419 replica=server-a]
+2026-12-26 18:03:27,992 C-atraso-partilhado-17 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3420 replica=server-a]
+2026-12-26 18:03:27,998 C-atraso-partilhado-17 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.006 s) [charge_id=3421 replica=server-b]
+2026-12-26 18:03:28,003 C-atraso-partilhado-17 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=3422 replica=server-a]
+2026-12-26 18:03:28,007 C-atraso-partilhado-17 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=3423 replica=server-b]
+2026-12-26 18:03:28,011 C-atraso-partilhado-17 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=3424 replica=server-a]
+2026-12-26 18:03:28,015 C-atraso-partilhado-17 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.003 s) [charge_id=3425 replica=server-b]
+2026-12-26 18:03:28,015 C-atraso-partilhado-17: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-f69e808d6e0c Creating 
+ Container ensaio-mcp-client-run-f69e808d6e0c Created 
+2026-12-26 18:03:28,803 C-atraso-partilhado-18 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.024 s) [charge_id=3426 replica=server-b]
+2026-12-26 18:03:28,806 C-atraso-partilhado-18 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.004 s) [charge_id=3427 replica=server-a]
+2026-12-26 18:03:30,818 C-atraso-partilhado-18 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.011 s)
+2026-12-26 18:03:30,829 C-atraso-partilhado-18 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.011 s) [charge_id=3428 replica=server-b]
+2026-12-26 18:03:30,839 C-atraso-partilhado-18 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.010 s) [charge_id=3429 replica=server-b]
+2026-12-26 18:03:30,845 C-atraso-partilhado-18 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.006 s) [charge_id=3430 replica=server-a]
+2026-12-26 18:03:30,850 C-atraso-partilhado-18 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.005 s) [charge_id=3431 replica=server-b]
+2026-12-26 18:03:32,855 C-atraso-partilhado-18 pedido 7 tentativa 1/3 jsonrpc_id=9 -> timeout (2.005 s)
+2026-12-26 18:03:32,867 C-atraso-partilhado-18 pedido 7 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=3432 replica=server-a]
+2026-12-26 18:03:32,877 C-atraso-partilhado-18 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3433 replica=server-a]
+2026-12-26 18:03:32,885 C-atraso-partilhado-18 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.007 s) [charge_id=3434 replica=server-b]
+2026-12-26 18:03:32,890 C-atraso-partilhado-18 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.005 s) [charge_id=3435 replica=server-a]
+2026-12-26 18:03:32,895 C-atraso-partilhado-18 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=3436 replica=server-b]
+2026-12-26 18:03:32,899 C-atraso-partilhado-18 pedido 12 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3437 replica=server-a]
+2026-12-26 18:03:34,911 C-atraso-partilhado-18 pedido 13 tentativa 1/3 jsonrpc_id=16 -> timeout (2.012 s)
+2026-12-26 18:03:34,921 C-atraso-partilhado-18 pedido 13 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=3438 replica=server-b]
+2026-12-26 18:03:34,932 C-atraso-partilhado-18 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3439 replica=server-b]
+2026-12-26 18:03:36,935 C-atraso-partilhado-18 pedido 15 tentativa 1/3 jsonrpc_id=19 -> timeout (2.003 s)
+2026-12-26 18:03:36,945 C-atraso-partilhado-18 pedido 15 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=3440 replica=server-a]
+2026-12-26 18:03:36,955 C-atraso-partilhado-18 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.010 s) [charge_id=3441 replica=server-a]
+2026-12-26 18:03:38,962 C-atraso-partilhado-18 pedido 17 tentativa 1/3 jsonrpc_id=22 -> timeout (2.006 s)
+2026-12-26 18:03:38,973 C-atraso-partilhado-18 pedido 17 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3442 replica=server-b]
+2026-12-26 18:03:38,983 C-atraso-partilhado-18 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.010 s) [charge_id=3443 replica=server-b]
+2026-12-26 18:03:40,988 C-atraso-partilhado-18 pedido 19 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:03:40,997 C-atraso-partilhado-18 pedido 19 tentativa 2/3 jsonrpc_id=26 -> ok (0.008 s) [charge_id=3444 replica=server-a]
+2026-12-26 18:03:41,006 C-atraso-partilhado-18 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=3445 replica=server-a]
+2026-12-26 18:03:41,007 C-atraso-partilhado-18: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-433aa217a578 Creating 
+ Container ensaio-mcp-client-run-433aa217a578 Created 
+2026-12-26 18:03:41,822 C-atraso-partilhado-19 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3446 replica=server-a]
+2026-12-26 18:03:41,826 C-atraso-partilhado-19 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=3447 replica=server-b]
+2026-12-26 18:03:41,828 C-atraso-partilhado-19 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3448 replica=server-a]
+2026-12-26 18:03:41,831 C-atraso-partilhado-19 pedido 4 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3449 replica=server-b]
+2026-12-26 18:03:43,834 C-atraso-partilhado-19 pedido 5 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:03:43,838 C-atraso-partilhado-19 pedido 5 tentativa 2/3 jsonrpc_id=7 -> ok (0.004 s) [charge_id=3450 replica=server-a]
+2026-12-26 18:03:45,846 C-atraso-partilhado-19 pedido 6 tentativa 1/3 jsonrpc_id=8 -> timeout (2.008 s)
+2026-12-26 18:03:45,857 C-atraso-partilhado-19 pedido 6 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3451 replica=server-a]
+2026-12-26 18:03:45,866 C-atraso-partilhado-19 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.009 s) [charge_id=3452 replica=server-a]
+2026-12-26 18:03:45,872 C-atraso-partilhado-19 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.006 s) [charge_id=3453 replica=server-b]
+2026-12-26 18:03:45,877 C-atraso-partilhado-19 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=3454 replica=server-a]
+2026-12-26 18:03:45,882 C-atraso-partilhado-19 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3455 replica=server-b]
+2026-12-26 18:03:47,895 C-atraso-partilhado-19 pedido 11 tentativa 1/3 jsonrpc_id=14 -> timeout (2.013 s)
+2026-12-26 18:03:47,909 C-atraso-partilhado-19 pedido 11 tentativa 2/3 jsonrpc_id=15 -> ok (0.014 s) [charge_id=3456 replica=server-a]
+2026-12-26 18:03:47,919 C-atraso-partilhado-19 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=3457 replica=server-a]
+2026-12-26 18:03:47,925 C-atraso-partilhado-19 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=3458 replica=server-b]
+2026-12-26 18:03:47,930 C-atraso-partilhado-19 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3459 replica=server-a]
+2026-12-26 18:03:47,935 C-atraso-partilhado-19 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=3460 replica=server-b]
+2026-12-26 18:03:47,939 C-atraso-partilhado-19 pedido 16 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=3461 replica=server-a]
+2026-12-26 18:03:47,942 C-atraso-partilhado-19 pedido 17 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=3462 replica=server-b]
+2026-12-26 18:03:47,945 C-atraso-partilhado-19 pedido 18 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=3463 replica=server-a]
+2026-12-26 18:03:47,948 C-atraso-partilhado-19 pedido 19 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=3464 replica=server-b]
+2026-12-26 18:03:47,951 C-atraso-partilhado-19 pedido 20 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3465 replica=server-a]
+2026-12-26 18:03:47,951 C-atraso-partilhado-19: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-0166280d2bfa Creating 
+ Container ensaio-mcp-client-run-0166280d2bfa Created 
+2026-12-26 18:03:50,752 C-atraso-partilhado-20 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.009 s)
+2026-12-26 18:03:50,804 C-atraso-partilhado-20 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.051 s) [charge_id=3466 replica=server-a]
+2026-12-26 18:03:52,806 C-atraso-partilhado-20 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.002 s)
+2026-12-26 18:03:52,818 C-atraso-partilhado-20 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.012 s) [charge_id=3467 replica=server-a]
+2026-12-26 18:03:54,823 C-atraso-partilhado-20 pedido 3 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:03:54,830 C-atraso-partilhado-20 pedido 3 tentativa 2/3 jsonrpc_id=7 -> ok (0.007 s) [charge_id=3468 replica=server-a]
+2026-12-26 18:03:56,834 C-atraso-partilhado-20 pedido 4 tentativa 1/3 jsonrpc_id=8 -> timeout (2.003 s)
+2026-12-26 18:03:56,837 C-atraso-partilhado-20 pedido 4 tentativa 2/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=3469 replica=server-a]
+2026-12-26 18:03:56,840 C-atraso-partilhado-20 pedido 5 tentativa 1/3 jsonrpc_id=10 -> ok (0.003 s) [charge_id=3470 replica=server-a]
+2026-12-26 18:03:56,843 C-atraso-partilhado-20 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.003 s) [charge_id=3471 replica=server-b]
+2026-12-26 18:03:56,846 C-atraso-partilhado-20 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.002 s) [charge_id=3472 replica=server-a]
+2026-12-26 18:03:56,848 C-atraso-partilhado-20 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.002 s) [charge_id=3473 replica=server-b]
+2026-12-26 18:03:58,851 C-atraso-partilhado-20 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.003 s)
+2026-12-26 18:03:58,856 C-atraso-partilhado-20 pedido 9 tentativa 2/3 jsonrpc_id=15 -> ok (0.005 s) [charge_id=3474 replica=server-a]
+2026-12-26 18:04:00,859 C-atraso-partilhado-20 pedido 10 tentativa 1/3 jsonrpc_id=16 -> timeout (2.003 s)
+2026-12-26 18:04:00,869 C-atraso-partilhado-20 pedido 10 tentativa 2/3 jsonrpc_id=17 -> ok (0.010 s) [charge_id=3475 replica=server-a]
+2026-12-26 18:04:00,879 C-atraso-partilhado-20 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.009 s) [charge_id=3476 replica=server-a]
+2026-12-26 18:04:00,884 C-atraso-partilhado-20 pedido 12 tentativa 1/3 jsonrpc_id=19 -> ok (0.006 s) [charge_id=3477 replica=server-b]
+2026-12-26 18:04:00,890 C-atraso-partilhado-20 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=3478 replica=server-a]
+2026-12-26 18:04:02,897 C-atraso-partilhado-20 pedido 14 tentativa 1/3 jsonrpc_id=21 -> timeout (2.007 s)
+2026-12-26 18:04:02,907 C-atraso-partilhado-20 pedido 14 tentativa 2/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3479 replica=server-b]
+2026-12-26 18:04:02,914 C-atraso-partilhado-20 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.007 s) [charge_id=3480 replica=server-b]
+2026-12-26 18:04:02,919 C-atraso-partilhado-20 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=3481 replica=server-a]
+2026-12-26 18:04:02,923 C-atraso-partilhado-20 pedido 17 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=3482 replica=server-b]
+2026-12-26 18:04:04,937 C-atraso-partilhado-20 pedido 18 tentativa 1/3 jsonrpc_id=26 -> timeout (2.014 s)
+2026-12-26 18:04:04,948 C-atraso-partilhado-20 pedido 18 tentativa 2/3 jsonrpc_id=27 -> ok (0.011 s) [charge_id=3483 replica=server-a]
+2026-12-26 18:04:04,959 C-atraso-partilhado-20 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.010 s) [charge_id=3484 replica=server-a]
+2026-12-26 18:04:06,970 C-atraso-partilhado-20 pedido 20 tentativa 1/3 jsonrpc_id=29 -> timeout (2.011 s)
+2026-12-26 18:04:06,982 C-atraso-partilhado-20 pedido 20 tentativa 2/3 jsonrpc_id=30 -> ok (0.012 s) [charge_id=3485 replica=server-b]
+2026-12-26 18:04:06,984 C-atraso-partilhado-20: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-0e045a40fab4 Creating 
+ Container ensaio-mcp-client-run-0e045a40fab4 Created 
+2026-12-26 18:04:07,807 C-atraso-partilhado-21 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3486 replica=server-a]
+2026-12-26 18:04:09,816 C-atraso-partilhado-21 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.008 s)
+2026-12-26 18:04:09,821 C-atraso-partilhado-21 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.005 s) [charge_id=3487 replica=server-b]
+2026-12-26 18:04:09,826 C-atraso-partilhado-21 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.005 s) [charge_id=3488 replica=server-b]
+2026-12-26 18:04:09,829 C-atraso-partilhado-21 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.004 s) [charge_id=3489 replica=server-a]
+2026-12-26 18:04:11,833 C-atraso-partilhado-21 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.004 s)
+2026-12-26 18:04:11,837 C-atraso-partilhado-21 pedido 5 tentativa 2/3 jsonrpc_id=8 -> ok (0.003 s) [charge_id=3490 replica=server-b]
+2026-12-26 18:04:11,841 C-atraso-partilhado-21 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=3491 replica=server-b]
+2026-12-26 18:04:13,845 C-atraso-partilhado-21 pedido 7 tentativa 1/3 jsonrpc_id=10 -> timeout (2.005 s)
+2026-12-26 18:04:13,856 C-atraso-partilhado-21 pedido 7 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3492 replica=server-a]
+2026-12-26 18:04:13,870 C-atraso-partilhado-21 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.013 s) [charge_id=3493 replica=server-a]
+2026-12-26 18:04:15,883 C-atraso-partilhado-21 pedido 9 tentativa 1/3 jsonrpc_id=13 -> timeout (2.013 s)
+2026-12-26 18:04:15,894 C-atraso-partilhado-21 pedido 9 tentativa 2/3 jsonrpc_id=14 -> ok (0.011 s) [charge_id=3494 replica=server-b]
+2026-12-26 18:04:15,904 C-atraso-partilhado-21 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=3495 replica=server-b]
+2026-12-26 18:04:15,911 C-atraso-partilhado-21 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.006 s) [charge_id=3496 replica=server-a]
+2026-12-26 18:04:17,917 C-atraso-partilhado-21 pedido 12 tentativa 1/3 jsonrpc_id=17 -> timeout (2.006 s)
+2026-12-26 18:04:17,928 C-atraso-partilhado-21 pedido 12 tentativa 2/3 jsonrpc_id=18 -> ok (0.011 s) [charge_id=3497 replica=server-b]
+2026-12-26 18:04:17,938 C-atraso-partilhado-21 pedido 13 tentativa 1/3 jsonrpc_id=19 -> ok (0.010 s) [charge_id=3498 replica=server-b]
+2026-12-26 18:04:19,944 C-atraso-partilhado-21 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.006 s)
+2026-12-26 18:04:19,955 C-atraso-partilhado-21 pedido 14 tentativa 2/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3499 replica=server-a]
+2026-12-26 18:04:19,965 C-atraso-partilhado-21 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3500 replica=server-a]
+2026-12-26 18:04:21,971 C-atraso-partilhado-21 pedido 16 tentativa 1/3 jsonrpc_id=23 -> timeout (2.005 s)
+2026-12-26 18:04:21,982 C-atraso-partilhado-21 pedido 16 tentativa 2/3 jsonrpc_id=24 -> ok (0.011 s) [charge_id=3501 replica=server-b]
+2026-12-26 18:04:23,986 C-atraso-partilhado-21 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.004 s)
+2026-12-26 18:04:23,998 C-atraso-partilhado-21 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=3502 replica=server-b]
+2026-12-26 18:04:24,010 C-atraso-partilhado-21 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.012 s) [charge_id=3503 replica=server-b]
+2026-12-26 18:04:24,016 C-atraso-partilhado-21 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=3504 replica=server-a]
+2026-12-26 18:04:24,021 C-atraso-partilhado-21 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.005 s) [charge_id=3505 replica=server-b]
+2026-12-26 18:04:24,022 C-atraso-partilhado-21: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-91c755e94846 Creating 
+ Container ensaio-mcp-client-run-91c755e94846 Created 
+2026-12-26 18:04:26,812 C-atraso-partilhado-22 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.002 s)
+2026-12-26 18:04:26,836 C-atraso-partilhado-22 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.024 s) [charge_id=3506 replica=server-b]
+2026-12-26 18:04:28,845 C-atraso-partilhado-22 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.008 s)
+2026-12-26 18:04:28,854 C-atraso-partilhado-22 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.009 s) [charge_id=3507 replica=server-b]
+2026-12-26 18:04:30,859 C-atraso-partilhado-22 pedido 3 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:04:30,870 C-atraso-partilhado-22 pedido 3 tentativa 2/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3508 replica=server-b]
+2026-12-26 18:04:30,879 C-atraso-partilhado-22 pedido 4 tentativa 1/3 jsonrpc_id=8 -> ok (0.010 s) [charge_id=3509 replica=server-b]
+2026-12-26 18:04:32,886 C-atraso-partilhado-22 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.006 s)
+2026-12-26 18:04:32,897 C-atraso-partilhado-22 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=3510 replica=server-a]
+2026-12-26 18:04:32,908 C-atraso-partilhado-22 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3511 replica=server-a]
+2026-12-26 18:04:32,914 C-atraso-partilhado-22 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=3512 replica=server-b]
+2026-12-26 18:04:32,919 C-atraso-partilhado-22 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.005 s) [charge_id=3513 replica=server-a]
+2026-12-26 18:04:32,923 C-atraso-partilhado-22 pedido 9 tentativa 1/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=3514 replica=server-b]
+2026-12-26 18:04:32,927 C-atraso-partilhado-22 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3515 replica=server-a]
+2026-12-26 18:04:34,931 C-atraso-partilhado-22 pedido 11 tentativa 1/3 jsonrpc_id=16 -> timeout (2.005 s)
+2026-12-26 18:04:34,941 C-atraso-partilhado-22 pedido 11 tentativa 2/3 jsonrpc_id=17 -> ok (0.009 s) [charge_id=3516 replica=server-b]
+2026-12-26 18:04:36,947 C-atraso-partilhado-22 pedido 12 tentativa 1/3 jsonrpc_id=18 -> timeout (2.006 s)
+2026-12-26 18:04:36,958 C-atraso-partilhado-22 pedido 12 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3517 replica=server-b]
+2026-12-26 18:04:36,968 C-atraso-partilhado-22 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.010 s) [charge_id=3518 replica=server-b]
+2026-12-26 18:04:36,974 C-atraso-partilhado-22 pedido 14 tentativa 1/3 jsonrpc_id=21 -> ok (0.006 s) [charge_id=3519 replica=server-a]
+2026-12-26 18:04:36,979 C-atraso-partilhado-22 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=3520 replica=server-b]
+2026-12-26 18:04:36,983 C-atraso-partilhado-22 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=3521 replica=server-a]
+2026-12-26 18:04:36,987 C-atraso-partilhado-22 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.004 s) [charge_id=3522 replica=server-b]
+2026-12-26 18:04:36,990 C-atraso-partilhado-22 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=3523 replica=server-a]
+2026-12-26 18:04:36,994 C-atraso-partilhado-22 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.003 s) [charge_id=3524 replica=server-b]
+2026-12-26 18:04:36,997 C-atraso-partilhado-22 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.003 s) [charge_id=3525 replica=server-a]
+2026-12-26 18:04:36,998 C-atraso-partilhado-22: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-5ea3c2aa008c Creating 
+ Container ensaio-mcp-client-run-5ea3c2aa008c Created 
+2026-12-26 18:04:39,786 C-atraso-partilhado-23 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.008 s)
+2026-12-26 18:04:39,811 C-atraso-partilhado-23 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.025 s) [charge_id=3526 replica=server-a]
+2026-12-26 18:04:39,815 C-atraso-partilhado-23 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=3527 replica=server-a]
+2026-12-26 18:04:39,818 C-atraso-partilhado-23 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3528 replica=server-b]
+2026-12-26 18:04:39,821 C-atraso-partilhado-23 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.003 s) [charge_id=3529 replica=server-a]
+2026-12-26 18:04:39,823 C-atraso-partilhado-23 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=3530 replica=server-b]
+2026-12-26 18:04:39,826 C-atraso-partilhado-23 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.003 s) [charge_id=3531 replica=server-a]
+2026-12-26 18:04:39,828 C-atraso-partilhado-23 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.002 s) [charge_id=3532 replica=server-b]
+2026-12-26 18:04:41,832 C-atraso-partilhado-23 pedido 8 tentativa 1/3 jsonrpc_id=10 -> timeout (2.004 s)
+2026-12-26 18:04:41,840 C-atraso-partilhado-23 pedido 8 tentativa 2/3 jsonrpc_id=11 -> ok (0.007 s) [charge_id=3533 replica=server-a]
+2026-12-26 18:04:41,844 C-atraso-partilhado-23 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3534 replica=server-a]
+2026-12-26 18:04:41,847 C-atraso-partilhado-23 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=3535 replica=server-b]
+2026-12-26 18:04:41,850 C-atraso-partilhado-23 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=3536 replica=server-a]
+2026-12-26 18:04:41,853 C-atraso-partilhado-23 pedido 12 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=3537 replica=server-b]
+2026-12-26 18:04:43,857 C-atraso-partilhado-23 pedido 13 tentativa 1/3 jsonrpc_id=16 -> timeout (2.004 s)
+2026-12-26 18:04:43,867 C-atraso-partilhado-23 pedido 13 tentativa 2/3 jsonrpc_id=17 -> ok (0.010 s) [charge_id=3538 replica=server-a]
+2026-12-26 18:04:45,871 C-atraso-partilhado-23 pedido 14 tentativa 1/3 jsonrpc_id=18 -> timeout (2.003 s)
+2026-12-26 18:04:45,882 C-atraso-partilhado-23 pedido 14 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3539 replica=server-a]
+2026-12-26 18:04:45,893 C-atraso-partilhado-23 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=3540 replica=server-a]
+2026-12-26 18:04:45,899 C-atraso-partilhado-23 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.006 s) [charge_id=3541 replica=server-b]
+2026-12-26 18:04:45,904 C-atraso-partilhado-23 pedido 17 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=3542 replica=server-a]
+2026-12-26 18:04:45,908 C-atraso-partilhado-23 pedido 18 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=3543 replica=server-b]
+2026-12-26 18:04:45,912 C-atraso-partilhado-23 pedido 19 tentativa 1/3 jsonrpc_id=24 -> ok (0.004 s) [charge_id=3544 replica=server-a]
+2026-12-26 18:04:47,917 C-atraso-partilhado-23 pedido 20 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:04:47,927 C-atraso-partilhado-23 pedido 20 tentativa 2/3 jsonrpc_id=26 -> ok (0.009 s) [charge_id=3545 replica=server-b]
+2026-12-26 18:04:47,928 C-atraso-partilhado-23: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-5e94f446d1c1 Creating 
+ Container ensaio-mcp-client-run-5e94f446d1c1 Created 
+2026-12-26 18:04:48,749 C-atraso-partilhado-24 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3546 replica=server-a]
+2026-12-26 18:04:50,752 C-atraso-partilhado-24 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.003 s)
+2026-12-26 18:04:50,763 C-atraso-partilhado-24 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.010 s) [charge_id=3547 replica=server-b]
+2026-12-26 18:04:50,773 C-atraso-partilhado-24 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=3548 replica=server-b]
+2026-12-26 18:04:50,779 C-atraso-partilhado-24 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.006 s) [charge_id=3549 replica=server-a]
+2026-12-26 18:04:50,784 C-atraso-partilhado-24 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.005 s) [charge_id=3550 replica=server-b]
+2026-12-26 18:04:50,789 C-atraso-partilhado-24 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.004 s) [charge_id=3551 replica=server-a]
+2026-12-26 18:04:50,792 C-atraso-partilhado-24 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=3552 replica=server-b]
+2026-12-26 18:04:50,796 C-atraso-partilhado-24 pedido 8 tentativa 1/3 jsonrpc_id=10 -> ok (0.003 s) [charge_id=3553 replica=server-a]
+2026-12-26 18:04:52,806 C-atraso-partilhado-24 pedido 9 tentativa 1/3 jsonrpc_id=11 -> timeout (2.011 s)
+2026-12-26 18:04:52,813 C-atraso-partilhado-24 pedido 9 tentativa 2/3 jsonrpc_id=12 -> ok (0.007 s) [charge_id=3554 replica=server-b]
+2026-12-26 18:04:54,818 C-atraso-partilhado-24 pedido 10 tentativa 1/3 jsonrpc_id=13 -> timeout (2.005 s)
+2026-12-26 18:04:54,821 C-atraso-partilhado-24 pedido 10 tentativa 2/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=3555 replica=server-b]
+2026-12-26 18:04:54,824 C-atraso-partilhado-24 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3556 replica=server-b]
+2026-12-26 18:04:54,827 C-atraso-partilhado-24 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=3557 replica=server-a]
+2026-12-26 18:04:56,831 C-atraso-partilhado-24 pedido 13 tentativa 1/3 jsonrpc_id=17 -> timeout (2.003 s)
+2026-12-26 18:04:56,835 C-atraso-partilhado-24 pedido 13 tentativa 2/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=3558 replica=server-b]
+2026-12-26 18:04:56,840 C-atraso-partilhado-24 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=3559 replica=server-b]
+2026-12-26 18:04:56,844 C-atraso-partilhado-24 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=3560 replica=server-a]
+2026-12-26 18:04:58,849 C-atraso-partilhado-24 pedido 16 tentativa 1/3 jsonrpc_id=21 -> timeout (2.005 s)
+2026-12-26 18:04:58,860 C-atraso-partilhado-24 pedido 16 tentativa 2/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=3561 replica=server-b]
+2026-12-26 18:04:58,870 C-atraso-partilhado-24 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.010 s) [charge_id=3562 replica=server-b]
+2026-12-26 18:04:58,876 C-atraso-partilhado-24 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.006 s) [charge_id=3563 replica=server-a]
+2026-12-26 18:04:58,882 C-atraso-partilhado-24 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=3564 replica=server-b]
+2026-12-26 18:04:58,886 C-atraso-partilhado-24 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.005 s) [charge_id=3565 replica=server-a]
+2026-12-26 18:04:58,887 C-atraso-partilhado-24: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-c3db028d4ce1 Creating 
+ Container ensaio-mcp-client-run-c3db028d4ce1 Created 
+2026-12-26 18:05:01,695 C-atraso-partilhado-25 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.013 s)
+2026-12-26 18:05:01,746 C-atraso-partilhado-25 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.051 s) [charge_id=3566 replica=server-a]
+2026-12-26 18:05:01,751 C-atraso-partilhado-25 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.005 s) [charge_id=3567 replica=server-a]
+2026-12-26 18:05:03,759 C-atraso-partilhado-25 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.007 s)
+2026-12-26 18:05:03,770 C-atraso-partilhado-25 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=3568 replica=server-b]
+2026-12-26 18:05:03,781 C-atraso-partilhado-25 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3569 replica=server-b]
+2026-12-26 18:05:05,787 C-atraso-partilhado-25 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.006 s)
+2026-12-26 18:05:05,797 C-atraso-partilhado-25 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.010 s) [charge_id=3570 replica=server-a]
+2026-12-26 18:05:05,808 C-atraso-partilhado-25 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=3571 replica=server-a]
+2026-12-26 18:05:05,815 C-atraso-partilhado-25 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.006 s) [charge_id=3572 replica=server-b]
+2026-12-26 18:05:05,819 C-atraso-partilhado-25 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=3573 replica=server-a]
+2026-12-26 18:05:05,824 C-atraso-partilhado-25 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3574 replica=server-b]
+2026-12-26 18:05:05,827 C-atraso-partilhado-25 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=3575 replica=server-a]
+2026-12-26 18:05:05,831 C-atraso-partilhado-25 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3576 replica=server-b]
+2026-12-26 18:05:07,844 C-atraso-partilhado-25 pedido 12 tentativa 1/3 jsonrpc_id=16 -> timeout (2.014 s)
+2026-12-26 18:05:07,851 C-atraso-partilhado-25 pedido 12 tentativa 2/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=3577 replica=server-a]
+2026-12-26 18:05:07,858 C-atraso-partilhado-25 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.007 s) [charge_id=3578 replica=server-a]
+2026-12-26 18:05:07,863 C-atraso-partilhado-25 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=3579 replica=server-b]
+2026-12-26 18:05:07,867 C-atraso-partilhado-25 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=3580 replica=server-a]
+2026-12-26 18:05:07,870 C-atraso-partilhado-25 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=3581 replica=server-b]
+2026-12-26 18:05:07,873 C-atraso-partilhado-25 pedido 17 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=3582 replica=server-a]
+2026-12-26 18:05:07,876 C-atraso-partilhado-25 pedido 18 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=3583 replica=server-b]
+2026-12-26 18:05:07,879 C-atraso-partilhado-25 pedido 19 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=3584 replica=server-a]
+2026-12-26 18:05:07,882 C-atraso-partilhado-25 pedido 20 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=3585 replica=server-b]
+2026-12-26 18:05:07,883 C-atraso-partilhado-25: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-b0f92701f490 Creating 
+ Container ensaio-mcp-client-run-b0f92701f490 Created 
+2026-12-26 18:05:10,658 C-atraso-partilhado-26 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.009 s)
+2026-12-26 18:05:10,709 C-atraso-partilhado-26 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.050 s) [charge_id=3586 replica=server-b]
+2026-12-26 18:05:12,715 C-atraso-partilhado-26 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.006 s)
+2026-12-26 18:05:12,727 C-atraso-partilhado-26 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.013 s) [charge_id=3587 replica=server-b]
+2026-12-26 18:05:12,736 C-atraso-partilhado-26 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.009 s) [charge_id=3588 replica=server-b]
+2026-12-26 18:05:12,742 C-atraso-partilhado-26 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.005 s) [charge_id=3589 replica=server-a]
+2026-12-26 18:05:14,749 C-atraso-partilhado-26 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.007 s)
+2026-12-26 18:05:14,758 C-atraso-partilhado-26 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.010 s) [charge_id=3590 replica=server-b]
+2026-12-26 18:05:14,766 C-atraso-partilhado-26 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=3591 replica=server-b]
+2026-12-26 18:05:14,771 C-atraso-partilhado-26 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=3592 replica=server-a]
+2026-12-26 18:05:14,775 C-atraso-partilhado-26 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3593 replica=server-b]
+2026-12-26 18:05:14,779 C-atraso-partilhado-26 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3594 replica=server-a]
+2026-12-26 18:05:14,782 C-atraso-partilhado-26 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=3595 replica=server-b]
+2026-12-26 18:05:14,786 C-atraso-partilhado-26 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=3596 replica=server-a]
+2026-12-26 18:05:14,788 C-atraso-partilhado-26 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=3597 replica=server-b]
+2026-12-26 18:05:14,792 C-atraso-partilhado-26 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=3598 replica=server-a]
+2026-12-26 18:05:16,795 C-atraso-partilhado-26 pedido 14 tentativa 1/3 jsonrpc_id=18 -> timeout (2.003 s)
+2026-12-26 18:05:16,806 C-atraso-partilhado-26 pedido 14 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=3599 replica=server-b]
+2026-12-26 18:05:18,820 C-atraso-partilhado-26 pedido 15 tentativa 1/3 jsonrpc_id=20 -> timeout (2.015 s)
+2026-12-26 18:05:18,830 C-atraso-partilhado-26 pedido 15 tentativa 2/3 jsonrpc_id=21 -> ok (0.009 s) [charge_id=3600 replica=server-b]
+2026-12-26 18:05:20,834 C-atraso-partilhado-26 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.004 s)
+2026-12-26 18:05:20,845 C-atraso-partilhado-26 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3601 replica=server-b]
+2026-12-26 18:05:20,855 C-atraso-partilhado-26 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.010 s) [charge_id=3602 replica=server-b]
+2026-12-26 18:05:20,862 C-atraso-partilhado-26 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.007 s) [charge_id=3603 replica=server-a]
+2026-12-26 18:05:22,866 C-atraso-partilhado-26 pedido 19 tentativa 1/3 jsonrpc_id=26 -> timeout (2.004 s)
+2026-12-26 18:05:22,871 C-atraso-partilhado-26 pedido 19 tentativa 2/3 jsonrpc_id=27 -> ok (0.004 s) [charge_id=3604 replica=server-b]
+2026-12-26 18:05:24,874 C-atraso-partilhado-26 pedido 20 tentativa 1/3 jsonrpc_id=28 -> timeout (2.004 s)
+2026-12-26 18:05:24,878 C-atraso-partilhado-26 pedido 20 tentativa 2/3 jsonrpc_id=29 -> ok (0.003 s) [charge_id=3605 replica=server-b]
+2026-12-26 18:05:24,878 C-atraso-partilhado-26: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-bf7160e0a38d Creating 
+ Container ensaio-mcp-client-run-bf7160e0a38d Created 
+2026-12-26 18:05:27,661 C-atraso-partilhado-27 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.010 s)
+2026-12-26 18:05:27,711 C-atraso-partilhado-27 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.050 s) [charge_id=3606 replica=server-a]
+2026-12-26 18:05:29,714 C-atraso-partilhado-27 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.003 s)
+2026-12-26 18:05:29,725 C-atraso-partilhado-27 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.011 s) [charge_id=3607 replica=server-a]
+2026-12-26 18:05:29,736 C-atraso-partilhado-27 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=3608 replica=server-a]
+2026-12-26 18:05:29,743 C-atraso-partilhado-27 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.007 s) [charge_id=3609 replica=server-b]
+2026-12-26 18:05:31,747 C-atraso-partilhado-27 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 18:05:31,757 C-atraso-partilhado-27 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.009 s) [charge_id=3610 replica=server-a]
+2026-12-26 18:05:31,765 C-atraso-partilhado-27 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=3611 replica=server-a]
+2026-12-26 18:05:31,770 C-atraso-partilhado-27 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=3612 replica=server-b]
+2026-12-26 18:05:31,774 C-atraso-partilhado-27 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3613 replica=server-a]
+2026-12-26 18:05:31,778 C-atraso-partilhado-27 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3614 replica=server-b]
+2026-12-26 18:05:31,781 C-atraso-partilhado-27 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=3615 replica=server-a]
+2026-12-26 18:05:31,784 C-atraso-partilhado-27 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=3616 replica=server-b]
+2026-12-26 18:05:31,787 C-atraso-partilhado-27 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=3617 replica=server-a]
+2026-12-26 18:05:31,790 C-atraso-partilhado-27 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=3618 replica=server-b]
+2026-12-26 18:05:31,793 C-atraso-partilhado-27 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.003 s) [charge_id=3619 replica=server-a]
+2026-12-26 18:05:31,795 C-atraso-partilhado-27 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.002 s) [charge_id=3620 replica=server-b]
+2026-12-26 18:05:33,808 C-atraso-partilhado-27 pedido 16 tentativa 1/3 jsonrpc_id=20 -> timeout (2.013 s)
+2026-12-26 18:05:33,819 C-atraso-partilhado-27 pedido 16 tentativa 2/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3621 replica=server-a]
+2026-12-26 18:05:33,830 C-atraso-partilhado-27 pedido 17 tentativa 1/3 jsonrpc_id=22 -> ok (0.011 s) [charge_id=3622 replica=server-a]
+2026-12-26 18:05:33,836 C-atraso-partilhado-27 pedido 18 tentativa 1/3 jsonrpc_id=23 -> ok (0.006 s) [charge_id=3623 replica=server-b]
+2026-12-26 18:05:35,846 C-atraso-partilhado-27 pedido 19 tentativa 1/3 jsonrpc_id=24 -> timeout (2.010 s)
+2026-12-26 18:05:35,851 C-atraso-partilhado-27 pedido 19 tentativa 2/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=3624 replica=server-a]
+2026-12-26 18:05:35,856 C-atraso-partilhado-27 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.005 s) [charge_id=3625 replica=server-a]
+2026-12-26 18:05:35,857 C-atraso-partilhado-27: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-b66e2d7085f9 Creating 
+ Container ensaio-mcp-client-run-b66e2d7085f9 Created 
+2026-12-26 18:05:38,641 C-atraso-partilhado-28 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.015 s)
+2026-12-26 18:05:38,691 C-atraso-partilhado-28 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.049 s) [charge_id=3626 replica=server-a]
+2026-12-26 18:05:38,695 C-atraso-partilhado-28 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.005 s) [charge_id=3627 replica=server-a]
+2026-12-26 18:05:38,698 C-atraso-partilhado-28 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=3628 replica=server-b]
+2026-12-26 18:05:40,706 C-atraso-partilhado-28 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.007 s)
+2026-12-26 18:05:40,717 C-atraso-partilhado-28 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3629 replica=server-a]
+2026-12-26 18:05:40,727 C-atraso-partilhado-28 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.010 s) [charge_id=3630 replica=server-a]
+2026-12-26 18:05:40,733 C-atraso-partilhado-28 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.006 s) [charge_id=3631 replica=server-b]
+2026-12-26 18:05:40,738 C-atraso-partilhado-28 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=3632 replica=server-a]
+2026-12-26 18:05:40,743 C-atraso-partilhado-28 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=3633 replica=server-b]
+2026-12-26 18:05:40,747 C-atraso-partilhado-28 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3634 replica=server-a]
+2026-12-26 18:05:40,750 C-atraso-partilhado-28 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=3635 replica=server-b]
+2026-12-26 18:05:42,764 C-atraso-partilhado-28 pedido 11 tentativa 1/3 jsonrpc_id=14 -> timeout (2.013 s)
+2026-12-26 18:05:42,775 C-atraso-partilhado-28 pedido 11 tentativa 2/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=3636 replica=server-a]
+2026-12-26 18:05:42,786 C-atraso-partilhado-28 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=3637 replica=server-a]
+2026-12-26 18:05:44,791 C-atraso-partilhado-28 pedido 13 tentativa 1/3 jsonrpc_id=17 -> timeout (2.005 s)
+2026-12-26 18:05:44,801 C-atraso-partilhado-28 pedido 13 tentativa 2/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3638 replica=server-b]
+2026-12-26 18:05:46,806 C-atraso-partilhado-28 pedido 14 tentativa 1/3 jsonrpc_id=19 -> timeout (2.005 s)
+2026-12-26 18:05:46,817 C-atraso-partilhado-28 pedido 14 tentativa 2/3 jsonrpc_id=20 -> ok (0.010 s) [charge_id=3639 replica=server-b]
+2026-12-26 18:05:46,828 C-atraso-partilhado-28 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3640 replica=server-b]
+2026-12-26 18:05:48,834 C-atraso-partilhado-28 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.005 s)
+2026-12-26 18:05:48,844 C-atraso-partilhado-28 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.010 s) [charge_id=3641 replica=server-a]
+2026-12-26 18:05:50,848 C-atraso-partilhado-28 pedido 17 tentativa 1/3 jsonrpc_id=24 -> timeout (2.004 s)
+2026-12-26 18:05:50,851 C-atraso-partilhado-28 pedido 17 tentativa 2/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=3642 replica=server-a]
+2026-12-26 18:05:50,856 C-atraso-partilhado-28 pedido 18 tentativa 1/3 jsonrpc_id=26 -> ok (0.005 s) [charge_id=3643 replica=server-a]
+2026-12-26 18:05:52,859 C-atraso-partilhado-28 pedido 19 tentativa 1/3 jsonrpc_id=27 -> timeout (2.003 s)
+2026-12-26 18:05:52,863 C-atraso-partilhado-28 pedido 19 tentativa 2/3 jsonrpc_id=28 -> ok (0.004 s) [charge_id=3644 replica=server-b]
+2026-12-26 18:05:52,867 C-atraso-partilhado-28 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.004 s) [charge_id=3645 replica=server-b]
+2026-12-26 18:05:52,868 C-atraso-partilhado-28: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-c4a1c31c5486 Creating 
+ Container ensaio-mcp-client-run-c4a1c31c5486 Created 
+2026-12-26 18:05:53,660 C-atraso-partilhado-29 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.022 s) [charge_id=3646 replica=server-b]
+2026-12-26 18:05:53,663 C-atraso-partilhado-29 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=3647 replica=server-a]
+2026-12-26 18:05:53,666 C-atraso-partilhado-29 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3648 replica=server-b]
+2026-12-26 18:05:53,669 C-atraso-partilhado-29 pedido 4 tentativa 1/3 jsonrpc_id=5 -> ok (0.002 s) [charge_id=3649 replica=server-a]
+2026-12-26 18:05:53,671 C-atraso-partilhado-29 pedido 5 tentativa 1/3 jsonrpc_id=6 -> ok (0.002 s) [charge_id=3650 replica=server-b]
+2026-12-26 18:05:53,674 C-atraso-partilhado-29 pedido 6 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=3651 replica=server-a]
+2026-12-26 18:05:55,682 C-atraso-partilhado-29 pedido 7 tentativa 1/3 jsonrpc_id=8 -> timeout (2.008 s)
+2026-12-26 18:05:55,692 C-atraso-partilhado-29 pedido 7 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=3652 replica=server-b]
+2026-12-26 18:05:57,698 C-atraso-partilhado-29 pedido 8 tentativa 1/3 jsonrpc_id=10 -> timeout (2.005 s)
+2026-12-26 18:05:57,709 C-atraso-partilhado-29 pedido 8 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=3653 replica=server-b]
+2026-12-26 18:05:57,719 C-atraso-partilhado-29 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.010 s) [charge_id=3654 replica=server-b]
+2026-12-26 18:05:57,726 C-atraso-partilhado-29 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.006 s) [charge_id=3655 replica=server-a]
+2026-12-26 18:05:57,731 C-atraso-partilhado-29 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.005 s) [charge_id=3656 replica=server-b]
+2026-12-26 18:05:57,735 C-atraso-partilhado-29 pedido 12 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=3657 replica=server-a]
+2026-12-26 18:05:57,739 C-atraso-partilhado-29 pedido 13 tentativa 1/3 jsonrpc_id=16 -> ok (0.004 s) [charge_id=3658 replica=server-b]
+2026-12-26 18:05:57,742 C-atraso-partilhado-29 pedido 14 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=3659 replica=server-a]
+2026-12-26 18:05:57,745 C-atraso-partilhado-29 pedido 15 tentativa 1/3 jsonrpc_id=18 -> ok (0.003 s) [charge_id=3660 replica=server-b]
+2026-12-26 18:05:57,749 C-atraso-partilhado-29 pedido 16 tentativa 1/3 jsonrpc_id=19 -> ok (0.003 s) [charge_id=3661 replica=server-a]
+2026-12-26 18:05:59,757 C-atraso-partilhado-29 pedido 17 tentativa 1/3 jsonrpc_id=20 -> timeout (2.008 s)
+2026-12-26 18:05:59,768 C-atraso-partilhado-29 pedido 17 tentativa 2/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=3662 replica=server-b]
+2026-12-26 18:06:01,772 C-atraso-partilhado-29 pedido 18 tentativa 1/3 jsonrpc_id=22 -> timeout (2.003 s)
+2026-12-26 18:06:01,783 C-atraso-partilhado-29 pedido 18 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3663 replica=server-b]
+2026-12-26 18:06:01,795 C-atraso-partilhado-29 pedido 19 tentativa 1/3 jsonrpc_id=24 -> ok (0.011 s) [charge_id=3664 replica=server-b]
+2026-12-26 18:06:01,803 C-atraso-partilhado-29 pedido 20 tentativa 1/3 jsonrpc_id=25 -> ok (0.008 s) [charge_id=3665 replica=server-a]
+2026-12-26 18:06:01,804 C-atraso-partilhado-29: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+ Container ensaio-mcp-client-run-20c722b06ca0 Creating 
+ Container ensaio-mcp-client-run-20c722b06ca0 Created 
+2026-12-26 18:06:02,610 C-atraso-partilhado-30 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=3666 replica=server-a]
+2026-12-26 18:06:02,613 C-atraso-partilhado-30 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=3667 replica=server-b]
+2026-12-26 18:06:02,616 C-atraso-partilhado-30 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=3668 replica=server-a]
+2026-12-26 18:06:04,627 C-atraso-partilhado-30 pedido 4 tentativa 1/3 jsonrpc_id=5 -> timeout (2.011 s)
+2026-12-26 18:06:04,639 C-atraso-partilhado-30 pedido 4 tentativa 2/3 jsonrpc_id=6 -> ok (0.012 s) [charge_id=3669 replica=server-b]
+2026-12-26 18:06:04,651 C-atraso-partilhado-30 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=3670 replica=server-b]
+2026-12-26 18:06:06,660 C-atraso-partilhado-30 pedido 6 tentativa 1/3 jsonrpc_id=8 -> timeout (2.010 s)
+2026-12-26 18:06:06,669 C-atraso-partilhado-30 pedido 6 tentativa 2/3 jsonrpc_id=9 -> ok (0.009 s) [charge_id=3671 replica=server-a]
+2026-12-26 18:06:06,677 C-atraso-partilhado-30 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=3672 replica=server-a]
+2026-12-26 18:06:06,682 C-atraso-partilhado-30 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=3673 replica=server-b]
+2026-12-26 18:06:06,685 C-atraso-partilhado-30 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=3674 replica=server-a]
+2026-12-26 18:06:06,689 C-atraso-partilhado-30 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=3675 replica=server-b]
+2026-12-26 18:06:06,693 C-atraso-partilhado-30 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=3676 replica=server-a]
+2026-12-26 18:06:08,704 C-atraso-partilhado-30 pedido 12 tentativa 1/3 jsonrpc_id=15 -> timeout (2.011 s)
+2026-12-26 18:06:08,715 C-atraso-partilhado-30 pedido 12 tentativa 2/3 jsonrpc_id=16 -> ok (0.011 s) [charge_id=3677 replica=server-b]
+2026-12-26 18:06:10,724 C-atraso-partilhado-30 pedido 13 tentativa 1/3 jsonrpc_id=17 -> timeout (2.010 s)
+2026-12-26 18:06:10,735 C-atraso-partilhado-30 pedido 13 tentativa 2/3 jsonrpc_id=18 -> ok (0.010 s) [charge_id=3678 replica=server-b]
+2026-12-26 18:06:12,740 C-atraso-partilhado-30 pedido 14 tentativa 1/3 jsonrpc_id=19 -> timeout (2.005 s)
+2026-12-26 18:06:12,750 C-atraso-partilhado-30 pedido 14 tentativa 2/3 jsonrpc_id=20 -> ok (0.009 s) [charge_id=3679 replica=server-b]
+2026-12-26 18:06:12,757 C-atraso-partilhado-30 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.007 s) [charge_id=3680 replica=server-b]
+2026-12-26 18:06:14,761 C-atraso-partilhado-30 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.004 s)
+2026-12-26 18:06:14,772 C-atraso-partilhado-30 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=3681 replica=server-a]
+2026-12-26 18:06:14,783 C-atraso-partilhado-30 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.010 s) [charge_id=3682 replica=server-a]
+2026-12-26 18:06:14,789 C-atraso-partilhado-30 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.007 s) [charge_id=3683 replica=server-b]
+2026-12-26 18:06:16,801 C-atraso-partilhado-30 pedido 19 tentativa 1/3 jsonrpc_id=26 -> timeout (2.012 s)
+2026-12-26 18:06:16,807 C-atraso-partilhado-30 pedido 19 tentativa 2/3 jsonrpc_id=27 -> ok (0.006 s) [charge_id=3684 replica=server-a]
+2026-12-26 18:06:16,813 C-atraso-partilhado-30 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=3685 replica=server-a]
+2026-12-26 18:06:16,814 C-atraso-partilhado-30: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv

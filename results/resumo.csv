@@ -1,5 +1,10 @@
-condicao,repeticoes,pedidos_logicos,linhas,duplicados,pedidos_2_ou_mais_linhas,pedidos_sem_linha,duplicados_por_repeticao_media,duplicados_por_repeticao_dp,duplicados_por_repeticao_min,duplicados_por_repeticao_max,pct_pedidos_duplicados,duplicados_replica_dif_original,pct_duplicados_replica_dif_original,duplicados_replica_dif_anterior,pedidos_dup_com_repeticao_noutra_replica,pedidos_sem_resposta
-C-controlo,30,600,600,0,0,0,0.00,0.00,0,0,0.0,0,,0,0,0
-C-atraso,30,600,817,217,172,0,7.23,2.65,3,12,28.7,172,79.3,217,172,14
-C-rede,30,600,835,235,180,0,7.83,3.61,1,17,30.0,180,76.6,235,180,9
-C-atraso-cache,30,600,766,166,166,0,5.53,1.81,2,9,27.7,166,100.0,166,166,0
+condicao,repeticoes,pedidos_logicos,linhas,duplicados,pedidos_2_ou_mais_linhas,pedidos_sem_linha,duplicados_por_repeticao_media,duplicados_por_repeticao_dp,duplicados_por_repeticao_min,duplicados_por_repeticao_max,pct_pedidos_duplicados,duplicados_replica_dif_original,pct_duplicados_replica_dif_original,duplicados_replica_dif_anterior,pedidos_dup_com_repeticao_noutra_replica,pedidos_sem_resposta,pedidos_dup_com_ok,pedidos_falha_com_efeito
+C-controlo,30,600,600,0,0,0,0.00,0.00,0,0,0.0,0,,0,0,0,0,0
+C-atraso,30,600,852,252,191,0,8.40,3.08,3,18,31.8,191,75.8,252,191,15,176,15
+C-rede,30,600,841,241,184,0,8.03,2.77,3,13,30.7,184,76.3,241,184,12,172,12
+C-atraso-cache,30,600,792,192,192,0,6.40,2.39,3,12,32.0,192,100.0,192,192,0,192,0
+C-atraso-partilhado,30,600,600,0,0,0,0.00,0.00,0,0,0.0,0,,0,0,0,0,0
+C-cache-2r-aleatorio,30,600,701,101,101,0,3.37,1.73,0,7,16.8,101,100.0,101,101,0,101,0
+C-cache-3r-aleatorio,30,600,747,147,134,0,4.90,1.54,2,8,22.3,147,100.0,147,134,1,133,1
+C-mista-1t,30,600,498,0,0,102,0.00,0.00,0,0,0.0,0,,0,0,195,0,93
+C-mista-3t,30,600,706,109,98,3,3.63,1.88,0,8,16.3,98,89.9,109,98,17,91,14

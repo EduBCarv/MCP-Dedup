@@ -1,0 +1,938 @@
+ Container ensaio-mcp-client-run-b22693d44985 Creating 
+ Container ensaio-mcp-client-run-b22693d44985 Created 
+2026-12-26 18:14:28,878 C-cache-3r-aleatorio-01 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.023 s) [charge_id=4387 replica=server-a]
+2026-12-26 18:14:28,882 C-cache-3r-aleatorio-01 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.004 s) [charge_id=4388 replica=server-c]
+2026-12-26 18:14:30,892 C-cache-3r-aleatorio-01 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.010 s)
+2026-12-26 18:14:30,907 C-cache-3r-aleatorio-01 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.015 s) [charge_id=4390 replica=server-b]
+2026-12-26 18:14:30,915 C-cache-3r-aleatorio-01 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.007 s) [charge_id=4391 replica=server-c]
+2026-12-26 18:14:32,923 C-cache-3r-aleatorio-01 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.009 s)
+2026-12-26 18:14:34,928 C-cache-3r-aleatorio-01 pedido 5 tentativa 2/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 18:14:34,931 C-cache-3r-aleatorio-01 pedido 5 tentativa 3/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=4393 replica=server-a]
+2026-12-26 18:14:34,934 C-cache-3r-aleatorio-01 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.003 s) [charge_id=4394 replica=server-a]
+2026-12-26 18:14:34,937 C-cache-3r-aleatorio-01 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.003 s) [charge_id=4395 replica=server-c]
+2026-12-26 18:14:34,939 C-cache-3r-aleatorio-01 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.002 s) [charge_id=4396 replica=server-b]
+2026-12-26 18:14:34,941 C-cache-3r-aleatorio-01 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.002 s) [charge_id=4397 replica=server-b]
+2026-12-26 18:14:34,943 C-cache-3r-aleatorio-01 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.002 s) [charge_id=4398 replica=server-b]
+2026-12-26 18:14:34,945 C-cache-3r-aleatorio-01 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.002 s) [charge_id=4399 replica=server-c]
+2026-12-26 18:14:34,947 C-cache-3r-aleatorio-01 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.002 s) [charge_id=4400 replica=server-a]
+2026-12-26 18:14:34,949 C-cache-3r-aleatorio-01 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.002 s) [charge_id=4401 replica=server-c]
+2026-12-26 18:14:36,952 C-cache-3r-aleatorio-01 pedido 14 tentativa 1/3 jsonrpc_id=18 -> timeout (2.003 s)
+2026-12-26 18:14:36,957 C-cache-3r-aleatorio-01 pedido 14 tentativa 2/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=4403 replica=server-a]
+2026-12-26 18:14:36,961 C-cache-3r-aleatorio-01 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=4404 replica=server-c]
+2026-12-26 18:14:36,966 C-cache-3r-aleatorio-01 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=4405 replica=server-a]
+2026-12-26 18:14:36,969 C-cache-3r-aleatorio-01 pedido 17 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=4406 replica=server-c]
+2026-12-26 18:14:36,973 C-cache-3r-aleatorio-01 pedido 18 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=4407 replica=server-b]
+2026-12-26 18:14:38,980 C-cache-3r-aleatorio-01 pedido 19 tentativa 1/3 jsonrpc_id=24 -> timeout (2.007 s)
+2026-12-26 18:14:40,986 C-cache-3r-aleatorio-01 pedido 19 tentativa 2/3 jsonrpc_id=25 -> timeout (2.006 s)
+2026-12-26 18:14:40,996 C-cache-3r-aleatorio-01 pedido 19 tentativa 3/3 jsonrpc_id=26 -> ok (0.010 s) [charge_id=4408 replica=server-a]
+2026-12-26 18:14:43,011 C-cache-3r-aleatorio-01 pedido 20 tentativa 1/3 jsonrpc_id=27 -> timeout (2.015 s)
+2026-12-26 18:14:43,024 C-cache-3r-aleatorio-01 pedido 20 tentativa 2/3 jsonrpc_id=28 -> ok (0.013 s) [charge_id=4411 replica=server-b]
+2026-12-26 18:14:43,026 C-cache-3r-aleatorio-01: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-275ad699f93f Creating 
+ Container ensaio-mcp-client-run-275ad699f93f Created 
+2026-12-26 18:14:43,951 C-cache-3r-aleatorio-02 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4412 replica=server-a]
+2026-12-26 18:14:43,954 C-cache-3r-aleatorio-02 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4413 replica=server-c]
+2026-12-26 18:14:43,957 C-cache-3r-aleatorio-02 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=4414 replica=server-b]
+2026-12-26 18:14:43,959 C-cache-3r-aleatorio-02 pedido 4 tentativa 1/3 jsonrpc_id=5 -> ok (0.002 s) [charge_id=4415 replica=server-a]
+2026-12-26 18:14:43,961 C-cache-3r-aleatorio-02 pedido 5 tentativa 1/3 jsonrpc_id=6 -> ok (0.002 s) [charge_id=4416 replica=server-b]
+2026-12-26 18:14:43,963 C-cache-3r-aleatorio-02 pedido 6 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=4417 replica=server-c]
+2026-12-26 18:14:43,965 C-cache-3r-aleatorio-02 pedido 7 tentativa 1/3 jsonrpc_id=8 -> ok (0.002 s) [charge_id=4418 replica=server-c]
+2026-12-26 18:14:45,978 C-cache-3r-aleatorio-02 pedido 8 tentativa 1/3 jsonrpc_id=9 -> timeout (2.013 s)
+2026-12-26 18:14:45,987 C-cache-3r-aleatorio-02 pedido 8 tentativa 2/3 jsonrpc_id=10 -> ok (0.009 s) [charge_id=4419 replica=server-b]
+2026-12-26 18:14:47,992 C-cache-3r-aleatorio-02 pedido 9 tentativa 1/3 jsonrpc_id=11 -> timeout (2.005 s)
+2026-12-26 18:14:47,999 C-cache-3r-aleatorio-02 pedido 9 tentativa 2/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=4421 replica=server-c]
+2026-12-26 18:14:50,000 C-cache-3r-aleatorio-02 pedido 10 tentativa 1/3 jsonrpc_id=13 -> timeout (2.001 s)
+2026-12-26 18:14:50,003 C-cache-3r-aleatorio-02 pedido 10 tentativa 2/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=4422 replica=server-a]
+2026-12-26 18:14:50,008 C-cache-3r-aleatorio-02 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.004 s) [charge_id=4423 replica=server-b]
+2026-12-26 18:14:52,013 C-cache-3r-aleatorio-02 pedido 12 tentativa 1/3 jsonrpc_id=16 -> timeout (2.005 s)
+2026-12-26 18:14:52,021 C-cache-3r-aleatorio-02 pedido 12 tentativa 2/3 jsonrpc_id=17 -> ok (0.008 s) [charge_id=4424 replica=server-b]
+2026-12-26 18:14:54,026 C-cache-3r-aleatorio-02 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.005 s)
+2026-12-26 18:14:54,036 C-cache-3r-aleatorio-02 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.009 s) [charge_id=4425 replica=server-a]
+2026-12-26 18:14:56,039 C-cache-3r-aleatorio-02 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.003 s)
+2026-12-26 18:14:58,054 C-cache-3r-aleatorio-02 pedido 14 tentativa 2/3 jsonrpc_id=21 -> timeout (2.015 s)
+2026-12-26 18:14:58,067 C-cache-3r-aleatorio-02 pedido 14 tentativa 3/3 jsonrpc_id=22 -> ok (0.012 s) [charge_id=4428 replica=server-b]
+2026-12-26 18:15:00,072 C-cache-3r-aleatorio-02 pedido 15 tentativa 1/3 jsonrpc_id=23 -> timeout (2.005 s)
+2026-12-26 18:15:00,086 C-cache-3r-aleatorio-02 pedido 15 tentativa 2/3 jsonrpc_id=24 -> ok (0.013 s) [charge_id=4430 replica=server-a]
+2026-12-26 18:15:00,093 C-cache-3r-aleatorio-02 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.008 s) [charge_id=4431 replica=server-a]
+2026-12-26 18:15:00,099 C-cache-3r-aleatorio-02 pedido 17 tentativa 1/3 jsonrpc_id=26 -> ok (0.006 s) [charge_id=4432 replica=server-c]
+2026-12-26 18:15:00,103 C-cache-3r-aleatorio-02 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.004 s) [charge_id=4433 replica=server-c]
+2026-12-26 18:15:00,108 C-cache-3r-aleatorio-02 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.005 s) [charge_id=4434 replica=server-b]
+2026-12-26 18:15:00,112 C-cache-3r-aleatorio-02 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.003 s) [charge_id=4435 replica=server-c]
+2026-12-26 18:15:00,113 C-cache-3r-aleatorio-02: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-0cf12521de50 Creating 
+ Container ensaio-mcp-client-run-0cf12521de50 Created 
+2026-12-26 18:15:00,939 C-cache-3r-aleatorio-03 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.020 s) [charge_id=4436 replica=server-c]
+2026-12-26 18:15:00,942 C-cache-3r-aleatorio-03 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4437 replica=server-c]
+2026-12-26 18:15:02,945 C-cache-3r-aleatorio-03 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.002 s)
+2026-12-26 18:15:02,949 C-cache-3r-aleatorio-03 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.004 s) [charge_id=4438 replica=server-c]
+2026-12-26 18:15:02,953 C-cache-3r-aleatorio-03 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.004 s) [charge_id=4439 replica=server-a]
+2026-12-26 18:15:04,957 C-cache-3r-aleatorio-03 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.004 s)
+2026-12-26 18:15:06,963 C-cache-3r-aleatorio-03 pedido 5 tentativa 2/3 jsonrpc_id=8 -> timeout (2.006 s)
+2026-12-26 18:15:06,975 C-cache-3r-aleatorio-03 pedido 5 tentativa 3/3 jsonrpc_id=9 -> ok (0.012 s) [charge_id=4442 replica=server-c]
+2026-12-26 18:15:06,982 C-cache-3r-aleatorio-03 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=4443 replica=server-c]
+2026-12-26 18:15:06,988 C-cache-3r-aleatorio-03 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.006 s) [charge_id=4444 replica=server-c]
+2026-12-26 18:15:06,993 C-cache-3r-aleatorio-03 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=4445 replica=server-b]
+2026-12-26 18:15:06,997 C-cache-3r-aleatorio-03 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=4446 replica=server-b]
+2026-12-26 18:15:07,000 C-cache-3r-aleatorio-03 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=4447 replica=server-c]
+2026-12-26 18:15:09,005 C-cache-3r-aleatorio-03 pedido 11 tentativa 1/3 jsonrpc_id=15 -> timeout (2.005 s)
+2026-12-26 18:15:09,014 C-cache-3r-aleatorio-03 pedido 11 tentativa 2/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=4448 replica=server-b]
+2026-12-26 18:15:11,019 C-cache-3r-aleatorio-03 pedido 12 tentativa 1/3 jsonrpc_id=17 -> timeout (2.005 s)
+2026-12-26 18:15:11,028 C-cache-3r-aleatorio-03 pedido 12 tentativa 2/3 jsonrpc_id=18 -> ok (0.009 s) [charge_id=4449 replica=server-b]
+2026-12-26 18:15:11,037 C-cache-3r-aleatorio-03 pedido 13 tentativa 1/3 jsonrpc_id=19 -> ok (0.009 s) [charge_id=4450 replica=server-a]
+2026-12-26 18:15:13,051 C-cache-3r-aleatorio-03 pedido 14 tentativa 1/3 jsonrpc_id=20 -> timeout (2.015 s)
+2026-12-26 18:15:13,061 C-cache-3r-aleatorio-03 pedido 14 tentativa 2/3 jsonrpc_id=21 -> ok (0.010 s) [charge_id=4451 replica=server-c]
+2026-12-26 18:15:13,070 C-cache-3r-aleatorio-03 pedido 15 tentativa 1/3 jsonrpc_id=22 -> ok (0.009 s) [charge_id=4452 replica=server-c]
+2026-12-26 18:15:15,077 C-cache-3r-aleatorio-03 pedido 16 tentativa 1/3 jsonrpc_id=23 -> timeout (2.007 s)
+2026-12-26 18:15:15,089 C-cache-3r-aleatorio-03 pedido 16 tentativa 2/3 jsonrpc_id=24 -> ok (0.011 s) [charge_id=4454 replica=server-b]
+2026-12-26 18:15:17,094 C-cache-3r-aleatorio-03 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:15:17,103 C-cache-3r-aleatorio-03 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.009 s) [charge_id=4455 replica=server-b]
+2026-12-26 18:15:19,107 C-cache-3r-aleatorio-03 pedido 18 tentativa 1/3 jsonrpc_id=27 -> timeout (2.004 s)
+2026-12-26 18:15:19,119 C-cache-3r-aleatorio-03 pedido 18 tentativa 2/3 jsonrpc_id=28 -> ok (0.011 s) [charge_id=4457 replica=server-b]
+2026-12-26 18:15:19,127 C-cache-3r-aleatorio-03 pedido 19 tentativa 1/3 jsonrpc_id=29 -> ok (0.008 s) [charge_id=4458 replica=server-a]
+2026-12-26 18:15:19,132 C-cache-3r-aleatorio-03 pedido 20 tentativa 1/3 jsonrpc_id=30 -> ok (0.005 s) [charge_id=4459 replica=server-a]
+2026-12-26 18:15:19,133 C-cache-3r-aleatorio-03: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-1f482a4eeb7e Creating 
+ Container ensaio-mcp-client-run-1f482a4eeb7e Created 
+2026-12-26 18:15:19,952 C-cache-3r-aleatorio-04 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4460 replica=server-a]
+2026-12-26 18:15:19,955 C-cache-3r-aleatorio-04 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4461 replica=server-c]
+2026-12-26 18:15:21,961 C-cache-3r-aleatorio-04 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.006 s)
+2026-12-26 18:15:23,974 C-cache-3r-aleatorio-04 pedido 3 tentativa 2/3 jsonrpc_id=5 -> timeout (2.013 s)
+2026-12-26 18:15:23,986 C-cache-3r-aleatorio-04 pedido 3 tentativa 3/3 jsonrpc_id=6 -> ok (0.012 s) [charge_id=4464 replica=server-b]
+2026-12-26 18:15:23,993 C-cache-3r-aleatorio-04 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.007 s) [charge_id=4465 replica=server-b]
+2026-12-26 18:15:23,999 C-cache-3r-aleatorio-04 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=4466 replica=server-c]
+2026-12-26 18:15:26,011 C-cache-3r-aleatorio-04 pedido 6 tentativa 1/3 jsonrpc_id=9 -> timeout (2.012 s)
+2026-12-26 18:15:28,018 C-cache-3r-aleatorio-04 pedido 6 tentativa 2/3 jsonrpc_id=10 -> timeout (2.006 s)
+2026-12-26 18:15:28,026 C-cache-3r-aleatorio-04 pedido 6 tentativa 3/3 jsonrpc_id=11 -> ok (0.008 s) [charge_id=4468 replica=server-a]
+2026-12-26 18:15:28,032 C-cache-3r-aleatorio-04 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=4469 replica=server-a]
+2026-12-26 18:15:28,036 C-cache-3r-aleatorio-04 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=4470 replica=server-a]
+2026-12-26 18:15:30,044 C-cache-3r-aleatorio-04 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.008 s)
+2026-12-26 18:15:30,055 C-cache-3r-aleatorio-04 pedido 9 tentativa 2/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=4472 replica=server-a]
+2026-12-26 18:15:30,063 C-cache-3r-aleatorio-04 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.008 s) [charge_id=4473 replica=server-c]
+2026-12-26 18:15:30,068 C-cache-3r-aleatorio-04 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.005 s) [charge_id=4474 replica=server-a]
+2026-12-26 18:15:30,073 C-cache-3r-aleatorio-04 pedido 12 tentativa 1/3 jsonrpc_id=18 -> ok (0.004 s) [charge_id=4475 replica=server-c]
+2026-12-26 18:15:32,083 C-cache-3r-aleatorio-04 pedido 13 tentativa 1/3 jsonrpc_id=19 -> timeout (2.010 s)
+2026-12-26 18:15:32,092 C-cache-3r-aleatorio-04 pedido 13 tentativa 2/3 jsonrpc_id=20 -> ok (0.009 s) [charge_id=4476 replica=server-a]
+2026-12-26 18:15:32,101 C-cache-3r-aleatorio-04 pedido 14 tentativa 1/3 jsonrpc_id=21 -> ok (0.008 s) [charge_id=4477 replica=server-b]
+2026-12-26 18:15:34,107 C-cache-3r-aleatorio-04 pedido 15 tentativa 1/3 jsonrpc_id=22 -> timeout (2.005 s)
+2026-12-26 18:15:34,114 C-cache-3r-aleatorio-04 pedido 15 tentativa 2/3 jsonrpc_id=23 -> ok (0.007 s) [charge_id=4478 replica=server-a]
+2026-12-26 18:15:34,121 C-cache-3r-aleatorio-04 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.006 s) [charge_id=4479 replica=server-b]
+2026-12-26 18:15:36,124 C-cache-3r-aleatorio-04 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.003 s)
+2026-12-26 18:15:38,130 C-cache-3r-aleatorio-04 pedido 17 tentativa 2/3 jsonrpc_id=26 -> timeout (2.006 s)
+2026-12-26 18:15:38,139 C-cache-3r-aleatorio-04 pedido 17 tentativa 3/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=4481 replica=server-c]
+2026-12-26 18:15:38,146 C-cache-3r-aleatorio-04 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.007 s) [charge_id=4482 replica=server-c]
+2026-12-26 18:15:40,156 C-cache-3r-aleatorio-04 pedido 19 tentativa 1/3 jsonrpc_id=29 -> timeout (2.010 s)
+2026-12-26 18:15:40,170 C-cache-3r-aleatorio-04 pedido 19 tentativa 2/3 jsonrpc_id=30 -> ok (0.013 s) [charge_id=4484 replica=server-a]
+2026-12-26 18:15:40,179 C-cache-3r-aleatorio-04 pedido 20 tentativa 1/3 jsonrpc_id=31 -> ok (0.009 s) [charge_id=4485 replica=server-c]
+2026-12-26 18:15:40,180 C-cache-3r-aleatorio-04: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-31969d2b4290 Creating 
+ Container ensaio-mcp-client-run-31969d2b4290 Created 
+2026-12-26 18:15:41,018 C-cache-3r-aleatorio-05 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4486 replica=server-a]
+2026-12-26 18:15:41,020 C-cache-3r-aleatorio-05 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4487 replica=server-a]
+2026-12-26 18:15:43,035 C-cache-3r-aleatorio-05 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.015 s)
+2026-12-26 18:15:43,046 C-cache-3r-aleatorio-05 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.011 s) [charge_id=4489 replica=server-a]
+2026-12-26 18:15:43,055 C-cache-3r-aleatorio-05 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.008 s) [charge_id=4490 replica=server-c]
+2026-12-26 18:15:45,064 C-cache-3r-aleatorio-05 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.009 s)
+2026-12-26 18:15:45,075 C-cache-3r-aleatorio-05 pedido 5 tentativa 2/3 jsonrpc_id=8 -> ok (0.011 s) [charge_id=4492 replica=server-a]
+2026-12-26 18:15:45,082 C-cache-3r-aleatorio-05 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.007 s) [charge_id=4493 replica=server-a]
+2026-12-26 18:15:45,088 C-cache-3r-aleatorio-05 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.006 s) [charge_id=4494 replica=server-b]
+2026-12-26 18:15:45,093 C-cache-3r-aleatorio-05 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=4495 replica=server-a]
+2026-12-26 18:15:45,096 C-cache-3r-aleatorio-05 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=4496 replica=server-a]
+2026-12-26 18:15:45,100 C-cache-3r-aleatorio-05 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=4497 replica=server-b]
+2026-12-26 18:15:45,103 C-cache-3r-aleatorio-05 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=4498 replica=server-c]
+2026-12-26 18:15:47,116 C-cache-3r-aleatorio-05 pedido 12 tentativa 1/3 jsonrpc_id=15 -> timeout (2.012 s)
+2026-12-26 18:15:47,125 C-cache-3r-aleatorio-05 pedido 12 tentativa 2/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=4499 replica=server-a]
+2026-12-26 18:15:47,132 C-cache-3r-aleatorio-05 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=4500 replica=server-a]
+2026-12-26 18:15:47,138 C-cache-3r-aleatorio-05 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=4501 replica=server-a]
+2026-12-26 18:15:47,143 C-cache-3r-aleatorio-05 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=4502 replica=server-c]
+2026-12-26 18:15:47,148 C-cache-3r-aleatorio-05 pedido 16 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=4503 replica=server-b]
+2026-12-26 18:15:47,152 C-cache-3r-aleatorio-05 pedido 17 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=4504 replica=server-c]
+2026-12-26 18:15:49,161 C-cache-3r-aleatorio-05 pedido 18 tentativa 1/3 jsonrpc_id=22 -> timeout (2.009 s)
+2026-12-26 18:15:49,169 C-cache-3r-aleatorio-05 pedido 18 tentativa 2/3 jsonrpc_id=23 -> ok (0.008 s) [charge_id=4505 replica=server-a]
+2026-12-26 18:15:51,173 C-cache-3r-aleatorio-05 pedido 19 tentativa 1/3 jsonrpc_id=24 -> timeout (2.003 s)
+2026-12-26 18:15:51,178 C-cache-3r-aleatorio-05 pedido 19 tentativa 2/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=4507 replica=server-a]
+2026-12-26 18:15:51,181 C-cache-3r-aleatorio-05 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.002 s) [charge_id=4508 replica=server-a]
+2026-12-26 18:15:51,181 C-cache-3r-aleatorio-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-6fd0dd927afc Creating 
+ Container ensaio-mcp-client-run-6fd0dd927afc Created 
+2026-12-26 18:15:51,967 C-cache-3r-aleatorio-06 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.024 s) [charge_id=4509 replica=server-c]
+2026-12-26 18:15:51,970 C-cache-3r-aleatorio-06 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4510 replica=server-c]
+2026-12-26 18:15:53,974 C-cache-3r-aleatorio-06 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.005 s)
+2026-12-26 18:15:53,980 C-cache-3r-aleatorio-06 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.006 s) [charge_id=4511 replica=server-b]
+2026-12-26 18:15:55,983 C-cache-3r-aleatorio-06 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:15:57,990 C-cache-3r-aleatorio-06 pedido 4 tentativa 2/3 jsonrpc_id=7 -> timeout (2.007 s)
+2026-12-26 18:15:58,000 C-cache-3r-aleatorio-06 pedido 4 tentativa 3/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=4512 replica=server-c]
+2026-12-26 18:15:58,009 C-cache-3r-aleatorio-06 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.009 s) [charge_id=4514 replica=server-a]
+2026-12-26 18:15:58,015 C-cache-3r-aleatorio-06 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.007 s) [charge_id=4515 replica=server-c]
+2026-12-26 18:15:58,021 C-cache-3r-aleatorio-06 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=4516 replica=server-c]
+2026-12-26 18:15:58,025 C-cache-3r-aleatorio-06 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=4517 replica=server-b]
+2026-12-26 18:16:00,027 C-cache-3r-aleatorio-06 pedido 9 tentativa 1/3 jsonrpc_id=13 -> timeout (2.002 s)
+2026-12-26 18:16:00,036 C-cache-3r-aleatorio-06 pedido 9 tentativa 2/3 jsonrpc_id=14 -> ok (0.009 s) [charge_id=4518 replica=server-c]
+2026-12-26 18:16:00,047 C-cache-3r-aleatorio-06 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=4519 replica=server-a]
+2026-12-26 18:16:02,050 C-cache-3r-aleatorio-06 pedido 11 tentativa 1/3 jsonrpc_id=16 -> timeout (2.004 s)
+2026-12-26 18:16:02,062 C-cache-3r-aleatorio-06 pedido 11 tentativa 2/3 jsonrpc_id=17 -> ok (0.011 s) [charge_id=4521 replica=server-a]
+2026-12-26 18:16:02,070 C-cache-3r-aleatorio-06 pedido 12 tentativa 1/3 jsonrpc_id=18 -> ok (0.008 s) [charge_id=4522 replica=server-b]
+2026-12-26 18:16:02,076 C-cache-3r-aleatorio-06 pedido 13 tentativa 1/3 jsonrpc_id=19 -> ok (0.006 s) [charge_id=4523 replica=server-a]
+2026-12-26 18:16:02,080 C-cache-3r-aleatorio-06 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=4524 replica=server-b]
+2026-12-26 18:16:04,086 C-cache-3r-aleatorio-06 pedido 15 tentativa 1/3 jsonrpc_id=21 -> timeout (2.006 s)
+2026-12-26 18:16:04,099 C-cache-3r-aleatorio-06 pedido 15 tentativa 2/3 jsonrpc_id=22 -> ok (0.012 s) [charge_id=4526 replica=server-b]
+2026-12-26 18:16:04,107 C-cache-3r-aleatorio-06 pedido 16 tentativa 1/3 jsonrpc_id=23 -> ok (0.009 s) [charge_id=4527 replica=server-c]
+2026-12-26 18:16:04,113 C-cache-3r-aleatorio-06 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.006 s) [charge_id=4528 replica=server-c]
+2026-12-26 18:16:04,118 C-cache-3r-aleatorio-06 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=4529 replica=server-b]
+2026-12-26 18:16:04,122 C-cache-3r-aleatorio-06 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=4530 replica=server-c]
+2026-12-26 18:16:06,129 C-cache-3r-aleatorio-06 pedido 20 tentativa 1/3 jsonrpc_id=27 -> timeout (2.007 s)
+2026-12-26 18:16:06,141 C-cache-3r-aleatorio-06 pedido 20 tentativa 2/3 jsonrpc_id=28 -> ok (0.012 s) [charge_id=4532 replica=server-c]
+2026-12-26 18:16:06,143 C-cache-3r-aleatorio-06: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-6616691c6a31 Creating 
+ Container ensaio-mcp-client-run-6616691c6a31 Created 
+2026-12-26 18:16:06,953 C-cache-3r-aleatorio-07 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4533 replica=server-b]
+2026-12-26 18:16:06,955 C-cache-3r-aleatorio-07 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4534 replica=server-a]
+2026-12-26 18:16:08,963 C-cache-3r-aleatorio-07 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.007 s)
+2026-12-26 18:16:10,969 C-cache-3r-aleatorio-07 pedido 3 tentativa 2/3 jsonrpc_id=5 -> timeout (2.007 s)
+2026-12-26 18:16:10,985 C-cache-3r-aleatorio-07 pedido 3 tentativa 3/3 jsonrpc_id=6 -> ok (0.015 s) [charge_id=4537 replica=server-c]
+2026-12-26 18:16:10,994 C-cache-3r-aleatorio-07 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=4538 replica=server-a]
+2026-12-26 18:16:11,000 C-cache-3r-aleatorio-07 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=4539 replica=server-c]
+2026-12-26 18:16:11,005 C-cache-3r-aleatorio-07 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.005 s) [charge_id=4540 replica=server-b]
+2026-12-26 18:16:11,009 C-cache-3r-aleatorio-07 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.004 s) [charge_id=4541 replica=server-c]
+2026-12-26 18:16:11,013 C-cache-3r-aleatorio-07 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=4542 replica=server-c]
+2026-12-26 18:16:11,016 C-cache-3r-aleatorio-07 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=4543 replica=server-c]
+2026-12-26 18:16:13,027 C-cache-3r-aleatorio-07 pedido 10 tentativa 1/3 jsonrpc_id=13 -> timeout (2.012 s)
+2026-12-26 18:16:13,036 C-cache-3r-aleatorio-07 pedido 10 tentativa 2/3 jsonrpc_id=14 -> ok (0.009 s) [charge_id=4544 replica=server-b]
+2026-12-26 18:16:13,043 C-cache-3r-aleatorio-07 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.007 s) [charge_id=4545 replica=server-b]
+2026-12-26 18:16:13,050 C-cache-3r-aleatorio-07 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.006 s) [charge_id=4546 replica=server-b]
+2026-12-26 18:16:13,055 C-cache-3r-aleatorio-07 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.005 s) [charge_id=4547 replica=server-b]
+2026-12-26 18:16:15,063 C-cache-3r-aleatorio-07 pedido 14 tentativa 1/3 jsonrpc_id=18 -> timeout (2.008 s)
+2026-12-26 18:16:15,075 C-cache-3r-aleatorio-07 pedido 14 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=4549 replica=server-c]
+2026-12-26 18:16:15,083 C-cache-3r-aleatorio-07 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.008 s) [charge_id=4550 replica=server-b]
+2026-12-26 18:16:17,092 C-cache-3r-aleatorio-07 pedido 16 tentativa 1/3 jsonrpc_id=21 -> timeout (2.009 s)
+2026-12-26 18:16:17,103 C-cache-3r-aleatorio-07 pedido 16 tentativa 2/3 jsonrpc_id=22 -> ok (0.010 s) [charge_id=4552 replica=server-b]
+2026-12-26 18:16:17,110 C-cache-3r-aleatorio-07 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.007 s) [charge_id=4553 replica=server-a]
+2026-12-26 18:16:17,115 C-cache-3r-aleatorio-07 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=4554 replica=server-a]
+2026-12-26 18:16:17,119 C-cache-3r-aleatorio-07 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=4555 replica=server-a]
+2026-12-26 18:16:17,123 C-cache-3r-aleatorio-07 pedido 20 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=4556 replica=server-c]
+2026-12-26 18:16:17,124 C-cache-3r-aleatorio-07: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-f989b980d6a5 Creating 
+ Container ensaio-mcp-client-run-f989b980d6a5 Created 
+2026-12-26 18:16:17,916 C-cache-3r-aleatorio-08 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4557 replica=server-b]
+2026-12-26 18:16:17,919 C-cache-3r-aleatorio-08 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4558 replica=server-b]
+2026-12-26 18:16:19,930 C-cache-3r-aleatorio-08 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.011 s)
+2026-12-26 18:16:19,940 C-cache-3r-aleatorio-08 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=4559 replica=server-b]
+2026-12-26 18:16:19,948 C-cache-3r-aleatorio-08 pedido 4 tentativa 1/3 jsonrpc_id=6 -> ok (0.008 s) [charge_id=4560 replica=server-c]
+2026-12-26 18:16:19,954 C-cache-3r-aleatorio-08 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.006 s) [charge_id=4561 replica=server-c]
+2026-12-26 18:16:19,959 C-cache-3r-aleatorio-08 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.005 s) [charge_id=4562 replica=server-b]
+2026-12-26 18:16:19,963 C-cache-3r-aleatorio-08 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=4563 replica=server-b]
+2026-12-26 18:16:19,967 C-cache-3r-aleatorio-08 pedido 8 tentativa 1/3 jsonrpc_id=10 -> ok (0.004 s) [charge_id=4564 replica=server-a]
+2026-12-26 18:16:19,970 C-cache-3r-aleatorio-08 pedido 9 tentativa 1/3 jsonrpc_id=11 -> ok (0.003 s) [charge_id=4565 replica=server-a]
+2026-12-26 18:16:19,973 C-cache-3r-aleatorio-08 pedido 10 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=4566 replica=server-b]
+2026-12-26 18:16:21,979 C-cache-3r-aleatorio-08 pedido 11 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 18:16:21,988 C-cache-3r-aleatorio-08 pedido 11 tentativa 2/3 jsonrpc_id=14 -> ok (0.009 s) [charge_id=4567 replica=server-c]
+2026-12-26 18:16:23,994 C-cache-3r-aleatorio-08 pedido 12 tentativa 1/3 jsonrpc_id=15 -> timeout (2.005 s)
+2026-12-26 18:16:26,004 C-cache-3r-aleatorio-08 pedido 12 tentativa 2/3 jsonrpc_id=16 -> timeout (2.009 s)
+2026-12-26 18:16:26,014 C-cache-3r-aleatorio-08 pedido 12 tentativa 3/3 jsonrpc_id=17 -> ok (0.010 s) [charge_id=4569 replica=server-c]
+2026-12-26 18:16:26,020 C-cache-3r-aleatorio-08 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.007 s) [charge_id=4570 replica=server-c]
+2026-12-26 18:16:28,025 C-cache-3r-aleatorio-08 pedido 14 tentativa 1/3 jsonrpc_id=19 -> timeout (2.005 s)
+2026-12-26 18:16:28,036 C-cache-3r-aleatorio-08 pedido 14 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=4572 replica=server-a]
+2026-12-26 18:16:30,042 C-cache-3r-aleatorio-08 pedido 15 tentativa 1/3 jsonrpc_id=21 -> timeout (2.005 s)
+2026-12-26 18:16:32,048 C-cache-3r-aleatorio-08 pedido 15 tentativa 2/3 jsonrpc_id=22 -> timeout (2.006 s)
+2026-12-26 18:16:32,055 C-cache-3r-aleatorio-08 pedido 15 tentativa 3/3 jsonrpc_id=23 -> ok (0.007 s) [charge_id=4574 replica=server-c]
+2026-12-26 18:16:34,062 C-cache-3r-aleatorio-08 pedido 16 tentativa 1/3 jsonrpc_id=24 -> timeout (2.007 s)
+2026-12-26 18:16:34,071 C-cache-3r-aleatorio-08 pedido 16 tentativa 2/3 jsonrpc_id=25 -> ok (0.009 s) [charge_id=4575 replica=server-b]
+2026-12-26 18:16:36,076 C-cache-3r-aleatorio-08 pedido 17 tentativa 1/3 jsonrpc_id=26 -> timeout (2.004 s)
+2026-12-26 18:16:36,084 C-cache-3r-aleatorio-08 pedido 17 tentativa 2/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=4576 replica=server-c]
+2026-12-26 18:16:36,092 C-cache-3r-aleatorio-08 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.007 s) [charge_id=4577 replica=server-c]
+2026-12-26 18:16:36,097 C-cache-3r-aleatorio-08 pedido 19 tentativa 1/3 jsonrpc_id=29 -> ok (0.005 s) [charge_id=4578 replica=server-c]
+2026-12-26 18:16:38,101 C-cache-3r-aleatorio-08 pedido 20 tentativa 1/3 jsonrpc_id=30 -> timeout (2.004 s)
+2026-12-26 18:16:40,105 C-cache-3r-aleatorio-08 pedido 20 tentativa 2/3 jsonrpc_id=31 -> timeout (2.004 s)
+2026-12-26 18:16:40,109 C-cache-3r-aleatorio-08 pedido 20 tentativa 3/3 jsonrpc_id=32 -> ok (0.004 s) [charge_id=4579 replica=server-a]
+2026-12-26 18:16:40,110 C-cache-3r-aleatorio-08: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-c13eb605743a Creating 
+ Container ensaio-mcp-client-run-c13eb605743a Created 
+2026-12-26 18:16:40,925 C-cache-3r-aleatorio-09 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4581 replica=server-c]
+2026-12-26 18:16:42,930 C-cache-3r-aleatorio-09 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.005 s)
+2026-12-26 18:16:42,941 C-cache-3r-aleatorio-09 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.011 s) [charge_id=4582 replica=server-b]
+2026-12-26 18:16:42,949 C-cache-3r-aleatorio-09 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.008 s) [charge_id=4583 replica=server-c]
+2026-12-26 18:16:44,953 C-cache-3r-aleatorio-09 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:16:46,967 C-cache-3r-aleatorio-09 pedido 4 tentativa 2/3 jsonrpc_id=7 -> timeout (2.014 s)
+2026-12-26 18:16:46,974 C-cache-3r-aleatorio-09 pedido 4 tentativa 3/3 jsonrpc_id=8 -> ok (0.007 s) [charge_id=4584 replica=server-b]
+2026-12-26 18:16:48,978 C-cache-3r-aleatorio-09 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.004 s)
+2026-12-26 18:16:48,983 C-cache-3r-aleatorio-09 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=4587 replica=server-b]
+2026-12-26 18:16:50,990 C-cache-3r-aleatorio-09 pedido 6 tentativa 1/3 jsonrpc_id=11 -> timeout (2.006 s)
+2026-12-26 18:16:50,993 C-cache-3r-aleatorio-09 pedido 6 tentativa 2/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=4588 replica=server-a]
+2026-12-26 18:16:50,997 C-cache-3r-aleatorio-09 pedido 7 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=4589 replica=server-b]
+2026-12-26 18:16:53,009 C-cache-3r-aleatorio-09 pedido 8 tentativa 1/3 jsonrpc_id=14 -> timeout (2.012 s)
+2026-12-26 18:16:53,017 C-cache-3r-aleatorio-09 pedido 8 tentativa 2/3 jsonrpc_id=15 -> ok (0.008 s) [charge_id=4591 replica=server-c]
+2026-12-26 18:16:55,021 C-cache-3r-aleatorio-09 pedido 9 tentativa 1/3 jsonrpc_id=16 -> timeout (2.004 s)
+2026-12-26 18:16:57,025 C-cache-3r-aleatorio-09 pedido 9 tentativa 2/3 jsonrpc_id=17 -> timeout (2.004 s)
+2026-12-26 18:16:57,031 C-cache-3r-aleatorio-09 pedido 9 tentativa 3/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=4592 replica=server-b]
+2026-12-26 18:16:59,034 C-cache-3r-aleatorio-09 pedido 10 tentativa 1/3 jsonrpc_id=19 -> timeout (2.003 s)
+2026-12-26 18:16:59,046 C-cache-3r-aleatorio-09 pedido 10 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=4595 replica=server-b]
+2026-12-26 18:16:59,053 C-cache-3r-aleatorio-09 pedido 11 tentativa 1/3 jsonrpc_id=21 -> ok (0.007 s) [charge_id=4596 replica=server-b]
+2026-12-26 18:17:01,057 C-cache-3r-aleatorio-09 pedido 12 tentativa 1/3 jsonrpc_id=22 -> timeout (2.004 s)
+2026-12-26 18:17:01,073 C-cache-3r-aleatorio-09 pedido 12 tentativa 2/3 jsonrpc_id=23 -> ok (0.015 s) [charge_id=4598 replica=server-a]
+2026-12-26 18:17:01,082 C-cache-3r-aleatorio-09 pedido 13 tentativa 1/3 jsonrpc_id=24 -> ok (0.009 s) [charge_id=4599 replica=server-b]
+2026-12-26 18:17:03,087 C-cache-3r-aleatorio-09 pedido 14 tentativa 1/3 jsonrpc_id=25 -> timeout (2.006 s)
+2026-12-26 18:17:03,097 C-cache-3r-aleatorio-09 pedido 14 tentativa 2/3 jsonrpc_id=26 -> ok (0.009 s) [charge_id=4600 replica=server-a]
+2026-12-26 18:17:05,102 C-cache-3r-aleatorio-09 pedido 15 tentativa 1/3 jsonrpc_id=27 -> timeout (2.005 s)
+2026-12-26 18:17:05,113 C-cache-3r-aleatorio-09 pedido 15 tentativa 2/3 jsonrpc_id=28 -> ok (0.011 s) [charge_id=4602 replica=server-a]
+2026-12-26 18:17:07,118 C-cache-3r-aleatorio-09 pedido 16 tentativa 1/3 jsonrpc_id=29 -> timeout (2.005 s)
+2026-12-26 18:17:07,127 C-cache-3r-aleatorio-09 pedido 16 tentativa 2/3 jsonrpc_id=30 -> ok (0.009 s) [charge_id=4603 replica=server-a]
+2026-12-26 18:17:07,136 C-cache-3r-aleatorio-09 pedido 17 tentativa 1/3 jsonrpc_id=31 -> ok (0.009 s) [charge_id=4604 replica=server-b]
+2026-12-26 18:17:09,142 C-cache-3r-aleatorio-09 pedido 18 tentativa 1/3 jsonrpc_id=32 -> timeout (2.005 s)
+2026-12-26 18:17:09,151 C-cache-3r-aleatorio-09 pedido 18 tentativa 2/3 jsonrpc_id=33 -> ok (0.009 s) [charge_id=4605 replica=server-a]
+2026-12-26 18:17:09,158 C-cache-3r-aleatorio-09 pedido 19 tentativa 1/3 jsonrpc_id=34 -> ok (0.007 s) [charge_id=4606 replica=server-a]
+2026-12-26 18:17:09,165 C-cache-3r-aleatorio-09 pedido 20 tentativa 1/3 jsonrpc_id=35 -> ok (0.007 s) [charge_id=4607 replica=server-c]
+2026-12-26 18:17:09,167 C-cache-3r-aleatorio-09: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-d5467de19ad1 Creating 
+ Container ensaio-mcp-client-run-d5467de19ad1 Created 
+2026-12-26 18:17:11,961 C-cache-3r-aleatorio-10 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.008 s)
+2026-12-26 18:17:12,012 C-cache-3r-aleatorio-10 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.051 s) [charge_id=4609 replica=server-c]
+2026-12-26 18:17:12,016 C-cache-3r-aleatorio-10 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=4610 replica=server-a]
+2026-12-26 18:17:12,019 C-cache-3r-aleatorio-10 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=4611 replica=server-c]
+2026-12-26 18:17:14,033 C-cache-3r-aleatorio-10 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.015 s)
+2026-12-26 18:17:16,048 C-cache-3r-aleatorio-10 pedido 4 tentativa 2/3 jsonrpc_id=7 -> timeout (2.015 s)
+2026-12-26 18:17:16,060 C-cache-3r-aleatorio-10 pedido 4 tentativa 3/3 jsonrpc_id=8 -> ok (0.011 s) [charge_id=4614 replica=server-c]
+2026-12-26 18:17:18,070 C-cache-3r-aleatorio-10 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.010 s)
+2026-12-26 18:17:20,076 C-cache-3r-aleatorio-10 pedido 5 tentativa 2/3 jsonrpc_id=10 -> timeout (2.006 s)
+2026-12-26 18:17:20,085 C-cache-3r-aleatorio-10 pedido 5 tentativa 3/3 jsonrpc_id=11 -> ok (0.008 s) [charge_id=4615 replica=server-c]
+2026-12-26 18:17:20,091 C-cache-3r-aleatorio-10 pedido 6 tentativa 1/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=4617 replica=server-a]
+2026-12-26 18:17:20,095 C-cache-3r-aleatorio-10 pedido 7 tentativa 1/3 jsonrpc_id=13 -> ok (0.005 s) [charge_id=4618 replica=server-b]
+2026-12-26 18:17:22,100 C-cache-3r-aleatorio-10 pedido 8 tentativa 1/3 jsonrpc_id=14 -> timeout (2.005 s)
+2026-12-26 18:17:22,111 C-cache-3r-aleatorio-10 pedido 8 tentativa 2/3 jsonrpc_id=15 -> ok (0.010 s) [charge_id=4620 replica=server-a]
+2026-12-26 18:17:22,116 C-cache-3r-aleatorio-10 pedido 9 tentativa 1/3 jsonrpc_id=16 -> ok (0.005 s) [charge_id=4621 replica=server-a]
+2026-12-26 18:17:22,121 C-cache-3r-aleatorio-10 pedido 10 tentativa 1/3 jsonrpc_id=17 -> ok (0.005 s) [charge_id=4622 replica=server-c]
+2026-12-26 18:17:24,127 C-cache-3r-aleatorio-10 pedido 11 tentativa 1/3 jsonrpc_id=18 -> timeout (2.007 s)
+2026-12-26 18:17:24,138 C-cache-3r-aleatorio-10 pedido 11 tentativa 2/3 jsonrpc_id=19 -> ok (0.010 s) [charge_id=4623 replica=server-b]
+2026-12-26 18:17:24,146 C-cache-3r-aleatorio-10 pedido 12 tentativa 1/3 jsonrpc_id=20 -> ok (0.008 s) [charge_id=4624 replica=server-b]
+2026-12-26 18:17:24,153 C-cache-3r-aleatorio-10 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.007 s) [charge_id=4625 replica=server-c]
+2026-12-26 18:17:24,157 C-cache-3r-aleatorio-10 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=4626 replica=server-c]
+2026-12-26 18:17:24,161 C-cache-3r-aleatorio-10 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=4627 replica=server-c]
+2026-12-26 18:17:26,165 C-cache-3r-aleatorio-10 pedido 16 tentativa 1/3 jsonrpc_id=24 -> timeout (2.004 s)
+2026-12-26 18:17:26,174 C-cache-3r-aleatorio-10 pedido 16 tentativa 2/3 jsonrpc_id=25 -> ok (0.009 s) [charge_id=4628 replica=server-a]
+2026-12-26 18:17:26,183 C-cache-3r-aleatorio-10 pedido 17 tentativa 1/3 jsonrpc_id=26 -> ok (0.008 s) [charge_id=4629 replica=server-b]
+2026-12-26 18:17:26,189 C-cache-3r-aleatorio-10 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.006 s) [charge_id=4630 replica=server-b]
+2026-12-26 18:17:26,193 C-cache-3r-aleatorio-10 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.004 s) [charge_id=4631 replica=server-b]
+2026-12-26 18:17:26,196 C-cache-3r-aleatorio-10 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.003 s) [charge_id=4632 replica=server-b]
+2026-12-26 18:17:26,197 C-cache-3r-aleatorio-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-9d8938522db4 Creating 
+ Container ensaio-mcp-client-run-9d8938522db4 Created 
+2026-12-26 18:17:28,980 C-cache-3r-aleatorio-11 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.008 s)
+2026-12-26 18:17:30,995 C-cache-3r-aleatorio-11 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.015 s)
+2026-12-26 18:17:31,046 C-cache-3r-aleatorio-11 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.050 s) [charge_id=4634 replica=server-c]
+2026-12-26 18:17:31,050 C-cache-3r-aleatorio-11 pedido 2 tentativa 1/3 jsonrpc_id=5 -> ok (0.004 s) [charge_id=4635 replica=server-b]
+2026-12-26 18:17:31,053 C-cache-3r-aleatorio-11 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.003 s) [charge_id=4636 replica=server-c]
+2026-12-26 18:17:31,055 C-cache-3r-aleatorio-11 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=4637 replica=server-c]
+2026-12-26 18:17:31,058 C-cache-3r-aleatorio-11 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.002 s) [charge_id=4638 replica=server-c]
+2026-12-26 18:17:31,060 C-cache-3r-aleatorio-11 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=4639 replica=server-b]
+2026-12-26 18:17:31,062 C-cache-3r-aleatorio-11 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.002 s) [charge_id=4640 replica=server-b]
+2026-12-26 18:17:31,064 C-cache-3r-aleatorio-11 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.002 s) [charge_id=4641 replica=server-c]
+2026-12-26 18:17:31,066 C-cache-3r-aleatorio-11 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.002 s) [charge_id=4642 replica=server-c]
+2026-12-26 18:17:31,069 C-cache-3r-aleatorio-11 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.002 s) [charge_id=4643 replica=server-b]
+2026-12-26 18:17:31,072 C-cache-3r-aleatorio-11 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.002 s) [charge_id=4644 replica=server-a]
+2026-12-26 18:17:33,080 C-cache-3r-aleatorio-11 pedido 12 tentativa 1/3 jsonrpc_id=15 -> timeout (2.009 s)
+2026-12-26 18:17:33,092 C-cache-3r-aleatorio-11 pedido 12 tentativa 2/3 jsonrpc_id=16 -> ok (0.011 s) [charge_id=4646 replica=server-c]
+2026-12-26 18:17:33,099 C-cache-3r-aleatorio-11 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=4647 replica=server-b]
+2026-12-26 18:17:33,105 C-cache-3r-aleatorio-11 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=4648 replica=server-a]
+2026-12-26 18:17:33,109 C-cache-3r-aleatorio-11 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=4649 replica=server-a]
+2026-12-26 18:17:35,114 C-cache-3r-aleatorio-11 pedido 16 tentativa 1/3 jsonrpc_id=20 -> timeout (2.005 s)
+2026-12-26 18:17:37,121 C-cache-3r-aleatorio-11 pedido 16 tentativa 2/3 jsonrpc_id=21 -> timeout (2.007 s)
+2026-12-26 18:17:37,130 C-cache-3r-aleatorio-11 pedido 16 tentativa 3/3 jsonrpc_id=22 -> ok (0.009 s) [charge_id=4651 replica=server-b]
+2026-12-26 18:17:37,138 C-cache-3r-aleatorio-11 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.008 s) [charge_id=4652 replica=server-a]
+2026-12-26 18:17:37,143 C-cache-3r-aleatorio-11 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=4653 replica=server-b]
+2026-12-26 18:17:39,149 C-cache-3r-aleatorio-11 pedido 19 tentativa 1/3 jsonrpc_id=25 -> timeout (2.006 s)
+2026-12-26 18:17:39,161 C-cache-3r-aleatorio-11 pedido 19 tentativa 2/3 jsonrpc_id=26 -> ok (0.012 s) [charge_id=4655 replica=server-b]
+2026-12-26 18:17:39,169 C-cache-3r-aleatorio-11 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.008 s) [charge_id=4656 replica=server-a]
+2026-12-26 18:17:39,170 C-cache-3r-aleatorio-11: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-405a24f0c29f Creating 
+ Container ensaio-mcp-client-run-405a24f0c29f Created 
+2026-12-26 18:17:41,953 C-cache-3r-aleatorio-12 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.005 s)
+2026-12-26 18:17:42,004 C-cache-3r-aleatorio-12 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.051 s) [charge_id=4658 replica=server-b]
+2026-12-26 18:17:42,008 C-cache-3r-aleatorio-12 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=4659 replica=server-c]
+2026-12-26 18:17:42,011 C-cache-3r-aleatorio-12 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=4660 replica=server-c]
+2026-12-26 18:17:44,016 C-cache-3r-aleatorio-12 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:17:44,026 C-cache-3r-aleatorio-12 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=4661 replica=server-a]
+2026-12-26 18:17:44,035 C-cache-3r-aleatorio-12 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=4662 replica=server-c]
+2026-12-26 18:17:44,042 C-cache-3r-aleatorio-12 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.006 s) [charge_id=4663 replica=server-b]
+2026-12-26 18:17:44,047 C-cache-3r-aleatorio-12 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.005 s) [charge_id=4664 replica=server-a]
+2026-12-26 18:17:44,051 C-cache-3r-aleatorio-12 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=4665 replica=server-c]
+2026-12-26 18:17:44,055 C-cache-3r-aleatorio-12 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=4666 replica=server-a]
+2026-12-26 18:17:44,057 C-cache-3r-aleatorio-12 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=4667 replica=server-c]
+2026-12-26 18:17:44,060 C-cache-3r-aleatorio-12 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=4668 replica=server-b]
+2026-12-26 18:17:46,065 C-cache-3r-aleatorio-12 pedido 12 tentativa 1/3 jsonrpc_id=15 -> timeout (2.004 s)
+2026-12-26 18:17:48,069 C-cache-3r-aleatorio-12 pedido 12 tentativa 2/3 jsonrpc_id=16 -> timeout (2.004 s)
+2026-12-26 18:17:48,078 C-cache-3r-aleatorio-12 pedido 12 tentativa 3/3 jsonrpc_id=17 -> ok (0.009 s) [charge_id=4669 replica=server-a]
+2026-12-26 18:17:50,093 C-cache-3r-aleatorio-12 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.015 s)
+2026-12-26 18:17:50,102 C-cache-3r-aleatorio-12 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.009 s) [charge_id=4671 replica=server-b]
+2026-12-26 18:17:50,111 C-cache-3r-aleatorio-12 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.009 s) [charge_id=4672 replica=server-a]
+2026-12-26 18:17:52,116 C-cache-3r-aleatorio-12 pedido 15 tentativa 1/3 jsonrpc_id=21 -> timeout (2.005 s)
+2026-12-26 18:17:54,129 C-cache-3r-aleatorio-12 pedido 15 tentativa 2/3 jsonrpc_id=22 -> timeout (2.012 s)
+2026-12-26 18:17:54,139 C-cache-3r-aleatorio-12 pedido 15 tentativa 3/3 jsonrpc_id=23 -> ok (0.010 s) [charge_id=4674 replica=server-b]
+2026-12-26 18:17:56,145 C-cache-3r-aleatorio-12 pedido 16 tentativa 1/3 jsonrpc_id=24 -> timeout (2.005 s)
+2026-12-26 18:17:56,154 C-cache-3r-aleatorio-12 pedido 16 tentativa 2/3 jsonrpc_id=25 -> ok (0.009 s) [charge_id=4676 replica=server-b]
+2026-12-26 18:17:56,159 C-cache-3r-aleatorio-12 pedido 17 tentativa 1/3 jsonrpc_id=26 -> ok (0.005 s) [charge_id=4677 replica=server-b]
+2026-12-26 18:17:56,164 C-cache-3r-aleatorio-12 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.004 s) [charge_id=4678 replica=server-a]
+2026-12-26 18:17:56,167 C-cache-3r-aleatorio-12 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.003 s) [charge_id=4679 replica=server-a]
+2026-12-26 18:17:58,173 C-cache-3r-aleatorio-12 pedido 20 tentativa 1/3 jsonrpc_id=29 -> timeout (2.005 s)
+2026-12-26 18:17:58,179 C-cache-3r-aleatorio-12 pedido 20 tentativa 2/3 jsonrpc_id=30 -> ok (0.006 s) [charge_id=4681 replica=server-b]
+2026-12-26 18:17:58,180 C-cache-3r-aleatorio-12: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-97e962581b43 Creating 
+ Container ensaio-mcp-client-run-97e962581b43 Created 
+2026-12-26 18:17:58,979 C-cache-3r-aleatorio-13 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4682 replica=server-a]
+2026-12-26 18:17:58,982 C-cache-3r-aleatorio-13 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4683 replica=server-b]
+2026-12-26 18:17:58,984 C-cache-3r-aleatorio-13 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.002 s) [charge_id=4684 replica=server-c]
+2026-12-26 18:17:58,986 C-cache-3r-aleatorio-13 pedido 4 tentativa 1/3 jsonrpc_id=5 -> ok (0.002 s) [charge_id=4685 replica=server-c]
+2026-12-26 18:17:58,988 C-cache-3r-aleatorio-13 pedido 5 tentativa 1/3 jsonrpc_id=6 -> ok (0.002 s) [charge_id=4686 replica=server-c]
+2026-12-26 18:17:58,990 C-cache-3r-aleatorio-13 pedido 6 tentativa 1/3 jsonrpc_id=7 -> ok (0.002 s) [charge_id=4687 replica=server-c]
+2026-12-26 18:18:01,005 C-cache-3r-aleatorio-13 pedido 7 tentativa 1/3 jsonrpc_id=8 -> timeout (2.015 s)
+2026-12-26 18:18:01,017 C-cache-3r-aleatorio-13 pedido 7 tentativa 2/3 jsonrpc_id=9 -> ok (0.012 s) [charge_id=4689 replica=server-b]
+2026-12-26 18:18:01,026 C-cache-3r-aleatorio-13 pedido 8 tentativa 1/3 jsonrpc_id=10 -> ok (0.008 s) [charge_id=4690 replica=server-b]
+2026-12-26 18:18:01,031 C-cache-3r-aleatorio-13 pedido 9 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=4691 replica=server-b]
+2026-12-26 18:18:03,034 C-cache-3r-aleatorio-13 pedido 10 tentativa 1/3 jsonrpc_id=12 -> timeout (2.004 s)
+2026-12-26 18:18:03,044 C-cache-3r-aleatorio-13 pedido 10 tentativa 2/3 jsonrpc_id=13 -> ok (0.009 s) [charge_id=4692 replica=server-b]
+2026-12-26 18:18:05,049 C-cache-3r-aleatorio-13 pedido 11 tentativa 1/3 jsonrpc_id=14 -> timeout (2.005 s)
+2026-12-26 18:18:05,061 C-cache-3r-aleatorio-13 pedido 11 tentativa 2/3 jsonrpc_id=15 -> ok (0.012 s) [charge_id=4694 replica=server-c]
+2026-12-26 18:18:05,067 C-cache-3r-aleatorio-13 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.007 s) [charge_id=4695 replica=server-c]
+2026-12-26 18:18:05,074 C-cache-3r-aleatorio-13 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=4696 replica=server-a]
+2026-12-26 18:18:05,078 C-cache-3r-aleatorio-13 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.004 s) [charge_id=4697 replica=server-a]
+2026-12-26 18:18:05,082 C-cache-3r-aleatorio-13 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=4698 replica=server-b]
+2026-12-26 18:18:05,086 C-cache-3r-aleatorio-13 pedido 16 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=4699 replica=server-c]
+2026-12-26 18:18:05,089 C-cache-3r-aleatorio-13 pedido 17 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=4700 replica=server-b]
+2026-12-26 18:18:05,092 C-cache-3r-aleatorio-13 pedido 18 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=4701 replica=server-b]
+2026-12-26 18:18:07,104 C-cache-3r-aleatorio-13 pedido 19 tentativa 1/3 jsonrpc_id=23 -> timeout (2.012 s)
+2026-12-26 18:18:07,114 C-cache-3r-aleatorio-13 pedido 19 tentativa 2/3 jsonrpc_id=24 -> ok (0.009 s) [charge_id=4703 replica=server-a]
+2026-12-26 18:18:07,120 C-cache-3r-aleatorio-13 pedido 20 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=4704 replica=server-b]
+2026-12-26 18:18:07,121 C-cache-3r-aleatorio-13: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-24020d9e37f0 Creating 
+ Container ensaio-mcp-client-run-24020d9e37f0 Created 
+2026-12-26 18:18:07,918 C-cache-3r-aleatorio-14 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4705 replica=server-b]
+2026-12-26 18:18:07,920 C-cache-3r-aleatorio-14 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4706 replica=server-a]
+2026-12-26 18:18:09,930 C-cache-3r-aleatorio-14 pedido 3 tentativa 1/3 jsonrpc_id=4 -> timeout (2.009 s)
+2026-12-26 18:18:09,940 C-cache-3r-aleatorio-14 pedido 3 tentativa 2/3 jsonrpc_id=5 -> ok (0.010 s) [charge_id=4708 replica=server-c]
+2026-12-26 18:18:11,945 C-cache-3r-aleatorio-14 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:18:13,951 C-cache-3r-aleatorio-14 pedido 4 tentativa 2/3 jsonrpc_id=7 -> timeout (2.006 s)
+2026-12-26 18:18:13,960 C-cache-3r-aleatorio-14 pedido 4 tentativa 3/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=4710 replica=server-a]
+2026-12-26 18:18:15,966 C-cache-3r-aleatorio-14 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.005 s)
+2026-12-26 18:18:15,975 C-cache-3r-aleatorio-14 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.009 s) [charge_id=4712 replica=server-a]
+2026-12-26 18:18:15,980 C-cache-3r-aleatorio-14 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=4713 replica=server-a]
+2026-12-26 18:18:15,985 C-cache-3r-aleatorio-14 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=4714 replica=server-b]
+2026-12-26 18:18:17,987 C-cache-3r-aleatorio-14 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.003 s)
+2026-12-26 18:18:17,999 C-cache-3r-aleatorio-14 pedido 8 tentativa 2/3 jsonrpc_id=14 -> ok (0.011 s) [charge_id=4716 replica=server-b]
+2026-12-26 18:18:18,007 C-cache-3r-aleatorio-14 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.008 s) [charge_id=4717 replica=server-a]
+2026-12-26 18:18:18,012 C-cache-3r-aleatorio-14 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.005 s) [charge_id=4718 replica=server-b]
+2026-12-26 18:18:20,026 C-cache-3r-aleatorio-14 pedido 11 tentativa 1/3 jsonrpc_id=17 -> timeout (2.013 s)
+2026-12-26 18:18:22,033 C-cache-3r-aleatorio-14 pedido 11 tentativa 2/3 jsonrpc_id=18 -> timeout (2.008 s)
+2026-12-26 18:18:22,045 C-cache-3r-aleatorio-14 pedido 11 tentativa 3/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=4720 replica=server-b]
+2026-12-26 18:18:22,055 C-cache-3r-aleatorio-14 pedido 12 tentativa 1/3 jsonrpc_id=20 -> ok (0.010 s) [charge_id=4721 replica=server-a]
+2026-12-26 18:18:22,061 C-cache-3r-aleatorio-14 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.006 s) [charge_id=4722 replica=server-a]
+2026-12-26 18:18:24,070 C-cache-3r-aleatorio-14 pedido 14 tentativa 1/3 jsonrpc_id=22 -> timeout (2.009 s)
+2026-12-26 18:18:24,079 C-cache-3r-aleatorio-14 pedido 14 tentativa 2/3 jsonrpc_id=23 -> ok (0.009 s) [charge_id=4724 replica=server-a]
+2026-12-26 18:18:24,084 C-cache-3r-aleatorio-14 pedido 15 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=4725 replica=server-b]
+2026-12-26 18:18:24,089 C-cache-3r-aleatorio-14 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=4726 replica=server-c]
+2026-12-26 18:18:26,090 C-cache-3r-aleatorio-14 pedido 17 tentativa 1/3 jsonrpc_id=26 -> timeout (2.002 s)
+2026-12-26 18:18:26,093 C-cache-3r-aleatorio-14 pedido 17 tentativa 2/3 jsonrpc_id=27 -> ok (0.003 s) [charge_id=4727 replica=server-a]
+2026-12-26 18:18:26,096 C-cache-3r-aleatorio-14 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.003 s) [charge_id=4728 replica=server-b]
+2026-12-26 18:18:26,098 C-cache-3r-aleatorio-14 pedido 19 tentativa 1/3 jsonrpc_id=29 -> ok (0.002 s) [charge_id=4729 replica=server-c]
+2026-12-26 18:18:26,100 C-cache-3r-aleatorio-14 pedido 20 tentativa 1/3 jsonrpc_id=30 -> ok (0.002 s) [charge_id=4730 replica=server-b]
+2026-12-26 18:18:26,101 C-cache-3r-aleatorio-14: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-4e3b4cf583c0 Creating 
+ Container ensaio-mcp-client-run-4e3b4cf583c0 Created 
+2026-12-26 18:18:26,895 C-cache-3r-aleatorio-15 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4731 replica=server-b]
+2026-12-26 18:18:26,897 C-cache-3r-aleatorio-15 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4732 replica=server-b]
+2026-12-26 18:18:26,900 C-cache-3r-aleatorio-15 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.002 s) [charge_id=4733 replica=server-b]
+2026-12-26 18:18:28,903 C-cache-3r-aleatorio-15 pedido 4 tentativa 1/3 jsonrpc_id=5 -> timeout (2.003 s)
+2026-12-26 18:18:30,909 C-cache-3r-aleatorio-15 pedido 4 tentativa 2/3 jsonrpc_id=6 -> timeout (2.006 s)
+2026-12-26 18:18:30,921 C-cache-3r-aleatorio-15 pedido 4 tentativa 3/3 jsonrpc_id=7 -> ok (0.011 s) [charge_id=4736 replica=server-b]
+2026-12-26 18:18:32,930 C-cache-3r-aleatorio-15 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.010 s)
+2026-12-26 18:18:32,939 C-cache-3r-aleatorio-15 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.009 s) [charge_id=4737 replica=server-b]
+2026-12-26 18:18:32,948 C-cache-3r-aleatorio-15 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.008 s) [charge_id=4738 replica=server-b]
+2026-12-26 18:18:32,954 C-cache-3r-aleatorio-15 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.006 s) [charge_id=4739 replica=server-c]
+2026-12-26 18:18:32,958 C-cache-3r-aleatorio-15 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=4740 replica=server-c]
+2026-12-26 18:18:32,962 C-cache-3r-aleatorio-15 pedido 9 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=4741 replica=server-c]
+2026-12-26 18:18:32,966 C-cache-3r-aleatorio-15 pedido 10 tentativa 1/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=4742 replica=server-a]
+2026-12-26 18:18:32,969 C-cache-3r-aleatorio-15 pedido 11 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=4743 replica=server-a]
+2026-12-26 18:18:32,972 C-cache-3r-aleatorio-15 pedido 12 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=4744 replica=server-a]
+2026-12-26 18:18:32,975 C-cache-3r-aleatorio-15 pedido 13 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=4745 replica=server-c]
+2026-12-26 18:18:32,977 C-cache-3r-aleatorio-15 pedido 14 tentativa 1/3 jsonrpc_id=18 -> ok (0.002 s) [charge_id=4746 replica=server-a]
+2026-12-26 18:18:32,980 C-cache-3r-aleatorio-15 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.003 s) [charge_id=4747 replica=server-b]
+2026-12-26 18:18:34,984 C-cache-3r-aleatorio-15 pedido 16 tentativa 1/3 jsonrpc_id=20 -> timeout (2.004 s)
+2026-12-26 18:18:34,993 C-cache-3r-aleatorio-15 pedido 16 tentativa 2/3 jsonrpc_id=21 -> ok (0.009 s) [charge_id=4748 replica=server-b]
+2026-12-26 18:18:37,005 C-cache-3r-aleatorio-15 pedido 17 tentativa 1/3 jsonrpc_id=22 -> timeout (2.011 s)
+2026-12-26 18:18:37,010 C-cache-3r-aleatorio-15 pedido 17 tentativa 2/3 jsonrpc_id=23 -> ok (0.005 s) [charge_id=4749 replica=server-c]
+2026-12-26 18:18:37,014 C-cache-3r-aleatorio-15 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.005 s) [charge_id=4750 replica=server-c]
+2026-12-26 18:18:37,019 C-cache-3r-aleatorio-15 pedido 19 tentativa 1/3 jsonrpc_id=25 -> ok (0.004 s) [charge_id=4751 replica=server-b]
+2026-12-26 18:18:39,022 C-cache-3r-aleatorio-15 pedido 20 tentativa 1/3 jsonrpc_id=26 -> timeout (2.003 s)
+2026-12-26 18:18:39,027 C-cache-3r-aleatorio-15 pedido 20 tentativa 2/3 jsonrpc_id=27 -> ok (0.005 s) [charge_id=4753 replica=server-a]
+2026-12-26 18:18:39,028 C-cache-3r-aleatorio-15: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-157952049051 Creating 
+ Container ensaio-mcp-client-run-157952049051 Created 
+2026-12-26 18:18:41,813 C-cache-3r-aleatorio-16 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.009 s)
+2026-12-26 18:18:41,864 C-cache-3r-aleatorio-16 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.050 s) [charge_id=4755 replica=server-c]
+2026-12-26 18:18:41,868 C-cache-3r-aleatorio-16 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.004 s) [charge_id=4756 replica=server-b]
+2026-12-26 18:18:43,877 C-cache-3r-aleatorio-16 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.010 s)
+2026-12-26 18:18:43,889 C-cache-3r-aleatorio-16 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=4758 replica=server-b]
+2026-12-26 18:18:43,897 C-cache-3r-aleatorio-16 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.008 s) [charge_id=4759 replica=server-c]
+2026-12-26 18:18:43,903 C-cache-3r-aleatorio-16 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=4760 replica=server-a]
+2026-12-26 18:18:43,907 C-cache-3r-aleatorio-16 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=4761 replica=server-c]
+2026-12-26 18:18:45,911 C-cache-3r-aleatorio-16 pedido 7 tentativa 1/3 jsonrpc_id=10 -> timeout (2.003 s)
+2026-12-26 18:18:45,920 C-cache-3r-aleatorio-16 pedido 7 tentativa 2/3 jsonrpc_id=11 -> ok (0.009 s) [charge_id=4762 replica=server-c]
+2026-12-26 18:18:45,928 C-cache-3r-aleatorio-16 pedido 8 tentativa 1/3 jsonrpc_id=12 -> ok (0.008 s) [charge_id=4763 replica=server-a]
+2026-12-26 18:18:47,934 C-cache-3r-aleatorio-16 pedido 9 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 18:18:47,943 C-cache-3r-aleatorio-16 pedido 9 tentativa 2/3 jsonrpc_id=14 -> ok (0.009 s) [charge_id=4764 replica=server-a]
+2026-12-26 18:18:47,951 C-cache-3r-aleatorio-16 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.008 s) [charge_id=4765 replica=server-c]
+2026-12-26 18:18:47,958 C-cache-3r-aleatorio-16 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.006 s) [charge_id=4766 replica=server-a]
+2026-12-26 18:18:47,962 C-cache-3r-aleatorio-16 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.004 s) [charge_id=4767 replica=server-a]
+2026-12-26 18:18:47,966 C-cache-3r-aleatorio-16 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.004 s) [charge_id=4768 replica=server-a]
+2026-12-26 18:18:47,970 C-cache-3r-aleatorio-16 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=4769 replica=server-b]
+2026-12-26 18:18:49,981 C-cache-3r-aleatorio-16 pedido 15 tentativa 1/3 jsonrpc_id=20 -> timeout (2.011 s)
+2026-12-26 18:18:49,987 C-cache-3r-aleatorio-16 pedido 15 tentativa 2/3 jsonrpc_id=21 -> ok (0.006 s) [charge_id=4771 replica=server-b]
+2026-12-26 18:18:51,989 C-cache-3r-aleatorio-16 pedido 16 tentativa 1/3 jsonrpc_id=22 -> timeout (2.002 s)
+2026-12-26 18:18:51,993 C-cache-3r-aleatorio-16 pedido 16 tentativa 2/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=4773 replica=server-b]
+2026-12-26 18:18:51,997 C-cache-3r-aleatorio-16 pedido 17 tentativa 1/3 jsonrpc_id=24 -> ok (0.004 s) [charge_id=4774 replica=server-c]
+2026-12-26 18:18:52,000 C-cache-3r-aleatorio-16 pedido 18 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=4775 replica=server-a]
+2026-12-26 18:18:52,003 C-cache-3r-aleatorio-16 pedido 19 tentativa 1/3 jsonrpc_id=26 -> ok (0.003 s) [charge_id=4776 replica=server-c]
+2026-12-26 18:18:52,006 C-cache-3r-aleatorio-16 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.003 s) [charge_id=4777 replica=server-c]
+2026-12-26 18:18:52,006 C-cache-3r-aleatorio-16: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-7723724bd9bb Creating 
+ Container ensaio-mcp-client-run-7723724bd9bb Created 
+2026-12-26 18:18:54,805 C-cache-3r-aleatorio-17 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.015 s)
+2026-12-26 18:18:56,820 C-cache-3r-aleatorio-17 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.015 s)
+2026-12-26 18:18:56,862 C-cache-3r-aleatorio-17 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.042 s) [charge_id=4778 replica=server-a]
+2026-12-26 18:18:56,866 C-cache-3r-aleatorio-17 pedido 2 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=4780 replica=server-a]
+2026-12-26 18:18:56,868 C-cache-3r-aleatorio-17 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.002 s) [charge_id=4781 replica=server-a]
+2026-12-26 18:18:58,877 C-cache-3r-aleatorio-17 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.008 s)
+2026-12-26 18:18:58,886 C-cache-3r-aleatorio-17 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=4782 replica=server-c]
+2026-12-26 18:19:00,889 C-cache-3r-aleatorio-17 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.003 s)
+2026-12-26 18:19:02,898 C-cache-3r-aleatorio-17 pedido 5 tentativa 2/3 jsonrpc_id=10 -> timeout (2.008 s)
+2026-12-26 18:19:02,902 C-cache-3r-aleatorio-17 pedido 5 tentativa 3/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=4785 replica=server-b]
+2026-12-26 18:19:02,905 C-cache-3r-aleatorio-17 pedido 6 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=4786 replica=server-b]
+2026-12-26 18:19:02,908 C-cache-3r-aleatorio-17 pedido 7 tentativa 1/3 jsonrpc_id=13 -> ok (0.002 s) [charge_id=4787 replica=server-b]
+2026-12-26 18:19:02,910 C-cache-3r-aleatorio-17 pedido 8 tentativa 1/3 jsonrpc_id=14 -> ok (0.002 s) [charge_id=4788 replica=server-b]
+2026-12-26 18:19:02,912 C-cache-3r-aleatorio-17 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.002 s) [charge_id=4789 replica=server-b]
+2026-12-26 18:19:02,914 C-cache-3r-aleatorio-17 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.002 s) [charge_id=4790 replica=server-c]
+2026-12-26 18:19:02,917 C-cache-3r-aleatorio-17 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.002 s) [charge_id=4791 replica=server-a]
+2026-12-26 18:19:04,920 C-cache-3r-aleatorio-17 pedido 12 tentativa 1/3 jsonrpc_id=18 -> timeout (2.003 s)
+2026-12-26 18:19:04,923 C-cache-3r-aleatorio-17 pedido 12 tentativa 2/3 jsonrpc_id=19 -> ok (0.003 s) [charge_id=4792 replica=server-c]
+2026-12-26 18:19:06,928 C-cache-3r-aleatorio-17 pedido 13 tentativa 1/3 jsonrpc_id=20 -> timeout (2.005 s)
+2026-12-26 18:19:06,937 C-cache-3r-aleatorio-17 pedido 13 tentativa 2/3 jsonrpc_id=21 -> ok (0.009 s) [charge_id=4793 replica=server-a]
+2026-12-26 18:19:06,946 C-cache-3r-aleatorio-17 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.009 s) [charge_id=4794 replica=server-b]
+2026-12-26 18:19:08,953 C-cache-3r-aleatorio-17 pedido 15 tentativa 1/3 jsonrpc_id=23 -> timeout (2.007 s)
+2026-12-26 18:19:08,964 C-cache-3r-aleatorio-17 pedido 15 tentativa 2/3 jsonrpc_id=24 -> ok (0.011 s) [charge_id=4796 replica=server-a]
+2026-12-26 18:19:08,972 C-cache-3r-aleatorio-17 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.008 s) [charge_id=4797 replica=server-c]
+2026-12-26 18:19:08,978 C-cache-3r-aleatorio-17 pedido 17 tentativa 1/3 jsonrpc_id=26 -> ok (0.006 s) [charge_id=4798 replica=server-a]
+2026-12-26 18:19:08,983 C-cache-3r-aleatorio-17 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.004 s) [charge_id=4799 replica=server-a]
+2026-12-26 18:19:08,987 C-cache-3r-aleatorio-17 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.005 s) [charge_id=4800 replica=server-b]
+2026-12-26 18:19:10,996 C-cache-3r-aleatorio-17 pedido 20 tentativa 1/3 jsonrpc_id=29 -> timeout (2.009 s)
+2026-12-26 18:19:11,007 C-cache-3r-aleatorio-17 pedido 20 tentativa 2/3 jsonrpc_id=30 -> ok (0.010 s) [charge_id=4802 replica=server-a]
+2026-12-26 18:19:11,008 C-cache-3r-aleatorio-17: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-0cd425cd9f40 Creating 
+ Container ensaio-mcp-client-run-0cd425cd9f40 Created 
+2026-12-26 18:19:11,842 C-cache-3r-aleatorio-18 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4803 replica=server-c]
+2026-12-26 18:19:13,850 C-cache-3r-aleatorio-18 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.008 s)
+2026-12-26 18:19:13,859 C-cache-3r-aleatorio-18 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.009 s) [charge_id=4804 replica=server-a]
+2026-12-26 18:19:13,868 C-cache-3r-aleatorio-18 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.008 s) [charge_id=4805 replica=server-c]
+2026-12-26 18:19:15,872 C-cache-3r-aleatorio-18 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.004 s)
+2026-12-26 18:19:15,876 C-cache-3r-aleatorio-18 pedido 4 tentativa 2/3 jsonrpc_id=7 -> ok (0.004 s) [charge_id=4806 replica=server-b]
+2026-12-26 18:19:17,879 C-cache-3r-aleatorio-18 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.004 s)
+2026-12-26 18:19:17,884 C-cache-3r-aleatorio-18 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=4807 replica=server-a]
+2026-12-26 18:19:17,887 C-cache-3r-aleatorio-18 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.004 s) [charge_id=4808 replica=server-c]
+2026-12-26 18:19:19,895 C-cache-3r-aleatorio-18 pedido 7 tentativa 1/3 jsonrpc_id=11 -> timeout (2.008 s)
+2026-12-26 18:19:19,907 C-cache-3r-aleatorio-18 pedido 7 tentativa 2/3 jsonrpc_id=12 -> ok (0.011 s) [charge_id=4810 replica=server-c]
+2026-12-26 18:19:19,915 C-cache-3r-aleatorio-18 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.008 s) [charge_id=4811 replica=server-a]
+2026-12-26 18:19:21,923 C-cache-3r-aleatorio-18 pedido 9 tentativa 1/3 jsonrpc_id=14 -> timeout (2.007 s)
+2026-12-26 18:19:23,937 C-cache-3r-aleatorio-18 pedido 9 tentativa 2/3 jsonrpc_id=15 -> timeout (2.015 s)
+2026-12-26 18:19:23,947 C-cache-3r-aleatorio-18 pedido 9 tentativa 3/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=4812 replica=server-c]
+2026-12-26 18:19:23,956 C-cache-3r-aleatorio-18 pedido 10 tentativa 1/3 jsonrpc_id=17 -> ok (0.008 s) [charge_id=4814 replica=server-b]
+2026-12-26 18:19:23,962 C-cache-3r-aleatorio-18 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=4815 replica=server-b]
+2026-12-26 18:19:23,966 C-cache-3r-aleatorio-18 pedido 12 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=4816 replica=server-c]
+2026-12-26 18:19:25,973 C-cache-3r-aleatorio-18 pedido 13 tentativa 1/3 jsonrpc_id=20 -> timeout (2.006 s)
+2026-12-26 18:19:25,985 C-cache-3r-aleatorio-18 pedido 13 tentativa 2/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=4818 replica=server-b]
+2026-12-26 18:19:25,994 C-cache-3r-aleatorio-18 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.009 s) [charge_id=4819 replica=server-a]
+2026-12-26 18:19:28,000 C-cache-3r-aleatorio-18 pedido 15 tentativa 1/3 jsonrpc_id=23 -> timeout (2.006 s)
+2026-12-26 18:19:28,009 C-cache-3r-aleatorio-18 pedido 15 tentativa 2/3 jsonrpc_id=24 -> ok (0.009 s) [charge_id=4821 replica=server-b]
+2026-12-26 18:19:28,014 C-cache-3r-aleatorio-18 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=4822 replica=server-b]
+2026-12-26 18:19:28,018 C-cache-3r-aleatorio-18 pedido 17 tentativa 1/3 jsonrpc_id=26 -> ok (0.004 s) [charge_id=4823 replica=server-b]
+2026-12-26 18:19:28,022 C-cache-3r-aleatorio-18 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.004 s) [charge_id=4824 replica=server-c]
+2026-12-26 18:19:28,025 C-cache-3r-aleatorio-18 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.003 s) [charge_id=4825 replica=server-c]
+2026-12-26 18:19:28,029 C-cache-3r-aleatorio-18 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.003 s) [charge_id=4826 replica=server-a]
+2026-12-26 18:19:28,029 C-cache-3r-aleatorio-18: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-fc26e19a499c Creating 
+ Container ensaio-mcp-client-run-fc26e19a499c Created 
+2026-12-26 18:19:28,856 C-cache-3r-aleatorio-19 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4827 replica=server-c]
+2026-12-26 18:19:30,857 C-cache-3r-aleatorio-19 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.002 s)
+2026-12-26 18:19:30,860 C-cache-3r-aleatorio-19 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=4828 replica=server-b]
+2026-12-26 18:19:30,863 C-cache-3r-aleatorio-19 pedido 3 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=4829 replica=server-a]
+2026-12-26 18:19:32,867 C-cache-3r-aleatorio-19 pedido 4 tentativa 1/3 jsonrpc_id=6 -> timeout (2.004 s)
+2026-12-26 18:19:34,880 C-cache-3r-aleatorio-19 pedido 4 tentativa 2/3 jsonrpc_id=7 -> timeout (2.013 s)
+2026-12-26 18:19:34,892 C-cache-3r-aleatorio-19 pedido 4 tentativa 3/3 jsonrpc_id=8 -> ok (0.011 s) [charge_id=4832 replica=server-c]
+2026-12-26 18:19:34,900 C-cache-3r-aleatorio-19 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.008 s) [charge_id=4833 replica=server-a]
+2026-12-26 18:19:36,905 C-cache-3r-aleatorio-19 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.005 s)
+2026-12-26 18:19:36,917 C-cache-3r-aleatorio-19 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=4835 replica=server-a]
+2026-12-26 18:19:36,925 C-cache-3r-aleatorio-19 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.008 s) [charge_id=4836 replica=server-c]
+2026-12-26 18:19:38,936 C-cache-3r-aleatorio-19 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.011 s)
+2026-12-26 18:19:40,942 C-cache-3r-aleatorio-19 pedido 8 tentativa 2/3 jsonrpc_id=14 -> timeout (2.006 s)
+2026-12-26 18:19:40,953 C-cache-3r-aleatorio-19 pedido 8 tentativa 3/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=4839 replica=server-a]
+2026-12-26 18:19:40,961 C-cache-3r-aleatorio-19 pedido 9 tentativa 1/3 jsonrpc_id=16 -> ok (0.007 s) [charge_id=4840 replica=server-a]
+2026-12-26 18:19:42,967 C-cache-3r-aleatorio-19 pedido 10 tentativa 1/3 jsonrpc_id=17 -> timeout (2.006 s)
+2026-12-26 18:19:42,975 C-cache-3r-aleatorio-19 pedido 10 tentativa 2/3 jsonrpc_id=18 -> ok (0.008 s) [charge_id=4841 replica=server-a]
+2026-12-26 18:19:42,983 C-cache-3r-aleatorio-19 pedido 11 tentativa 1/3 jsonrpc_id=19 -> ok (0.007 s) [charge_id=4842 replica=server-c]
+2026-12-26 18:19:42,988 C-cache-3r-aleatorio-19 pedido 12 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=4843 replica=server-c]
+2026-12-26 18:19:42,992 C-cache-3r-aleatorio-19 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=4844 replica=server-c]
+2026-12-26 18:19:42,996 C-cache-3r-aleatorio-19 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=4845 replica=server-b]
+2026-12-26 18:19:42,999 C-cache-3r-aleatorio-19 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=4846 replica=server-b]
+2026-12-26 18:19:43,002 C-cache-3r-aleatorio-19 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=4847 replica=server-a]
+2026-12-26 18:19:43,005 C-cache-3r-aleatorio-19 pedido 17 tentativa 1/3 jsonrpc_id=25 -> ok (0.002 s) [charge_id=4848 replica=server-a]
+2026-12-26 18:19:43,007 C-cache-3r-aleatorio-19 pedido 18 tentativa 1/3 jsonrpc_id=26 -> ok (0.002 s) [charge_id=4849 replica=server-c]
+2026-12-26 18:19:43,010 C-cache-3r-aleatorio-19 pedido 19 tentativa 1/3 jsonrpc_id=27 -> ok (0.002 s) [charge_id=4850 replica=server-c]
+2026-12-26 18:19:43,012 C-cache-3r-aleatorio-19 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.002 s) [charge_id=4851 replica=server-c]
+2026-12-26 18:19:43,013 C-cache-3r-aleatorio-19: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-9fd194edacd9 Creating 
+ Container ensaio-mcp-client-run-9fd194edacd9 Created 
+2026-12-26 18:19:45,858 C-cache-3r-aleatorio-20 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.003 s)
+2026-12-26 18:19:47,862 C-cache-3r-aleatorio-20 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.003 s)
+2026-12-26 18:19:49,873 C-cache-3r-aleatorio-20 pedido 1 tentativa 3/3 jsonrpc_id=4 -> timeout (2.011 s)
+2026-12-26 18:19:49,923 C-cache-3r-aleatorio-20 pedido 2 tentativa 1/3 jsonrpc_id=5 -> ok (0.049 s) [charge_id=4855 replica=server-b]
+2026-12-26 18:19:51,927 C-cache-3r-aleatorio-20 pedido 3 tentativa 1/3 jsonrpc_id=6 -> timeout (2.003 s)
+2026-12-26 18:19:51,937 C-cache-3r-aleatorio-20 pedido 3 tentativa 2/3 jsonrpc_id=7 -> ok (0.010 s) [charge_id=4857 replica=server-b]
+2026-12-26 18:19:51,943 C-cache-3r-aleatorio-20 pedido 4 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=4858 replica=server-c]
+2026-12-26 18:19:51,947 C-cache-3r-aleatorio-20 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.004 s) [charge_id=4859 replica=server-a]
+2026-12-26 18:19:53,957 C-cache-3r-aleatorio-20 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.009 s)
+2026-12-26 18:19:53,969 C-cache-3r-aleatorio-20 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.012 s) [charge_id=4861 replica=server-b]
+2026-12-26 18:19:53,978 C-cache-3r-aleatorio-20 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.008 s) [charge_id=4862 replica=server-a]
+2026-12-26 18:19:55,984 C-cache-3r-aleatorio-20 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 18:19:57,991 C-cache-3r-aleatorio-20 pedido 8 tentativa 2/3 jsonrpc_id=14 -> timeout (2.006 s)
+2026-12-26 18:19:58,002 C-cache-3r-aleatorio-20 pedido 8 tentativa 3/3 jsonrpc_id=15 -> ok (0.011 s) [charge_id=4863 replica=server-b]
+2026-12-26 18:19:58,012 C-cache-3r-aleatorio-20 pedido 9 tentativa 1/3 jsonrpc_id=16 -> ok (0.010 s) [charge_id=4865 replica=server-b]
+2026-12-26 18:19:58,020 C-cache-3r-aleatorio-20 pedido 10 tentativa 1/3 jsonrpc_id=17 -> ok (0.008 s) [charge_id=4866 replica=server-c]
+2026-12-26 18:19:58,025 C-cache-3r-aleatorio-20 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=4867 replica=server-b]
+2026-12-26 18:19:58,032 C-cache-3r-aleatorio-20 pedido 12 tentativa 1/3 jsonrpc_id=19 -> ok (0.006 s) [charge_id=4868 replica=server-b]
+2026-12-26 18:20:00,038 C-cache-3r-aleatorio-20 pedido 13 tentativa 1/3 jsonrpc_id=20 -> timeout (2.006 s)
+2026-12-26 18:20:02,046 C-cache-3r-aleatorio-20 pedido 13 tentativa 2/3 jsonrpc_id=21 -> timeout (2.006 s)
+2026-12-26 18:20:02,059 C-cache-3r-aleatorio-20 pedido 13 tentativa 3/3 jsonrpc_id=22 -> ok (0.012 s) [charge_id=4871 replica=server-b]
+2026-12-26 18:20:02,070 C-cache-3r-aleatorio-20 pedido 14 tentativa 1/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=4872 replica=server-a]
+2026-12-26 18:20:04,075 C-cache-3r-aleatorio-20 pedido 15 tentativa 1/3 jsonrpc_id=24 -> timeout (2.005 s)
+2026-12-26 18:20:04,084 C-cache-3r-aleatorio-20 pedido 15 tentativa 2/3 jsonrpc_id=25 -> ok (0.009 s) [charge_id=4873 replica=server-c]
+2026-12-26 18:20:04,092 C-cache-3r-aleatorio-20 pedido 16 tentativa 1/3 jsonrpc_id=26 -> ok (0.007 s) [charge_id=4874 replica=server-c]
+2026-12-26 18:20:04,099 C-cache-3r-aleatorio-20 pedido 17 tentativa 1/3 jsonrpc_id=27 -> ok (0.007 s) [charge_id=4875 replica=server-a]
+2026-12-26 18:20:04,104 C-cache-3r-aleatorio-20 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.005 s) [charge_id=4876 replica=server-c]
+2026-12-26 18:20:06,109 C-cache-3r-aleatorio-20 pedido 19 tentativa 1/3 jsonrpc_id=29 -> timeout (2.005 s)
+2026-12-26 18:20:06,119 C-cache-3r-aleatorio-20 pedido 19 tentativa 2/3 jsonrpc_id=30 -> ok (0.010 s) [charge_id=4877 replica=server-c]
+2026-12-26 18:20:06,129 C-cache-3r-aleatorio-20 pedido 20 tentativa 1/3 jsonrpc_id=31 -> ok (0.010 s) [charge_id=4878 replica=server-b]
+2026-12-26 18:20:06,130 C-cache-3r-aleatorio-20: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-929e7046ee6b Creating 
+ Container ensaio-mcp-client-run-929e7046ee6b Created 
+2026-12-26 18:20:06,938 C-cache-3r-aleatorio-21 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4879 replica=server-c]
+2026-12-26 18:20:06,941 C-cache-3r-aleatorio-21 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=4880 replica=server-b]
+2026-12-26 18:20:06,943 C-cache-3r-aleatorio-21 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.002 s) [charge_id=4881 replica=server-c]
+2026-12-26 18:20:08,954 C-cache-3r-aleatorio-21 pedido 4 tentativa 1/3 jsonrpc_id=5 -> timeout (2.011 s)
+2026-12-26 18:20:08,964 C-cache-3r-aleatorio-21 pedido 4 tentativa 2/3 jsonrpc_id=6 -> ok (0.009 s) [charge_id=4882 replica=server-a]
+2026-12-26 18:20:10,968 C-cache-3r-aleatorio-21 pedido 5 tentativa 1/3 jsonrpc_id=7 -> timeout (2.004 s)
+2026-12-26 18:20:10,977 C-cache-3r-aleatorio-21 pedido 5 tentativa 2/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=4883 replica=server-a]
+2026-12-26 18:20:10,985 C-cache-3r-aleatorio-21 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.007 s) [charge_id=4884 replica=server-a]
+2026-12-26 18:20:10,991 C-cache-3r-aleatorio-21 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.006 s) [charge_id=4885 replica=server-a]
+2026-12-26 18:20:10,996 C-cache-3r-aleatorio-21 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=4886 replica=server-b]
+2026-12-26 18:20:11,000 C-cache-3r-aleatorio-21 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=4887 replica=server-b]
+2026-12-26 18:20:11,004 C-cache-3r-aleatorio-21 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.004 s) [charge_id=4888 replica=server-a]
+2026-12-26 18:20:13,015 C-cache-3r-aleatorio-21 pedido 11 tentativa 1/3 jsonrpc_id=14 -> timeout (2.011 s)
+2026-12-26 18:20:15,029 C-cache-3r-aleatorio-21 pedido 11 tentativa 2/3 jsonrpc_id=15 -> timeout (2.014 s)
+2026-12-26 18:20:15,039 C-cache-3r-aleatorio-21 pedido 11 tentativa 3/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=4889 replica=server-b]
+2026-12-26 18:20:15,046 C-cache-3r-aleatorio-21 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=4891 replica=server-b]
+2026-12-26 18:20:15,052 C-cache-3r-aleatorio-21 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=4892 replica=server-b]
+2026-12-26 18:20:15,057 C-cache-3r-aleatorio-21 pedido 14 tentativa 1/3 jsonrpc_id=19 -> ok (0.005 s) [charge_id=4893 replica=server-c]
+2026-12-26 18:20:15,061 C-cache-3r-aleatorio-21 pedido 15 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=4894 replica=server-b]
+2026-12-26 18:20:15,064 C-cache-3r-aleatorio-21 pedido 16 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=4895 replica=server-b]
+2026-12-26 18:20:17,070 C-cache-3r-aleatorio-21 pedido 17 tentativa 1/3 jsonrpc_id=22 -> timeout (2.005 s)
+2026-12-26 18:20:17,081 C-cache-3r-aleatorio-21 pedido 17 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=4897 replica=server-c]
+2026-12-26 18:20:17,089 C-cache-3r-aleatorio-21 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.008 s) [charge_id=4898 replica=server-b]
+2026-12-26 18:20:19,094 C-cache-3r-aleatorio-21 pedido 19 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:20:19,105 C-cache-3r-aleatorio-21 pedido 19 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=4900 replica=server-c]
+2026-12-26 18:20:19,114 C-cache-3r-aleatorio-21 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.008 s) [charge_id=4901 replica=server-b]
+2026-12-26 18:20:19,115 C-cache-3r-aleatorio-21: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-138ff4f04828 Creating 
+ Container ensaio-mcp-client-run-138ff4f04828 Created 
+2026-12-26 18:20:19,928 C-cache-3r-aleatorio-22 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=4902 replica=server-b]
+2026-12-26 18:20:21,937 C-cache-3r-aleatorio-22 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.009 s)
+2026-12-26 18:20:23,942 C-cache-3r-aleatorio-22 pedido 2 tentativa 2/3 jsonrpc_id=4 -> timeout (2.005 s)
+2026-12-26 18:20:23,951 C-cache-3r-aleatorio-22 pedido 2 tentativa 3/3 jsonrpc_id=5 -> ok (0.008 s) [charge_id=4903 replica=server-c]
+2026-12-26 18:20:23,957 C-cache-3r-aleatorio-22 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.006 s) [charge_id=4905 replica=server-b]
+2026-12-26 18:20:23,962 C-cache-3r-aleatorio-22 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.005 s) [charge_id=4906 replica=server-a]
+2026-12-26 18:20:23,966 C-cache-3r-aleatorio-22 pedido 5 tentativa 1/3 jsonrpc_id=8 -> ok (0.004 s) [charge_id=4907 replica=server-c]
+2026-12-26 18:20:23,969 C-cache-3r-aleatorio-22 pedido 6 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=4908 replica=server-c]
+2026-12-26 18:20:25,974 C-cache-3r-aleatorio-22 pedido 7 tentativa 1/3 jsonrpc_id=10 -> timeout (2.005 s)
+2026-12-26 18:20:27,980 C-cache-3r-aleatorio-22 pedido 7 tentativa 2/3 jsonrpc_id=11 -> timeout (2.006 s)
+2026-12-26 18:20:27,990 C-cache-3r-aleatorio-22 pedido 7 tentativa 3/3 jsonrpc_id=12 -> ok (0.009 s) [charge_id=4910 replica=server-c]
+2026-12-26 18:20:29,994 C-cache-3r-aleatorio-22 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.004 s)
+2026-12-26 18:20:30,006 C-cache-3r-aleatorio-22 pedido 8 tentativa 2/3 jsonrpc_id=14 -> ok (0.012 s) [charge_id=4912 replica=server-b]
+2026-12-26 18:20:30,013 C-cache-3r-aleatorio-22 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.007 s) [charge_id=4913 replica=server-b]
+2026-12-26 18:20:30,018 C-cache-3r-aleatorio-22 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.005 s) [charge_id=4914 replica=server-b]
+2026-12-26 18:20:32,022 C-cache-3r-aleatorio-22 pedido 11 tentativa 1/3 jsonrpc_id=17 -> timeout (2.004 s)
+2026-12-26 18:20:32,034 C-cache-3r-aleatorio-22 pedido 11 tentativa 2/3 jsonrpc_id=18 -> ok (0.011 s) [charge_id=4916 replica=server-a]
+2026-12-26 18:20:34,038 C-cache-3r-aleatorio-22 pedido 12 tentativa 1/3 jsonrpc_id=19 -> timeout (2.004 s)
+2026-12-26 18:20:34,050 C-cache-3r-aleatorio-22 pedido 12 tentativa 2/3 jsonrpc_id=20 -> ok (0.012 s) [charge_id=4918 replica=server-a]
+2026-12-26 18:20:34,058 C-cache-3r-aleatorio-22 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.008 s) [charge_id=4919 replica=server-b]
+2026-12-26 18:20:34,063 C-cache-3r-aleatorio-22 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=4920 replica=server-a]
+2026-12-26 18:20:34,068 C-cache-3r-aleatorio-22 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=4921 replica=server-a]
+2026-12-26 18:20:34,072 C-cache-3r-aleatorio-22 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.004 s) [charge_id=4922 replica=server-b]
+2026-12-26 18:20:36,082 C-cache-3r-aleatorio-22 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.010 s)
+2026-12-26 18:20:36,091 C-cache-3r-aleatorio-22 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.009 s) [charge_id=4923 replica=server-c]
+2026-12-26 18:20:36,101 C-cache-3r-aleatorio-22 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=4924 replica=server-b]
+2026-12-26 18:20:36,106 C-cache-3r-aleatorio-22 pedido 19 tentativa 1/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=4925 replica=server-a]
+2026-12-26 18:20:36,111 C-cache-3r-aleatorio-22 pedido 20 tentativa 1/3 jsonrpc_id=29 -> ok (0.004 s) [charge_id=4926 replica=server-b]
+2026-12-26 18:20:36,112 C-cache-3r-aleatorio-22: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-e92142b1c6bc Creating 
+ Container ensaio-mcp-client-run-e92142b1c6bc Created 
+2026-12-26 18:20:38,906 C-cache-3r-aleatorio-23 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.012 s)
+2026-12-26 18:20:40,913 C-cache-3r-aleatorio-23 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.006 s)
+2026-12-26 18:20:40,962 C-cache-3r-aleatorio-23 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.049 s) [charge_id=4928 replica=server-c]
+2026-12-26 18:20:42,974 C-cache-3r-aleatorio-23 pedido 2 tentativa 1/3 jsonrpc_id=5 -> timeout (2.012 s)
+2026-12-26 18:20:42,986 C-cache-3r-aleatorio-23 pedido 2 tentativa 2/3 jsonrpc_id=6 -> ok (0.012 s) [charge_id=4930 replica=server-b]
+2026-12-26 18:20:42,994 C-cache-3r-aleatorio-23 pedido 3 tentativa 1/3 jsonrpc_id=7 -> ok (0.008 s) [charge_id=4931 replica=server-c]
+2026-12-26 18:20:43,000 C-cache-3r-aleatorio-23 pedido 4 tentativa 1/3 jsonrpc_id=8 -> ok (0.006 s) [charge_id=4932 replica=server-b]
+2026-12-26 18:20:45,006 C-cache-3r-aleatorio-23 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.005 s)
+2026-12-26 18:20:45,017 C-cache-3r-aleatorio-23 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=4933 replica=server-b]
+2026-12-26 18:20:45,024 C-cache-3r-aleatorio-23 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.008 s) [charge_id=4934 replica=server-b]
+2026-12-26 18:20:45,030 C-cache-3r-aleatorio-23 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=4935 replica=server-b]
+2026-12-26 18:20:47,036 C-cache-3r-aleatorio-23 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 18:20:49,044 C-cache-3r-aleatorio-23 pedido 8 tentativa 2/3 jsonrpc_id=14 -> timeout (2.008 s)
+2026-12-26 18:20:49,053 C-cache-3r-aleatorio-23 pedido 8 tentativa 3/3 jsonrpc_id=15 -> ok (0.009 s) [charge_id=4936 replica=server-c]
+2026-12-26 18:20:49,062 C-cache-3r-aleatorio-23 pedido 9 tentativa 1/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=4938 replica=server-a]
+2026-12-26 18:20:49,068 C-cache-3r-aleatorio-23 pedido 10 tentativa 1/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=4939 replica=server-c]
+2026-12-26 18:20:51,080 C-cache-3r-aleatorio-23 pedido 11 tentativa 1/3 jsonrpc_id=18 -> timeout (2.012 s)
+2026-12-26 18:20:51,092 C-cache-3r-aleatorio-23 pedido 11 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=4941 replica=server-c]
+2026-12-26 18:20:51,103 C-cache-3r-aleatorio-23 pedido 12 tentativa 1/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=4942 replica=server-a]
+2026-12-26 18:20:51,108 C-cache-3r-aleatorio-23 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.005 s) [charge_id=4943 replica=server-a]
+2026-12-26 18:20:53,117 C-cache-3r-aleatorio-23 pedido 14 tentativa 1/3 jsonrpc_id=22 -> timeout (2.009 s)
+2026-12-26 18:20:55,121 C-cache-3r-aleatorio-23 pedido 14 tentativa 2/3 jsonrpc_id=23 -> timeout (2.004 s)
+2026-12-26 18:20:55,124 C-cache-3r-aleatorio-23 pedido 14 tentativa 3/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=4945 replica=server-c]
+2026-12-26 18:20:55,129 C-cache-3r-aleatorio-23 pedido 15 tentativa 1/3 jsonrpc_id=25 -> ok (0.005 s) [charge_id=4946 replica=server-a]
+2026-12-26 18:20:57,142 C-cache-3r-aleatorio-23 pedido 16 tentativa 1/3 jsonrpc_id=26 -> timeout (2.012 s)
+2026-12-26 18:20:57,161 C-cache-3r-aleatorio-23 pedido 16 tentativa 2/3 jsonrpc_id=27 -> ok (0.019 s) [charge_id=4948 replica=server-b]
+2026-12-26 18:20:57,169 C-cache-3r-aleatorio-23 pedido 17 tentativa 1/3 jsonrpc_id=28 -> ok (0.008 s) [charge_id=4949 replica=server-a]
+2026-12-26 18:20:59,173 C-cache-3r-aleatorio-23 pedido 18 tentativa 1/3 jsonrpc_id=29 -> timeout (2.004 s)
+2026-12-26 18:20:59,185 C-cache-3r-aleatorio-23 pedido 18 tentativa 2/3 jsonrpc_id=30 -> ok (0.011 s) [charge_id=4951 replica=server-a]
+2026-12-26 18:20:59,193 C-cache-3r-aleatorio-23 pedido 19 tentativa 1/3 jsonrpc_id=31 -> ok (0.008 s) [charge_id=4952 replica=server-c]
+2026-12-26 18:21:01,195 C-cache-3r-aleatorio-23 pedido 20 tentativa 1/3 jsonrpc_id=32 -> timeout (2.002 s)
+2026-12-26 18:21:01,202 C-cache-3r-aleatorio-23 pedido 20 tentativa 2/3 jsonrpc_id=33 -> ok (0.006 s) [charge_id=4954 replica=server-a]
+2026-12-26 18:21:01,204 C-cache-3r-aleatorio-23: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-2e17739a607e Creating 
+ Container ensaio-mcp-client-run-2e17739a607e Created 
+2026-12-26 18:21:04,029 C-cache-3r-aleatorio-24 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.011 s)
+2026-12-26 18:21:04,071 C-cache-3r-aleatorio-24 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.041 s) [charge_id=4956 replica=server-c]
+2026-12-26 18:21:04,074 C-cache-3r-aleatorio-24 pedido 2 tentativa 1/3 jsonrpc_id=4 -> ok (0.003 s) [charge_id=4957 replica=server-b]
+2026-12-26 18:21:06,078 C-cache-3r-aleatorio-24 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.004 s)
+2026-12-26 18:21:08,082 C-cache-3r-aleatorio-24 pedido 3 tentativa 2/3 jsonrpc_id=6 -> timeout (2.004 s)
+2026-12-26 18:21:08,086 C-cache-3r-aleatorio-24 pedido 3 tentativa 3/3 jsonrpc_id=7 -> ok (0.003 s) [charge_id=4958 replica=server-a]
+2026-12-26 18:21:08,090 C-cache-3r-aleatorio-24 pedido 4 tentativa 1/3 jsonrpc_id=8 -> ok (0.004 s) [charge_id=4960 replica=server-b]
+2026-12-26 18:21:08,094 C-cache-3r-aleatorio-24 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=4961 replica=server-c]
+2026-12-26 18:21:10,097 C-cache-3r-aleatorio-24 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.004 s)
+2026-12-26 18:21:10,112 C-cache-3r-aleatorio-24 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.014 s) [charge_id=4963 replica=server-a]
+2026-12-26 18:21:10,119 C-cache-3r-aleatorio-24 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.007 s) [charge_id=4964 replica=server-b]
+2026-12-26 18:21:12,133 C-cache-3r-aleatorio-24 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.014 s)
+2026-12-26 18:21:12,142 C-cache-3r-aleatorio-24 pedido 8 tentativa 2/3 jsonrpc_id=14 -> ok (0.009 s) [charge_id=4965 replica=server-b]
+2026-12-26 18:21:12,151 C-cache-3r-aleatorio-24 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.009 s) [charge_id=4966 replica=server-a]
+2026-12-26 18:21:14,159 C-cache-3r-aleatorio-24 pedido 10 tentativa 1/3 jsonrpc_id=16 -> timeout (2.007 s)
+2026-12-26 18:21:16,169 C-cache-3r-aleatorio-24 pedido 10 tentativa 2/3 jsonrpc_id=17 -> timeout (2.010 s)
+2026-12-26 18:21:16,179 C-cache-3r-aleatorio-24 pedido 10 tentativa 3/3 jsonrpc_id=18 -> ok (0.009 s) [charge_id=4968 replica=server-b]
+2026-12-26 18:21:16,186 C-cache-3r-aleatorio-24 pedido 11 tentativa 1/3 jsonrpc_id=19 -> ok (0.007 s) [charge_id=4969 replica=server-b]
+2026-12-26 18:21:16,192 C-cache-3r-aleatorio-24 pedido 12 tentativa 1/3 jsonrpc_id=20 -> ok (0.006 s) [charge_id=4970 replica=server-b]
+2026-12-26 18:21:16,198 C-cache-3r-aleatorio-24 pedido 13 tentativa 1/3 jsonrpc_id=21 -> ok (0.005 s) [charge_id=4971 replica=server-c]
+2026-12-26 18:21:16,202 C-cache-3r-aleatorio-24 pedido 14 tentativa 1/3 jsonrpc_id=22 -> ok (0.005 s) [charge_id=4972 replica=server-a]
+2026-12-26 18:21:18,217 C-cache-3r-aleatorio-24 pedido 15 tentativa 1/3 jsonrpc_id=23 -> timeout (2.015 s)
+2026-12-26 18:21:18,230 C-cache-3r-aleatorio-24 pedido 15 tentativa 2/3 jsonrpc_id=24 -> ok (0.012 s) [charge_id=4974 replica=server-a]
+2026-12-26 18:21:20,235 C-cache-3r-aleatorio-24 pedido 16 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:21:20,247 C-cache-3r-aleatorio-24 pedido 16 tentativa 2/3 jsonrpc_id=26 -> ok (0.012 s) [charge_id=4976 replica=server-a]
+2026-12-26 18:21:20,255 C-cache-3r-aleatorio-24 pedido 17 tentativa 1/3 jsonrpc_id=27 -> ok (0.008 s) [charge_id=4977 replica=server-c]
+2026-12-26 18:21:22,257 C-cache-3r-aleatorio-24 pedido 18 tentativa 1/3 jsonrpc_id=28 -> timeout (2.002 s)
+2026-12-26 18:21:22,265 C-cache-3r-aleatorio-24 pedido 18 tentativa 2/3 jsonrpc_id=29 -> ok (0.007 s) [charge_id=4979 replica=server-a]
+2026-12-26 18:21:22,269 C-cache-3r-aleatorio-24 pedido 19 tentativa 1/3 jsonrpc_id=30 -> ok (0.004 s) [charge_id=4980 replica=server-a]
+2026-12-26 18:21:24,274 C-cache-3r-aleatorio-24 pedido 20 tentativa 1/3 jsonrpc_id=31 -> timeout (2.005 s)
+2026-12-26 18:21:24,283 C-cache-3r-aleatorio-24 pedido 20 tentativa 2/3 jsonrpc_id=32 -> ok (0.009 s) [charge_id=4981 replica=server-a]
+2026-12-26 18:21:24,285 C-cache-3r-aleatorio-24: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-392c2bf8a6e1 Creating 
+ Container ensaio-mcp-client-run-392c2bf8a6e1 Created 
+2026-12-26 18:21:27,083 C-cache-3r-aleatorio-25 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.007 s)
+2026-12-26 18:21:29,090 C-cache-3r-aleatorio-25 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.007 s)
+2026-12-26 18:21:29,140 C-cache-3r-aleatorio-25 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.049 s) [charge_id=4983 replica=server-c]
+2026-12-26 18:21:31,144 C-cache-3r-aleatorio-25 pedido 2 tentativa 1/3 jsonrpc_id=5 -> timeout (2.004 s)
+2026-12-26 18:21:33,158 C-cache-3r-aleatorio-25 pedido 2 tentativa 2/3 jsonrpc_id=6 -> timeout (2.014 s)
+2026-12-26 18:21:33,167 C-cache-3r-aleatorio-25 pedido 2 tentativa 3/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=4984 replica=server-b]
+2026-12-26 18:21:35,172 C-cache-3r-aleatorio-25 pedido 3 tentativa 1/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 18:21:35,184 C-cache-3r-aleatorio-25 pedido 3 tentativa 2/3 jsonrpc_id=9 -> ok (0.011 s) [charge_id=4987 replica=server-c]
+2026-12-26 18:21:37,191 C-cache-3r-aleatorio-25 pedido 4 tentativa 1/3 jsonrpc_id=10 -> timeout (2.007 s)
+2026-12-26 18:21:37,200 C-cache-3r-aleatorio-25 pedido 4 tentativa 2/3 jsonrpc_id=11 -> ok (0.009 s) [charge_id=4988 replica=server-c]
+2026-12-26 18:21:39,205 C-cache-3r-aleatorio-25 pedido 5 tentativa 1/3 jsonrpc_id=12 -> timeout (2.005 s)
+2026-12-26 18:21:39,215 C-cache-3r-aleatorio-25 pedido 5 tentativa 2/3 jsonrpc_id=13 -> ok (0.009 s) [charge_id=4989 replica=server-b]
+2026-12-26 18:21:41,218 C-cache-3r-aleatorio-25 pedido 6 tentativa 1/3 jsonrpc_id=14 -> timeout (2.003 s)
+2026-12-26 18:21:41,224 C-cache-3r-aleatorio-25 pedido 6 tentativa 2/3 jsonrpc_id=15 -> ok (0.006 s) [charge_id=4991 replica=server-c]
+2026-12-26 18:21:41,229 C-cache-3r-aleatorio-25 pedido 7 tentativa 1/3 jsonrpc_id=16 -> ok (0.005 s) [charge_id=4992 replica=server-a]
+2026-12-26 18:21:41,234 C-cache-3r-aleatorio-25 pedido 8 tentativa 1/3 jsonrpc_id=17 -> ok (0.004 s) [charge_id=4993 replica=server-a]
+2026-12-26 18:21:43,244 C-cache-3r-aleatorio-25 pedido 9 tentativa 1/3 jsonrpc_id=18 -> timeout (2.010 s)
+2026-12-26 18:21:43,253 C-cache-3r-aleatorio-25 pedido 9 tentativa 2/3 jsonrpc_id=19 -> ok (0.010 s) [charge_id=4995 replica=server-b]
+2026-12-26 18:21:43,259 C-cache-3r-aleatorio-25 pedido 10 tentativa 1/3 jsonrpc_id=20 -> ok (0.005 s) [charge_id=4996 replica=server-c]
+2026-12-26 18:21:43,263 C-cache-3r-aleatorio-25 pedido 11 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=4997 replica=server-b]
+2026-12-26 18:21:43,266 C-cache-3r-aleatorio-25 pedido 12 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=4998 replica=server-b]
+2026-12-26 18:21:43,269 C-cache-3r-aleatorio-25 pedido 13 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=4999 replica=server-c]
+2026-12-26 18:21:45,272 C-cache-3r-aleatorio-25 pedido 14 tentativa 1/3 jsonrpc_id=24 -> timeout (2.002 s)
+2026-12-26 18:21:45,283 C-cache-3r-aleatorio-25 pedido 14 tentativa 2/3 jsonrpc_id=25 -> ok (0.011 s) [charge_id=5001 replica=server-c]
+2026-12-26 18:21:47,288 C-cache-3r-aleatorio-25 pedido 15 tentativa 1/3 jsonrpc_id=26 -> timeout (2.005 s)
+2026-12-26 18:21:49,303 C-cache-3r-aleatorio-25 pedido 15 tentativa 2/3 jsonrpc_id=27 -> timeout (2.014 s)
+2026-12-26 18:21:49,309 C-cache-3r-aleatorio-25 pedido 15 tentativa 3/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=5002 replica=server-a]
+2026-12-26 18:21:49,315 C-cache-3r-aleatorio-25 pedido 16 tentativa 1/3 jsonrpc_id=29 -> ok (0.005 s) [charge_id=5004 replica=server-b]
+2026-12-26 18:21:49,318 C-cache-3r-aleatorio-25 pedido 17 tentativa 1/3 jsonrpc_id=30 -> ok (0.004 s) [charge_id=5005 replica=server-b]
+2026-12-26 18:21:49,322 C-cache-3r-aleatorio-25 pedido 18 tentativa 1/3 jsonrpc_id=31 -> ok (0.004 s) [charge_id=5006 replica=server-a]
+2026-12-26 18:21:49,325 C-cache-3r-aleatorio-25 pedido 19 tentativa 1/3 jsonrpc_id=32 -> ok (0.003 s) [charge_id=5007 replica=server-a]
+2026-12-26 18:21:49,328 C-cache-3r-aleatorio-25 pedido 20 tentativa 1/3 jsonrpc_id=33 -> ok (0.003 s) [charge_id=5008 replica=server-b]
+2026-12-26 18:21:49,328 C-cache-3r-aleatorio-25: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-9e37c942fcfe Creating 
+ Container ensaio-mcp-client-run-9e37c942fcfe Created 
+2026-12-26 18:21:50,112 C-cache-3r-aleatorio-26 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=5009 replica=server-c]
+2026-12-26 18:21:50,115 C-cache-3r-aleatorio-26 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=5010 replica=server-a]
+2026-12-26 18:21:50,117 C-cache-3r-aleatorio-26 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.002 s) [charge_id=5011 replica=server-b]
+2026-12-26 18:21:50,119 C-cache-3r-aleatorio-26 pedido 4 tentativa 1/3 jsonrpc_id=5 -> ok (0.002 s) [charge_id=5012 replica=server-c]
+2026-12-26 18:21:50,121 C-cache-3r-aleatorio-26 pedido 5 tentativa 1/3 jsonrpc_id=6 -> ok (0.002 s) [charge_id=5013 replica=server-b]
+2026-12-26 18:21:52,128 C-cache-3r-aleatorio-26 pedido 6 tentativa 1/3 jsonrpc_id=7 -> timeout (2.006 s)
+2026-12-26 18:21:54,137 C-cache-3r-aleatorio-26 pedido 6 tentativa 2/3 jsonrpc_id=8 -> timeout (2.009 s)
+2026-12-26 18:21:54,145 C-cache-3r-aleatorio-26 pedido 6 tentativa 3/3 jsonrpc_id=9 -> ok (0.008 s) [charge_id=5014 replica=server-a]
+2026-12-26 18:21:54,152 C-cache-3r-aleatorio-26 pedido 7 tentativa 1/3 jsonrpc_id=10 -> ok (0.006 s) [charge_id=5016 replica=server-c]
+2026-12-26 18:21:54,157 C-cache-3r-aleatorio-26 pedido 8 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=5017 replica=server-a]
+2026-12-26 18:21:54,160 C-cache-3r-aleatorio-26 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.003 s) [charge_id=5018 replica=server-a]
+2026-12-26 18:21:54,163 C-cache-3r-aleatorio-26 pedido 10 tentativa 1/3 jsonrpc_id=13 -> ok (0.003 s) [charge_id=5019 replica=server-b]
+2026-12-26 18:21:54,166 C-cache-3r-aleatorio-26 pedido 11 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=5020 replica=server-a]
+2026-12-26 18:21:54,169 C-cache-3r-aleatorio-26 pedido 12 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=5021 replica=server-b]
+2026-12-26 18:21:54,172 C-cache-3r-aleatorio-26 pedido 13 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=5022 replica=server-c]
+2026-12-26 18:21:56,176 C-cache-3r-aleatorio-26 pedido 14 tentativa 1/3 jsonrpc_id=17 -> timeout (2.004 s)
+2026-12-26 18:21:56,184 C-cache-3r-aleatorio-26 pedido 14 tentativa 2/3 jsonrpc_id=18 -> ok (0.008 s) [charge_id=5023 replica=server-a]
+2026-12-26 18:21:56,190 C-cache-3r-aleatorio-26 pedido 15 tentativa 1/3 jsonrpc_id=19 -> ok (0.006 s) [charge_id=5024 replica=server-b]
+2026-12-26 18:21:56,195 C-cache-3r-aleatorio-26 pedido 16 tentativa 1/3 jsonrpc_id=20 -> ok (0.004 s) [charge_id=5025 replica=server-b]
+2026-12-26 18:21:56,199 C-cache-3r-aleatorio-26 pedido 17 tentativa 1/3 jsonrpc_id=21 -> ok (0.004 s) [charge_id=5026 replica=server-a]
+2026-12-26 18:21:56,202 C-cache-3r-aleatorio-26 pedido 18 tentativa 1/3 jsonrpc_id=22 -> ok (0.003 s) [charge_id=5027 replica=server-a]
+2026-12-26 18:21:56,205 C-cache-3r-aleatorio-26 pedido 19 tentativa 1/3 jsonrpc_id=23 -> ok (0.003 s) [charge_id=5028 replica=server-b]
+2026-12-26 18:21:58,208 C-cache-3r-aleatorio-26 pedido 20 tentativa 1/3 jsonrpc_id=24 -> timeout (2.003 s)
+2026-12-26 18:21:58,220 C-cache-3r-aleatorio-26 pedido 20 tentativa 2/3 jsonrpc_id=25 -> ok (0.011 s) [charge_id=5030 replica=server-b]
+2026-12-26 18:21:58,221 C-cache-3r-aleatorio-26: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-b77dd2d4de1e Creating 
+ Container ensaio-mcp-client-run-b77dd2d4de1e Created 
+2026-12-26 18:22:01,016 C-cache-3r-aleatorio-27 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.012 s)
+2026-12-26 18:22:03,031 C-cache-3r-aleatorio-27 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.015 s)
+2026-12-26 18:22:03,073 C-cache-3r-aleatorio-27 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.042 s) [charge_id=5033 replica=server-a]
+2026-12-26 18:22:03,077 C-cache-3r-aleatorio-27 pedido 2 tentativa 1/3 jsonrpc_id=5 -> ok (0.003 s) [charge_id=5034 replica=server-a]
+2026-12-26 18:22:05,081 C-cache-3r-aleatorio-27 pedido 3 tentativa 1/3 jsonrpc_id=6 -> timeout (2.005 s)
+2026-12-26 18:22:05,091 C-cache-3r-aleatorio-27 pedido 3 tentativa 2/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=5035 replica=server-b]
+2026-12-26 18:22:07,105 C-cache-3r-aleatorio-27 pedido 4 tentativa 1/3 jsonrpc_id=8 -> timeout (2.015 s)
+2026-12-26 18:22:07,118 C-cache-3r-aleatorio-27 pedido 4 tentativa 2/3 jsonrpc_id=9 -> ok (0.012 s) [charge_id=5037 replica=server-b]
+2026-12-26 18:22:07,126 C-cache-3r-aleatorio-27 pedido 5 tentativa 1/3 jsonrpc_id=10 -> ok (0.008 s) [charge_id=5038 replica=server-c]
+2026-12-26 18:22:07,132 C-cache-3r-aleatorio-27 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.005 s) [charge_id=5039 replica=server-c]
+2026-12-26 18:22:07,136 C-cache-3r-aleatorio-27 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.004 s) [charge_id=5040 replica=server-c]
+2026-12-26 18:22:07,140 C-cache-3r-aleatorio-27 pedido 8 tentativa 1/3 jsonrpc_id=13 -> ok (0.005 s) [charge_id=5041 replica=server-b]
+2026-12-26 18:22:07,144 C-cache-3r-aleatorio-27 pedido 9 tentativa 1/3 jsonrpc_id=14 -> ok (0.003 s) [charge_id=5042 replica=server-b]
+2026-12-26 18:22:07,147 C-cache-3r-aleatorio-27 pedido 10 tentativa 1/3 jsonrpc_id=15 -> ok (0.003 s) [charge_id=5043 replica=server-a]
+2026-12-26 18:22:07,150 C-cache-3r-aleatorio-27 pedido 11 tentativa 1/3 jsonrpc_id=16 -> ok (0.003 s) [charge_id=5044 replica=server-a]
+2026-12-26 18:22:07,153 C-cache-3r-aleatorio-27 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.003 s) [charge_id=5045 replica=server-c]
+2026-12-26 18:22:09,159 C-cache-3r-aleatorio-27 pedido 13 tentativa 1/3 jsonrpc_id=18 -> timeout (2.007 s)
+2026-12-26 18:22:09,170 C-cache-3r-aleatorio-27 pedido 13 tentativa 2/3 jsonrpc_id=19 -> ok (0.011 s) [charge_id=5047 replica=server-a]
+2026-12-26 18:22:09,177 C-cache-3r-aleatorio-27 pedido 14 tentativa 1/3 jsonrpc_id=20 -> ok (0.007 s) [charge_id=5048 replica=server-a]
+2026-12-26 18:22:09,182 C-cache-3r-aleatorio-27 pedido 15 tentativa 1/3 jsonrpc_id=21 -> ok (0.005 s) [charge_id=5049 replica=server-a]
+2026-12-26 18:22:09,187 C-cache-3r-aleatorio-27 pedido 16 tentativa 1/3 jsonrpc_id=22 -> ok (0.004 s) [charge_id=5050 replica=server-c]
+2026-12-26 18:22:09,190 C-cache-3r-aleatorio-27 pedido 17 tentativa 1/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=5051 replica=server-a]
+2026-12-26 18:22:09,194 C-cache-3r-aleatorio-27 pedido 18 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=5052 replica=server-a]
+2026-12-26 18:22:11,199 C-cache-3r-aleatorio-27 pedido 19 tentativa 1/3 jsonrpc_id=25 -> timeout (2.006 s)
+2026-12-26 18:22:11,211 C-cache-3r-aleatorio-27 pedido 19 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=5054 replica=server-c]
+2026-12-26 18:22:11,219 C-cache-3r-aleatorio-27 pedido 20 tentativa 1/3 jsonrpc_id=27 -> ok (0.008 s) [charge_id=5055 replica=server-b]
+2026-12-26 18:22:11,221 C-cache-3r-aleatorio-27: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-401761bbc475 Creating 
+ Container ensaio-mcp-client-run-401761bbc475 Created 
+2026-12-26 18:22:14,021 C-cache-3r-aleatorio-28 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.008 s)
+2026-12-26 18:22:14,074 C-cache-3r-aleatorio-28 pedido 1 tentativa 2/3 jsonrpc_id=3 -> ok (0.052 s) [charge_id=5057 replica=server-c]
+2026-12-26 18:22:16,083 C-cache-3r-aleatorio-28 pedido 2 tentativa 1/3 jsonrpc_id=4 -> timeout (2.010 s)
+2026-12-26 18:22:16,093 C-cache-3r-aleatorio-28 pedido 2 tentativa 2/3 jsonrpc_id=5 -> ok (0.009 s) [charge_id=5058 replica=server-a]
+2026-12-26 18:22:16,102 C-cache-3r-aleatorio-28 pedido 3 tentativa 1/3 jsonrpc_id=6 -> ok (0.009 s) [charge_id=5059 replica=server-b]
+2026-12-26 18:22:18,107 C-cache-3r-aleatorio-28 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.005 s)
+2026-12-26 18:22:18,116 C-cache-3r-aleatorio-28 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.009 s) [charge_id=5060 replica=server-c]
+2026-12-26 18:22:20,120 C-cache-3r-aleatorio-28 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.004 s)
+2026-12-26 18:22:20,130 C-cache-3r-aleatorio-28 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.009 s) [charge_id=5061 replica=server-b]
+2026-12-26 18:22:20,137 C-cache-3r-aleatorio-28 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.007 s) [charge_id=5062 replica=server-a]
+2026-12-26 18:22:20,143 C-cache-3r-aleatorio-28 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=5063 replica=server-b]
+2026-12-26 18:22:22,153 C-cache-3r-aleatorio-28 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.010 s)
+2026-12-26 18:22:22,164 C-cache-3r-aleatorio-28 pedido 8 tentativa 2/3 jsonrpc_id=14 -> ok (0.011 s) [charge_id=5065 replica=server-b]
+2026-12-26 18:22:22,172 C-cache-3r-aleatorio-28 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.008 s) [charge_id=5066 replica=server-c]
+2026-12-26 18:22:24,184 C-cache-3r-aleatorio-28 pedido 10 tentativa 1/3 jsonrpc_id=16 -> timeout (2.011 s)
+2026-12-26 18:22:24,192 C-cache-3r-aleatorio-28 pedido 10 tentativa 2/3 jsonrpc_id=17 -> ok (0.008 s) [charge_id=5067 replica=server-c]
+2026-12-26 18:22:24,198 C-cache-3r-aleatorio-28 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=5068 replica=server-a]
+2026-12-26 18:22:26,201 C-cache-3r-aleatorio-28 pedido 12 tentativa 1/3 jsonrpc_id=19 -> timeout (2.002 s)
+2026-12-26 18:22:26,212 C-cache-3r-aleatorio-28 pedido 12 tentativa 2/3 jsonrpc_id=20 -> ok (0.011 s) [charge_id=5070 replica=server-a]
+2026-12-26 18:22:28,216 C-cache-3r-aleatorio-28 pedido 13 tentativa 1/3 jsonrpc_id=21 -> timeout (2.004 s)
+2026-12-26 18:22:30,225 C-cache-3r-aleatorio-28 pedido 13 tentativa 2/3 jsonrpc_id=22 -> timeout (2.008 s)
+2026-12-26 18:22:30,228 C-cache-3r-aleatorio-28 pedido 13 tentativa 3/3 jsonrpc_id=23 -> ok (0.004 s) [charge_id=5071 replica=server-a]
+2026-12-26 18:22:30,232 C-cache-3r-aleatorio-28 pedido 14 tentativa 1/3 jsonrpc_id=24 -> ok (0.004 s) [charge_id=5073 replica=server-b]
+2026-12-26 18:22:30,235 C-cache-3r-aleatorio-28 pedido 15 tentativa 1/3 jsonrpc_id=25 -> ok (0.002 s) [charge_id=5074 replica=server-b]
+2026-12-26 18:22:30,237 C-cache-3r-aleatorio-28 pedido 16 tentativa 1/3 jsonrpc_id=26 -> ok (0.003 s) [charge_id=5075 replica=server-a]
+2026-12-26 18:22:30,240 C-cache-3r-aleatorio-28 pedido 17 tentativa 1/3 jsonrpc_id=27 -> ok (0.002 s) [charge_id=5076 replica=server-b]
+2026-12-26 18:22:30,242 C-cache-3r-aleatorio-28 pedido 18 tentativa 1/3 jsonrpc_id=28 -> ok (0.002 s) [charge_id=5077 replica=server-a]
+2026-12-26 18:22:32,244 C-cache-3r-aleatorio-28 pedido 19 tentativa 1/3 jsonrpc_id=29 -> timeout (2.002 s)
+2026-12-26 18:22:32,248 C-cache-3r-aleatorio-28 pedido 19 tentativa 2/3 jsonrpc_id=30 -> ok (0.004 s) [charge_id=5079 replica=server-b]
+2026-12-26 18:22:32,252 C-cache-3r-aleatorio-28 pedido 20 tentativa 1/3 jsonrpc_id=31 -> ok (0.003 s) [charge_id=5080 replica=server-c]
+2026-12-26 18:22:32,252 C-cache-3r-aleatorio-28: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-c47a31e7934b Creating 
+ Container ensaio-mcp-client-run-c47a31e7934b Created 
+2026-12-26 18:22:35,048 C-cache-3r-aleatorio-29 pedido 1 tentativa 1/3 jsonrpc_id=2 -> timeout (2.010 s)
+2026-12-26 18:22:37,054 C-cache-3r-aleatorio-29 pedido 1 tentativa 2/3 jsonrpc_id=3 -> timeout (2.005 s)
+2026-12-26 18:22:37,100 C-cache-3r-aleatorio-29 pedido 1 tentativa 3/3 jsonrpc_id=4 -> ok (0.046 s) [charge_id=5081 replica=server-a]
+2026-12-26 18:22:37,104 C-cache-3r-aleatorio-29 pedido 2 tentativa 1/3 jsonrpc_id=5 -> ok (0.004 s) [charge_id=5083 replica=server-b]
+2026-12-26 18:22:39,115 C-cache-3r-aleatorio-29 pedido 3 tentativa 1/3 jsonrpc_id=6 -> timeout (2.010 s)
+2026-12-26 18:22:39,124 C-cache-3r-aleatorio-29 pedido 3 tentativa 2/3 jsonrpc_id=7 -> ok (0.009 s) [charge_id=5084 replica=server-a]
+2026-12-26 18:22:39,131 C-cache-3r-aleatorio-29 pedido 4 tentativa 1/3 jsonrpc_id=8 -> ok (0.007 s) [charge_id=5085 replica=server-a]
+2026-12-26 18:22:41,145 C-cache-3r-aleatorio-29 pedido 5 tentativa 1/3 jsonrpc_id=9 -> timeout (2.014 s)
+2026-12-26 18:22:41,156 C-cache-3r-aleatorio-29 pedido 5 tentativa 2/3 jsonrpc_id=10 -> ok (0.011 s) [charge_id=5087 replica=server-b]
+2026-12-26 18:22:41,163 C-cache-3r-aleatorio-29 pedido 6 tentativa 1/3 jsonrpc_id=11 -> ok (0.007 s) [charge_id=5088 replica=server-b]
+2026-12-26 18:22:41,169 C-cache-3r-aleatorio-29 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=5089 replica=server-b]
+2026-12-26 18:22:43,174 C-cache-3r-aleatorio-29 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.005 s)
+2026-12-26 18:22:43,179 C-cache-3r-aleatorio-29 pedido 8 tentativa 2/3 jsonrpc_id=14 -> ok (0.004 s) [charge_id=5091 replica=server-a]
+2026-12-26 18:22:43,181 C-cache-3r-aleatorio-29 pedido 9 tentativa 1/3 jsonrpc_id=15 -> ok (0.002 s) [charge_id=5092 replica=server-a]
+2026-12-26 18:22:43,183 C-cache-3r-aleatorio-29 pedido 10 tentativa 1/3 jsonrpc_id=16 -> ok (0.002 s) [charge_id=5093 replica=server-a]
+2026-12-26 18:22:43,186 C-cache-3r-aleatorio-29 pedido 11 tentativa 1/3 jsonrpc_id=17 -> ok (0.002 s) [charge_id=5094 replica=server-c]
+2026-12-26 18:22:45,189 C-cache-3r-aleatorio-29 pedido 12 tentativa 1/3 jsonrpc_id=18 -> timeout (2.003 s)
+2026-12-26 18:22:45,193 C-cache-3r-aleatorio-29 pedido 12 tentativa 2/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=5096 replica=server-a]
+2026-12-26 18:22:45,196 C-cache-3r-aleatorio-29 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.003 s) [charge_id=5097 replica=server-a]
+2026-12-26 18:22:45,199 C-cache-3r-aleatorio-29 pedido 14 tentativa 1/3 jsonrpc_id=21 -> ok (0.003 s) [charge_id=5098 replica=server-c]
+2026-12-26 18:22:47,205 C-cache-3r-aleatorio-29 pedido 15 tentativa 1/3 jsonrpc_id=22 -> timeout (2.006 s)
+2026-12-26 18:22:49,211 C-cache-3r-aleatorio-29 pedido 15 tentativa 2/3 jsonrpc_id=23 -> timeout (2.006 s)
+2026-12-26 18:22:49,224 C-cache-3r-aleatorio-29 pedido 15 tentativa 3/3 jsonrpc_id=24 -> ok (0.012 s) [charge_id=5101 replica=server-a]
+2026-12-26 18:22:49,231 C-cache-3r-aleatorio-29 pedido 16 tentativa 1/3 jsonrpc_id=25 -> ok (0.008 s) [charge_id=5102 replica=server-b]
+2026-12-26 18:22:51,235 C-cache-3r-aleatorio-29 pedido 17 tentativa 1/3 jsonrpc_id=26 -> timeout (2.003 s)
+2026-12-26 18:22:51,241 C-cache-3r-aleatorio-29 pedido 17 tentativa 2/3 jsonrpc_id=27 -> ok (0.006 s) [charge_id=5104 replica=server-a]
+2026-12-26 18:22:53,245 C-cache-3r-aleatorio-29 pedido 18 tentativa 1/3 jsonrpc_id=28 -> timeout (2.004 s)
+2026-12-26 18:22:53,254 C-cache-3r-aleatorio-29 pedido 18 tentativa 2/3 jsonrpc_id=29 -> ok (0.009 s) [charge_id=5105 replica=server-c]
+2026-12-26 18:22:55,258 C-cache-3r-aleatorio-29 pedido 19 tentativa 1/3 jsonrpc_id=30 -> timeout (2.004 s)
+2026-12-26 18:22:55,269 C-cache-3r-aleatorio-29 pedido 19 tentativa 2/3 jsonrpc_id=31 -> ok (0.011 s) [charge_id=5107 replica=server-c]
+2026-12-26 18:22:55,276 C-cache-3r-aleatorio-29 pedido 20 tentativa 1/3 jsonrpc_id=32 -> ok (0.007 s) [charge_id=5108 replica=server-c]
+2026-12-26 18:22:55,277 C-cache-3r-aleatorio-29: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+ Container ensaio-mcp-client-run-a64464849229 Creating 
+ Container ensaio-mcp-client-run-a64464849229 Created 
+2026-12-26 18:22:56,095 C-cache-3r-aleatorio-30 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=5109 replica=server-b]
+2026-12-26 18:22:56,098 C-cache-3r-aleatorio-30 pedido 2 tentativa 1/3 jsonrpc_id=3 -> ok (0.003 s) [charge_id=5110 replica=server-b]
+2026-12-26 18:22:56,100 C-cache-3r-aleatorio-30 pedido 3 tentativa 1/3 jsonrpc_id=4 -> ok (0.002 s) [charge_id=5111 replica=server-b]
+2026-12-26 18:22:58,104 C-cache-3r-aleatorio-30 pedido 4 tentativa 1/3 jsonrpc_id=5 -> timeout (2.004 s)
+2026-12-26 18:22:58,107 C-cache-3r-aleatorio-30 pedido 4 tentativa 2/3 jsonrpc_id=6 -> ok (0.003 s) [charge_id=5112 replica=server-c]
+2026-12-26 18:22:58,110 C-cache-3r-aleatorio-30 pedido 5 tentativa 1/3 jsonrpc_id=7 -> ok (0.003 s) [charge_id=5113 replica=server-c]
+2026-12-26 18:22:58,113 C-cache-3r-aleatorio-30 pedido 6 tentativa 1/3 jsonrpc_id=8 -> ok (0.003 s) [charge_id=5114 replica=server-c]
+2026-12-26 18:22:58,116 C-cache-3r-aleatorio-30 pedido 7 tentativa 1/3 jsonrpc_id=9 -> ok (0.003 s) [charge_id=5115 replica=server-b]
+2026-12-26 18:23:00,121 C-cache-3r-aleatorio-30 pedido 8 tentativa 1/3 jsonrpc_id=10 -> timeout (2.004 s)
+2026-12-26 18:23:00,131 C-cache-3r-aleatorio-30 pedido 8 tentativa 2/3 jsonrpc_id=11 -> ok (0.010 s) [charge_id=5117 replica=server-a]
+2026-12-26 18:23:00,136 C-cache-3r-aleatorio-30 pedido 9 tentativa 1/3 jsonrpc_id=12 -> ok (0.005 s) [charge_id=5118 replica=server-a]
+2026-12-26 18:23:02,143 C-cache-3r-aleatorio-30 pedido 10 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 18:23:02,155 C-cache-3r-aleatorio-30 pedido 10 tentativa 2/3 jsonrpc_id=14 -> ok (0.012 s) [charge_id=5120 replica=server-c]
+2026-12-26 18:23:04,159 C-cache-3r-aleatorio-30 pedido 11 tentativa 1/3 jsonrpc_id=15 -> timeout (2.004 s)
+2026-12-26 18:23:04,168 C-cache-3r-aleatorio-30 pedido 11 tentativa 2/3 jsonrpc_id=16 -> ok (0.009 s) [charge_id=5121 replica=server-b]
+2026-12-26 18:23:04,176 C-cache-3r-aleatorio-30 pedido 12 tentativa 1/3 jsonrpc_id=17 -> ok (0.007 s) [charge_id=5122 replica=server-b]
+2026-12-26 18:23:04,182 C-cache-3r-aleatorio-30 pedido 13 tentativa 1/3 jsonrpc_id=18 -> ok (0.006 s) [charge_id=5123 replica=server-c]
+2026-12-26 18:23:06,192 C-cache-3r-aleatorio-30 pedido 14 tentativa 1/3 jsonrpc_id=19 -> timeout (2.009 s)
+2026-12-26 18:23:06,204 C-cache-3r-aleatorio-30 pedido 14 tentativa 2/3 jsonrpc_id=20 -> ok (0.012 s) [charge_id=5125 replica=server-a]
+2026-12-26 18:23:08,208 C-cache-3r-aleatorio-30 pedido 15 tentativa 1/3 jsonrpc_id=21 -> timeout (2.005 s)
+2026-12-26 18:23:08,217 C-cache-3r-aleatorio-30 pedido 15 tentativa 2/3 jsonrpc_id=22 -> ok (0.008 s) [charge_id=5126 replica=server-b]
+2026-12-26 18:23:10,222 C-cache-3r-aleatorio-30 pedido 16 tentativa 1/3 jsonrpc_id=23 -> timeout (2.005 s)
+2026-12-26 18:23:10,233 C-cache-3r-aleatorio-30 pedido 16 tentativa 2/3 jsonrpc_id=24 -> ok (0.011 s) [charge_id=5127 replica=server-b]
+2026-12-26 18:23:12,238 C-cache-3r-aleatorio-30 pedido 17 tentativa 1/3 jsonrpc_id=25 -> timeout (2.005 s)
+2026-12-26 18:23:12,249 C-cache-3r-aleatorio-30 pedido 17 tentativa 2/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=5129 replica=server-b]
+2026-12-26 18:23:12,259 C-cache-3r-aleatorio-30 pedido 18 tentativa 1/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=5130 replica=server-a]
+2026-12-26 18:23:14,264 C-cache-3r-aleatorio-30 pedido 19 tentativa 1/3 jsonrpc_id=28 -> timeout (2.005 s)
+2026-12-26 18:23:16,270 C-cache-3r-aleatorio-30 pedido 19 tentativa 2/3 jsonrpc_id=29 -> timeout (2.006 s)
+2026-12-26 18:23:16,279 C-cache-3r-aleatorio-30 pedido 19 tentativa 3/3 jsonrpc_id=30 -> ok (0.009 s) [charge_id=5132 replica=server-a]
+2026-12-26 18:23:16,287 C-cache-3r-aleatorio-30 pedido 20 tentativa 1/3 jsonrpc_id=31 -> ok (0.008 s) [charge_id=5133 replica=server-a]
+2026-12-26 18:23:16,288 C-cache-3r-aleatorio-30: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv

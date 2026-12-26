@@ -1,199 +1,376 @@
-2026-10-30 17:05:13 ensaio: CONDICOES='C-controlo C-rede C-atraso C-atraso-cache' REPETICOES=30 PEDIDOS=20 TIMEOUT_S=2 TENTATIVAS=3 ATRASO_MS=3000 PROB_ATRASO=0.3 SEMENTE=42 TOXICIDADE=0.3 LATENCIA=1 RECRIAR_BD=1
-2026-10-30 17:05:13 a recriar a pilha com a base de dados vazia
-2026-10-30 17:05:31 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=0; toxics no proxy mcp: nenhum
-2026-10-30 17:05:31 C-controlo: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
-2026-10-30 17:05:32 C-controlo-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:33 C-controlo-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:34 C-controlo-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:35 C-controlo-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:37 C-controlo-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:38 C-controlo-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:39 C-controlo-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:40 C-controlo-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:41 C-controlo-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:42 C-controlo-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:43 C-controlo-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:44 C-controlo-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:45 C-controlo-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:46 C-controlo-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:47 C-controlo-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:48 C-controlo-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:49 C-controlo-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:50 C-controlo-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:51 C-controlo-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:52 C-controlo-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:53 C-controlo-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:54 C-controlo-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:55 C-controlo-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:56 C-controlo-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:57 C-controlo-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:58 C-controlo-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:05:59 C-controlo-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:06:00 C-controlo-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:06:01 C-controlo-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:06:02 C-controlo-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
-2026-10-30 17:06:02 C-controlo: fim; linhas na tabela: 600
-2026-10-30 17:06:09 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=0; toxics no proxy mcp: corte	type=reset_peer	stream=downstream	toxicity=0.30	attributes=[	timeout=0	]
-2026-10-30 17:06:09 C-rede: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
-2026-10-30 17:06:10 C-rede-01: 20 pedidos lógicos, 33 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 13 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:11 C-rede-02: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:12 C-rede-03: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:13 C-rede-04: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:14 C-rede-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:16 C-rede-06: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 11 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:18 C-rede-07: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 9 (+5 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:19 C-rede-08: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:21 C-rede-09: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 6 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:22 C-rede-10: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:23 C-rede-11: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:24 C-rede-12: 20 pedidos lógicos, 37 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 19 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:25 C-rede-13: 20 pedidos lógicos, 35 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 15 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:26 C-rede-14: 20 pedidos lógicos, 21 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 1 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:27 C-rede-15: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:29 C-rede-16: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 8 (+2 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:30 C-rede-17: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:31 C-rede-18: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+2 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:33 C-rede-19: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:34 C-rede-20: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:35 C-rede-21: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 9 (+2 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:37 C-rede-22: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 8 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:38 C-rede-23: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 11 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:39 C-rede-24: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:40 C-rede-25: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:41 C-rede-26: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:43 C-rede-27: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:44 C-rede-28: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:45 C-rede-29: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:46 C-rede-30: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 11 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
-2026-10-30 17:06:47 C-rede: fim; linhas na tabela: 835
-2026-10-30 17:06:53 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=0; toxics no proxy mcp: nenhum
-2026-10-30 17:06:53 C-atraso: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
-2026-10-30 17:07:16 C-atraso-01: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:07:32 C-atraso-02: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:07:49 C-atraso-03: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:08:05 C-atraso-04: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:08:34 C-atraso-05: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:08:56 C-atraso-06: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:09:03 C-atraso-07: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:09:18 C-atraso-08: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:09:32 C-atraso-09: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:09:57 C-atraso-10: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:10:07 C-atraso-11: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:10:22 C-atraso-12: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:10:41 C-atraso-13: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:10:51 C-atraso-14: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:11:05 C-atraso-15: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:11:23 C-atraso-16: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:11:34 C-atraso-17: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:11:54 C-atraso-18: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:12:15 C-atraso-19: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:12:29 C-atraso-20: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:12:54 C-atraso-21: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:13:18 C-atraso-22: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:13:27 C-atraso-23: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:13:39 C-atraso-24: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:13:46 C-atraso-25: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:14:10 C-atraso-26: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:14:31 C-atraso-27: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:14:40 C-atraso-28: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:14:59 C-atraso-29: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:15:19 C-atraso-30: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
-2026-10-30 17:15:19 C-atraso: fim; linhas na tabela: 817
-2026-10-30 17:15:25 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=1; toxics no proxy mcp: nenhum
-2026-10-30 17:15:25 C-atraso-cache: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
-2026-10-30 17:15:48 C-atraso-cache-01: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:16:03 C-atraso-cache-02: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:16:21 C-atraso-cache-03: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:16:34 C-atraso-cache-04: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:16:54 C-atraso-cache-05: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:17:19 C-atraso-cache-06: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:17:33 C-atraso-cache-07: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:17:40 C-atraso-cache-08: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:17:56 C-atraso-cache-09: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:18:15 C-atraso-cache-10: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:18:31 C-atraso-cache-11: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:18:42 C-atraso-cache-12: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:19:02 C-atraso-cache-13: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:19:19 C-atraso-cache-14: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:19:27 C-atraso-cache-15: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:19:42 C-atraso-cache-16: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:19:55 C-atraso-cache-17: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:20:13 C-atraso-cache-18: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:20:24 C-atraso-cache-19: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:20:44 C-atraso-cache-20: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:21:01 C-atraso-cache-21: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:21:17 C-atraso-cache-22: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:21:40 C-atraso-cache-23: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:21:56 C-atraso-cache-24: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:22:07 C-atraso-cache-25: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:22:19 C-atraso-cache-26: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:22:34 C-atraso-cache-27: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:22:48 C-atraso-cache-28: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:22:53 C-atraso-cache-29: 20 pedidos lógicos, 22 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:23:20 C-atraso-cache-30: 20 pedidos lógicos, 33 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
-2026-10-30 17:23:21 C-atraso-cache: fim; linhas na tabela: 766
-2026-10-30 17:23:27 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=0; toxics no proxy mcp: nenhum
-2026-10-30 17:23:27 latência L-nginx: início (http://nginx:80/mcp, 30 repetições x 20 pedidos)
-2026-10-30 17:23:28 L-nginx-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:29 L-nginx-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:30 L-nginx-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:31 L-nginx-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:33 L-nginx-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:34 L-nginx-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:35 L-nginx-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:36 L-nginx-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:37 L-nginx-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:38 L-nginx-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:39 L-nginx-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:40 L-nginx-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:41 L-nginx-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:42 L-nginx-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:43 L-nginx-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:44 L-nginx-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:45 L-nginx-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:46 L-nginx-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:47 L-nginx-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:48 L-nginx-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:49 L-nginx-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:50 L-nginx-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:51 L-nginx-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:52 L-nginx-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:53 L-nginx-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:54 L-nginx-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:55 L-nginx-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:56 L-nginx-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:57 L-nginx-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:58 L-nginx-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
-2026-10-30 17:23:58 latência L-direto: início (http://server-a:8000/mcp, 30 repetições x 20 pedidos)
-2026-10-30 17:23:59 L-direto-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:00 L-direto-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:01 L-direto-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:02 L-direto-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:03 L-direto-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:04 L-direto-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:05 L-direto-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:05 L-direto-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:06 L-direto-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:07 L-direto-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:08 L-direto-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:09 L-direto-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:10 L-direto-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:11 L-direto-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:12 L-direto-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:14 L-direto-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:15 L-direto-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:15 L-direto-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:16 L-direto-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:17 L-direto-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:18 L-direto-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:19 L-direto-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:20 L-direto-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:21 L-direto-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:22 L-direto-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:23 L-direto-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:24 L-direto-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:25 L-direto-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:26 L-direto-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:27 L-direto-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
-2026-10-30 17:24:33 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP_MEMORIA=0; toxics no proxy mcp: nenhum
-2026-10-30 17:24:33 ensaio: concluído
+2026-12-26 17:39:09 ensaio: CONDICOES='C-controlo C-atraso C-rede C-atraso-cache C-atraso-partilhado C-cache-2r-aleatorio C-cache-3r-aleatorio C-mista-1t C-mista-3t' REPETICOES=30 PEDIDOS=20 TIMEOUT_S=2 TENTATIVAS=3 ATRASO_MS=3000 PROB_ATRASO=0.3 SEMENTE=2026 TOXICIDADE=0.3 P_ANTES=0.15 P_DEPOIS=0.15 (toxicidade depois: 0.176471) LATENCIA=1 RECRIAR_BD=1 RESULTADOS=results
+2026-12-26 17:39:09 a recriar a pilha com a base de dados vazia
+2026-12-26 17:39:16 no início: 0 linhas em charges, 0 em registo_operacoes
+2026-12-26 17:39:23 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:39:23 toxics no proxy mcp: nenhum
+2026-12-26 17:39:23 C-controlo: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:39:24 C-controlo-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:24 C-controlo-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:25 C-controlo-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:26 C-controlo-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:27 C-controlo-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:28 C-controlo-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:29 C-controlo-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:30 C-controlo-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:31 C-controlo-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:32 C-controlo-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:33 C-controlo-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:33 C-controlo-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:34 C-controlo-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:35 C-controlo-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:36 C-controlo-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:37 C-controlo-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:38 C-controlo-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:39 C-controlo-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:40 C-controlo-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:41 C-controlo-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:42 C-controlo-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:42 C-controlo-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:43 C-controlo-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:44 C-controlo-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:45 C-controlo-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:46 C-controlo-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:47 C-controlo-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:48 C-controlo-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:49 C-controlo-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:49 C-controlo-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-controlo.csv
+2026-12-26 17:39:50 C-controlo: fim; linhas na tabela: 600; chegadas às réplicas: 600 ( 300 server-a 300 server-b )
+2026-12-26 17:39:56 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:39:56 toxics no proxy mcp: nenhum
+2026-12-26 17:39:56 C-atraso: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:40:20 C-atraso-01: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:40:45 C-atraso-02: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:41:00 C-atraso-03: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:41:11 C-atraso-04: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:41:54 C-atraso-05: 20 pedidos lógicos, 38 tentativas (tools/call), resultados finais {'esgotado': 3, 'ok': 17}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:42:15 C-atraso-06: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:42:34 C-atraso-07: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:42:48 C-atraso-08: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:43:05 C-atraso-09: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:43:24 C-atraso-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:43:51 C-atraso-11: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:44:04 C-atraso-12: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:44:19 C-atraso-13: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:44:47 C-atraso-14: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:45:08 C-atraso-15: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:45:21 C-atraso-16: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:45:36 C-atraso-17: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:45:45 C-atraso-18: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:46:08 C-atraso-19: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:46:27 C-atraso-20: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:46:46 C-atraso-21: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:47:09 C-atraso-22: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:47:32 C-atraso-23: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:47:43 C-atraso-24: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:48:04 C-atraso-25: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:48:30 C-atraso-26: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:48:47 C-atraso-27: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:49:10 C-atraso-28: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:49:17 C-atraso-29: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:49:24 C-atraso-30: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso.csv
+2026-12-26 17:49:24 C-atraso: fim; linhas na tabela: 852; chegadas às réplicas: 852 ( 425 server-a 427 server-b )
+2026-12-26 17:49:31 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:49:31 toxics no proxy mcp: corte_depois type=reset_peer stream=downstream toxicity=0.30 attributes=[ timeout=0 ] 
+2026-12-26 17:49:31 C-rede: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:49:32 C-rede-01: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 3 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:32 C-rede-02: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:33 C-rede-03: 20 pedidos lógicos, 33 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 13 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:34 C-rede-04: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:35 C-rede-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:36 C-rede-06: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:37 C-rede-07: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 12 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:38 C-rede-08: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:39 C-rede-09: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:40 C-rede-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:41 C-rede-11: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 11 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:42 C-rede-12: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 10 (+3 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:43 C-rede-13: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:44 C-rede-14: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:45 C-rede-15: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 11 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:46 C-rede-16: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+2 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:47 C-rede-17: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:48 C-rede-18: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:49 C-rede-19: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 3 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:50 C-rede-20: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 10 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:51 C-rede-21: 20 pedidos lógicos, 33 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 13 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:52 C-rede-22: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:53 C-rede-23: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:54 C-rede-24: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:55 C-rede-25: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 10 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:56 C-rede-26: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:56 C-rede-27: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:57 C-rede-28: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:58 C-rede-29: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 10 (+1 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:59 C-rede-30: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-rede.csv
+2026-12-26 17:49:59 C-rede: fim; linhas na tabela: 841; chegadas às réplicas: 841 ( 420 server-a 421 server-b )
+2026-12-26 17:50:06 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=memoria; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:50:06 toxics no proxy mcp: nenhum
+2026-12-26 17:50:06 C-atraso-cache: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:50:21 C-atraso-cache-01: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:50:50 C-atraso-cache-02: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:51:07 C-atraso-cache-03: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:51:20 C-atraso-cache-04: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:51:52 C-atraso-cache-05: 20 pedidos lógicos, 35 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:52:13 C-atraso-cache-06: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:52:36 C-atraso-cache-07: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:52:49 C-atraso-cache-08: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:52:58 C-atraso-cache-09: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:53:17 C-atraso-cache-10: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:53:34 C-atraso-cache-11: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:53:55 C-atraso-cache-12: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:54:10 C-atraso-cache-13: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:54:21 C-atraso-cache-14: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:54:41 C-atraso-cache-15: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:55:12 C-atraso-cache-16: 20 pedidos lógicos, 35 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:55:23 C-atraso-cache-17: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:55:42 C-atraso-cache-18: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:55:51 C-atraso-cache-19: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:56:06 C-atraso-cache-20: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:56:21 C-atraso-cache-21: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:56:44 C-atraso-cache-22: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:57:01 C-atraso-cache-23: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:57:20 C-atraso-cache-24: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:57:39 C-atraso-cache-25: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:57:56 C-atraso-cache-26: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:58:07 C-atraso-cache-27: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:58:36 C-atraso-cache-28: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:58:51 C-atraso-cache-29: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:59:14 C-atraso-cache-30: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-cache.csv
+2026-12-26 17:59:14 C-atraso-cache: fim; linhas na tabela: 792; chegadas às réplicas: 858 ( 425 server-a 433 server-b )
+2026-12-26 17:59:21 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=partilhada; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:59:21 toxics no proxy mcp: nenhum
+2026-12-26 17:59:21 C-atraso-partilhado: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:59:32 C-atraso-partilhado-01: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 17:59:51 C-atraso-partilhado-02: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:00:06 C-atraso-partilhado-03: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:00:21 C-atraso-partilhado-04: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:00:32 C-atraso-partilhado-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:00:51 C-atraso-partilhado-06: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:01:06 C-atraso-partilhado-07: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:01:23 C-atraso-partilhado-08: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:01:38 C-atraso-partilhado-09: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:01:55 C-atraso-partilhado-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:02:06 C-atraso-partilhado-11: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:02:15 C-atraso-partilhado-12: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:02:28 C-atraso-partilhado-13: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:02:43 C-atraso-partilhado-14: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:02:56 C-atraso-partilhado-15: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:03:15 C-atraso-partilhado-16: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:03:28 C-atraso-partilhado-17: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:03:41 C-atraso-partilhado-18: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:03:48 C-atraso-partilhado-19: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:04:07 C-atraso-partilhado-20: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:04:24 C-atraso-partilhado-21: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:04:37 C-atraso-partilhado-22: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:04:48 C-atraso-partilhado-23: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:04:59 C-atraso-partilhado-24: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:05:08 C-atraso-partilhado-25: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:05:25 C-atraso-partilhado-26: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:05:36 C-atraso-partilhado-27: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:05:53 C-atraso-partilhado-28: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:06:01 C-atraso-partilhado-29: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:06:16 C-atraso-partilhado-30: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-atraso-partilhado.csv
+2026-12-26 18:06:17 C-atraso-partilhado: fim; linhas na tabela: 600; chegadas às réplicas: 793 ( 396 server-a 397 server-b )
+2026-12-26 18:06:23 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=memoria; nginx: upstream mcp_replicas { random; server server-a:8000; server server-b:8000; } 
+2026-12-26 18:06:23 toxics no proxy mcp: nenhum
+2026-12-26 18:06:23 C-cache-2r-aleatorio: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 18:06:36 C-cache-2r-aleatorio-01: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:06:59 C-cache-2r-aleatorio-02: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:07:14 C-cache-2r-aleatorio-03: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:07:29 C-cache-2r-aleatorio-04: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:07:40 C-cache-2r-aleatorio-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:08:13 C-cache-2r-aleatorio-06: 20 pedidos lógicos, 36 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:08:32 C-cache-2r-aleatorio-07: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:08:51 C-cache-2r-aleatorio-08: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:09:04 C-cache-2r-aleatorio-09: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:09:13 C-cache-2r-aleatorio-10: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:09:30 C-cache-2r-aleatorio-11: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:09:45 C-cache-2r-aleatorio-12: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:10:08 C-cache-2r-aleatorio-13: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:10:25 C-cache-2r-aleatorio-14: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:10:34 C-cache-2r-aleatorio-15: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:10:47 C-cache-2r-aleatorio-16: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:11:06 C-cache-2r-aleatorio-17: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:11:27 C-cache-2r-aleatorio-18: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:11:44 C-cache-2r-aleatorio-19: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:11:51 C-cache-2r-aleatorio-20: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:12:04 C-cache-2r-aleatorio-21: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:12:23 C-cache-2r-aleatorio-22: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:12:38 C-cache-2r-aleatorio-23: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:12:51 C-cache-2r-aleatorio-24: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:13:04 C-cache-2r-aleatorio-25: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:13:19 C-cache-2r-aleatorio-26: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:13:42 C-cache-2r-aleatorio-27: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:13:57 C-cache-2r-aleatorio-28: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:14:06 C-cache-2r-aleatorio-29: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:14:21 C-cache-2r-aleatorio-30: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-2r-aleatorio.csv
+2026-12-26 18:14:21 C-cache-2r-aleatorio: fim; linhas na tabela: 701; chegadas às réplicas: 824 ( 421 server-a 403 server-b )
+2026-12-26 18:14:28 3 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=memoria; nginx: upstream mcp_replicas { random; server server-a:8000; server server-b:8000; server server-c:8000; } 
+2026-12-26 18:14:28 toxics no proxy mcp: nenhum
+2026-12-26 18:14:28 C-cache-3r-aleatorio: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 18:14:43 C-cache-3r-aleatorio-01: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:15:00 C-cache-3r-aleatorio-02: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:15:19 C-cache-3r-aleatorio-03: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:15:40 C-cache-3r-aleatorio-04: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:15:51 C-cache-3r-aleatorio-05: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:16:06 C-cache-3r-aleatorio-06: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:16:17 C-cache-3r-aleatorio-07: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:16:40 C-cache-3r-aleatorio-08: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:17:09 C-cache-3r-aleatorio-09: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:17:26 C-cache-3r-aleatorio-10: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:17:39 C-cache-3r-aleatorio-11: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:17:58 C-cache-3r-aleatorio-12: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:18:07 C-cache-3r-aleatorio-13: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:18:26 C-cache-3r-aleatorio-14: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:18:39 C-cache-3r-aleatorio-15: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:18:52 C-cache-3r-aleatorio-16: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:19:11 C-cache-3r-aleatorio-17: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:19:28 C-cache-3r-aleatorio-18: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:19:43 C-cache-3r-aleatorio-19: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:20:06 C-cache-3r-aleatorio-20: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:20:19 C-cache-3r-aleatorio-21: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:20:36 C-cache-3r-aleatorio-22: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:21:01 C-cache-3r-aleatorio-23: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:21:24 C-cache-3r-aleatorio-24: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:21:49 C-cache-3r-aleatorio-25: 20 pedidos lógicos, 32 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:21:58 C-cache-3r-aleatorio-26: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:22:11 C-cache-3r-aleatorio-27: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:22:32 C-cache-3r-aleatorio-28: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:22:55 C-cache-3r-aleatorio-29: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:23:16 C-cache-3r-aleatorio-30: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/C-cache-3r-aleatorio.csv
+2026-12-26 18:23:16 C-cache-3r-aleatorio: fim; linhas na tabela: 747; chegadas às réplicas: 848 ( 282 server-a 297 server-b 269 server-c )
+2026-12-26 18:23:23 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 18:23:23 toxics no proxy mcp: corte_antes type=reset_peer stream=upstream toxicity=0.15 attributes=[ timeout=0 ] corte_depois type=reset_peer stream=downstream toxicity=0.18 attributes=[ timeout=0 ] 
+2026-12-26 18:23:23 C-mista-1t: início (30 repetições x 20 pedidos, timeout 2s, 1 tentativas)
+2026-12-26 18:23:24 C-mista-1t-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:25 C-mista-1t-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 14, 'esgotado': 6}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:26 C-mista-1t-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 12, 'esgotado': 8}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:27 C-mista-1t-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 7, 'ok': 13}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:28 C-mista-1t-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 12, 'esgotado': 8}, cortes de ligação 8 (+2 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:29 C-mista-1t-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 11, 'esgotado': 9}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:30 C-mista-1t-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:30 C-mista-1t-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 17, 'esgotado': 3}, cortes de ligação 3 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:31 C-mista-1t-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 14, 'esgotado': 6}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:32 C-mista-1t-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 17, 'esgotado': 3}, cortes de ligação 3 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:33 C-mista-1t-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 4, 'ok': 16}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:34 C-mista-1t-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 14, 'esgotado': 6}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:35 C-mista-1t-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 6, 'ok': 14}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:36 C-mista-1t-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 9, 'ok': 11}, cortes de ligação 9 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:37 C-mista-1t-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 12, 'esgotado': 8}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:38 C-mista-1t-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 5, 'ok': 15}, cortes de ligação 5 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:38 C-mista-1t-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:39 C-mista-1t-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:40 C-mista-1t-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:41 C-mista-1t-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 8, 'ok': 12}, cortes de ligação 8 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:42 C-mista-1t-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 14, 'esgotado': 6}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:43 C-mista-1t-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 10, 'ok': 10}, cortes de ligação 10 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:44 C-mista-1t-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 16, 'esgotado': 4}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:45 C-mista-1t-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 16, 'esgotado': 4}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:46 C-mista-1t-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 15, 'esgotado': 5}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:47 C-mista-1t-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 6, 'ok': 14}, cortes de ligação 6 (+4 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:48 C-mista-1t-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'esgotado': 7, 'ok': 13}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:49 C-mista-1t-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+2 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:50 C-mista-1t-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 12, 'esgotado': 8}, cortes de ligação 8 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:51 C-mista-1t-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-1t.csv
+2026-12-26 18:23:51 C-mista-1t: fim; linhas na tabela: 498; chegadas às réplicas: 498 ( 253 server-a 245 server-b )
+2026-12-26 18:23:58 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 18:23:58 toxics no proxy mcp: corte_antes type=reset_peer stream=upstream toxicity=0.15 attributes=[ timeout=0 ] corte_depois type=reset_peer stream=downstream toxicity=0.18 attributes=[ timeout=0 ] 
+2026-12-26 18:23:58 C-mista-3t: início (30 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 18:23:59 C-mista-3t-01: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+2 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:00 C-mista-3t-02: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 3 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:01 C-mista-3t-03: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 10 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:02 C-mista-3t-04: 20 pedidos lógicos, 22 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 2 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:03 C-mista-3t-05: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:04 C-mista-3t-06: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:05 C-mista-3t-07: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 10 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:06 C-mista-3t-08: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 6 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:07 C-mista-3t-09: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 6 (+3 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:08 C-mista-3t-10: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:09 C-mista-3t-11: 20 pedidos lógicos, 22 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 2 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:10 C-mista-3t-12: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:10 C-mista-3t-13: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:11 C-mista-3t-14: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:12 C-mista-3t-15: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:13 C-mista-3t-16: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 10 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:14 C-mista-3t-17: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 3 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:15 C-mista-3t-18: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 12 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:16 C-mista-3t-19: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 16 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:17 C-mista-3t-20: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:18 C-mista-3t-21: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 11 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:19 C-mista-3t-22: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:20 C-mista-3t-23: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:21 C-mista-3t-24: 20 pedidos lógicos, 34 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 15 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:21 C-mista-3t-25: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 11 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:22 C-mista-3t-26: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:23 C-mista-3t-27: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:24 C-mista-3t-28: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:25 C-mista-3t-29: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 11 (+1 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:26 C-mista-3t-30: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 19, 'esgotado': 1}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/C-mista-3t.csv
+2026-12-26 18:24:26 C-mista-3t: fim; linhas na tabela: 706; chegadas às réplicas: 706 ( 353 server-a 353 server-b )
+2026-12-26 18:24:33 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 18:24:33 toxics no proxy mcp: nenhum
+2026-12-26 18:24:33 latência L-nginx: início (http://nginx:80/mcp, 30 repetições x 20 pedidos)
+2026-12-26 18:24:34 L-nginx-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:34 L-nginx-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:35 L-nginx-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:36 L-nginx-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:37 L-nginx-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:38 L-nginx-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:39 L-nginx-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:39 L-nginx-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:40 L-nginx-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:41 L-nginx-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:42 L-nginx-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:43 L-nginx-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:44 L-nginx-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:44 L-nginx-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:45 L-nginx-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:46 L-nginx-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:47 L-nginx-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:48 L-nginx-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:49 L-nginx-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:49 L-nginx-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:50 L-nginx-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:51 L-nginx-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:52 L-nginx-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:53 L-nginx-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:54 L-nginx-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:54 L-nginx-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:55 L-nginx-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:56 L-nginx-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:57 L-nginx-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:58 L-nginx-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-nginx.csv
+2026-12-26 18:24:58 latência L-direto: início (http://server-a:8000/mcp, 30 repetições x 20 pedidos)
+2026-12-26 18:24:59 L-direto-01: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:00 L-direto-02: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:00 L-direto-03: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:01 L-direto-04: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:02 L-direto-05: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:03 L-direto-06: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:04 L-direto-07: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:05 L-direto-08: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:05 L-direto-09: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:06 L-direto-10: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:07 L-direto-11: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:08 L-direto-12: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:09 L-direto-13: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:10 L-direto-14: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:10 L-direto-15: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:11 L-direto-16: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:12 L-direto-17: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:13 L-direto-18: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:14 L-direto-19: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:15 L-direto-20: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:15 L-direto-21: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:16 L-direto-22: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:17 L-direto-23: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:18 L-direto-24: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:19 L-direto-25: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:20 L-direto-26: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:20 L-direto-27: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:21 L-direto-28: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:22 L-direto-29: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:23 L-direto-30: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/latencia/L-direto.csv
+2026-12-26 18:25:30 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=2026 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 18:25:30 toxics no proxy mcp: nenhum
+2026-12-26 18:25:30 ensaio: concluído
