@@ -29,6 +29,21 @@ import sys
 ORDEM = ["C-controlo", "C-atraso", "C-rede", "C-atraso-cache", "C-atraso-partilhado",
          "C-cache-2r-aleatorio", "C-cache-3r-aleatorio", "C-mista-1t", "C-mista-3t"]
 COM_CHAVE = {"C-atraso-cache", "C-atraso-partilhado", "C-cache-2r-aleatorio", "C-cache-3r-aleatorio"}
+# Valores esperados, copiados de previsoes_v3.md (escritos antes da execução completa):
+# % de pedidos duplicados, linhas a mais, pedidos sem efeito, falhas com efeito e % de
+# segundas tentativas apanhadas. São para 600 pedidos por condição.
+PEDIDOS_ESPERADO = 600
+ESPERADO = {
+    "C-controlo": (0, 0, 0, 0, None),
+    "C-atraso": (30, 234, 0, 16, None),
+    "C-rede": (30, 234, 0, 16, None),
+    "C-atraso-cache": (30, 180, 0, 0, 0),
+    "C-atraso-partilhado": (0, 0, 0, 0, 100),
+    "C-cache-2r-aleatorio": (15, 90, 0, 0, 50),
+    "C-cache-3r-aleatorio": (20, 132, 0, 4, 33.3),
+    "C-mista-1t": (0, 0, 90, 90, None),
+    "C-mista-3t": (17, 111, 2, 14, None),
+}
 META_MEDIDA = "ensaio/medida"
 META_CHAVE = "ensaio/chave-idempotencia"
 LINHA_LOG = re.compile(r"^(server-[a-c])\S*\s+\|.*?\b(chegada|cache|registo|incerta|recusada): "
@@ -180,6 +195,8 @@ def analisar(pasta, cond, linhas_charges, resumo_sql, verificar, args):
         "timeouts": m["timeouts"],
         "cortes_antes": m["cortes_antes"],
         "cortes_depois": m["cortes_depois"],
+        "pct_cortes_antes": round(100 * m["cortes_antes"] / len(tentativas), 2),
+        "pct_cortes_depois": round(100 * m["cortes_depois"] / len(tentativas), 2),
         "chegadas_server_a": replicas["server-a"],
         "chegadas_server_b": replicas["server-b"],
         "chegadas_server_c": replicas["server-c"],
@@ -190,7 +207,39 @@ def pt(x, casas=1):
     return f"{x:.{casas}f}".replace(".", ",")
 
 
+def comparacao(medidas):
+    """Observado e esperado lado a lado; só faz sentido com os 600 pedidos da previsão."""
+    if any(m["pedidos"] != PEDIDOS_ESPERADO for m in medidas):
+        print(f"Sem comparação com os valores esperados: são para {PEDIDOS_ESPERADO} pedidos por condição.")
+        return
+    print("Observado / esperado (previsoes_v3.md):")
+    print()
+    print("| Condição | Pedidos duplicados (IC 95 %) | Linhas a mais | Pedidos sem efeito "
+          "| Falhou para o cliente, mas com efeito | Segundas tentativas apanhadas |")
+    print("|---|---:|---:|---:|---:|---:|")
+    for m in medidas:
+        dup, a_mais, sem, falhou, apanhadas = ESPERADO[m["condicao"]]
+        ap = "-" if apanhadas is None else f"{pt(m['pct_segundas_apanhadas'])} % / {pt(apanhadas)} %"
+        print(f"| {m['condicao']} | {pt(m['pct_pedidos_duplicados'])} % ({pt(m['dup_ic95_inf'])} a "
+              f"{pt(m['dup_ic95_sup'])}) / {dup} % | {m['linhas_a_mais']} / {a_mais} "
+              f"| {m['pedidos_sem_efeito']} / {sem} | {m['pedidos_falha_com_efeito']} / {falhou} | {ap} |")
+
+
+def cortes_mistas(medidas):
+    print("| Condição mista | Tentativas | Cortes antes (esperado 15 %) | Cortes depois (esperado 15 %) |")
+    print("|---|---:|---:|---:|")
+    for m in medidas:
+        print(f"| {m['condicao']} | {m['tentativas']} | {m['cortes_antes']} ({pt(m['pct_cortes_antes'])} %) "
+              f"| {m['cortes_depois']} ({pt(m['pct_cortes_depois'])} %) |")
+
+
 def markdown(medidas, args):
+    comparacao(medidas)
+    print()
+    mistas = [m for m in medidas if m["condicao"].startswith("C-mista")]
+    if mistas:
+        cortes_mistas(mistas)
+        print()
     print("| Condição | Pedidos duplicados (IC 95 %) | Linhas a mais | Pedidos sem efeito | % sem efeito (IC 95 %) "
           "| Duplicados com `ok` no cliente | Falhou para o cliente, mas com efeito |")
     print("|---|---:|---:|---:|---:|---:|---:|")
@@ -218,7 +267,7 @@ def markdown(medidas, args):
     print("  possa acontecer.")
     print("- Segundas tentativas apanhadas: a segunda tentativa do pedido encontrou o resultado guardado.")
     print("- Corte antes: a tentativa falhou e não há registo da sua chegada a nenhuma réplica. Corte depois:")
-    print("  falhou, mas chegou.")
+    print("  falhou, mas chegou. As percentagens são sobre o total de tentativas.")
 
 
 def main():
