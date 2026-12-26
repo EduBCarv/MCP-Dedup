@@ -3,8 +3,13 @@
 Para cada pedido lógico (run_id, request_no) o cliente faz tools/call com um
 timeout configurável. Se der timeout ou se a ligação for cortada, repete o pedido
 como pedido NOVO, com um id JSON-RPC novo (o que a revisão 2026-07-28 manda), até
-ao máximo de tentativas. Não há deduplicação de nenhum tipo: os argumentos da
-repetição são iguais aos do original, e é o servidor que decide o que fazer.
+ao máximo de tentativas. O cliente não deduplica nada.
+
+O único argumento da ferramenta é `amount_cents`, igual em todos os pedidos. O resto
+vai no `_meta` de cada tentativa:
+- `ensaio/medida`: run_id e request_no, só para a medida;
+- `ensaio/chave-idempotencia`: só com --chave-idempotencia. É um UUID gerado uma vez por
+  pedido lógico e repetido em todas as suas tentativas.
 
 Cada pedido lógico dá uma linha no CSV indicado em --csv (acrescenta ao ficheiro).
 Cada tentativa dá uma linha no registo JSONL indicado em --trace: horas de envio e
@@ -37,6 +42,7 @@ import logging
 import os
 import sys
 import time
+import uuid
 
 import anyio
 import httpx2
@@ -58,7 +64,12 @@ CAMPOS_CSV = [
     "duracao_ms",
 ]
 
-# Resultados de tentativa que levam a repetir o pedido.
+# Chaves de `_meta` do ensaio (ver server/server.py).
+META_MEDIDA = "ensaio/medida"
+META_CHAVE = "ensaio/chave-idempotencia"
+
+# Resultados de tentativa que levam a repetir o pedido. Um erro devolvido pela
+# ferramenta (chave em falta, operação incerta) é uma resposta: não se repete.
 REPETIVEIS = {"timeout", "ligacao"}
 
 
@@ -167,7 +178,10 @@ async def pedido_logico(
     request_no: int,
     trace,
 ) -> dict[str, str | int]:
-    argumentos = {"run_id": args.run_id, "request_no": request_no, "amount_cents": args.montante}
+    argumentos = {"amount_cents": args.montante}
+    meta: dict = {META_MEDIDA: {"run_id": args.run_id, "request_no": request_no}}
+    if args.chave_idempotencia:
+        meta[META_CHAVE] = str(uuid.uuid4())
     ids: list[int | str] = []
     resultados: list[str] = []
     replicas: list[str] = []
@@ -181,7 +195,7 @@ async def pedido_logico(
         detalhe = ""
         resposta = erro = replica = None
         try:
-            r = await client.call_tool("charge", argumentos, read_timeout_seconds=args.timeout)
+            r = await client.call_tool("charge", argumentos, read_timeout_seconds=args.timeout, meta=meta)
         except MCPError as e:
             erro = {"tipo": type(e).__name__, "codigo": e.code, "mensagem": str(e)}
             if e.code == REQUEST_TIMEOUT:
@@ -197,6 +211,7 @@ async def pedido_logico(
             resposta = r.model_dump(mode="json", by_alias=True, exclude_none=True)
             if r.is_error:
                 resultado = "erro_ferramenta"
+                detalhe = " ".join(getattr(c, "text", "") for c in r.content)
             else:
                 resultado = "ok"
                 replica = r.structured_content["replica"]
@@ -266,7 +281,8 @@ async def executar(args: argparse.Namespace) -> None:
             event_hooks={"request": [registo.on_request], "response": [registo.on_response]},
         ) as http:
             async with Client(streamable_http_client(args.url, http_client=http), mode="2026-07-28") as client:
-                await aquecer(client)
+                if args.aquecimento:
+                    await aquecer(client)
                 cortes_aquecimento = len(transporte.cortes)
                 outros_antes = len(registo.outros)
                 for request_no in range(1, args.pedidos + 1):
@@ -306,6 +322,11 @@ def main() -> None:
     p.add_argument("--timeout", type=float, default=2.0, help="timeout de cliente por tentativa, em segundos")
     p.add_argument("--tentativas", type=int, default=3, help="máximo de tentativas por pedido lógico (total)")
     p.add_argument("--montante", type=int, default=1000, help="amount_cents de cada cobrança")
+    p.add_argument("--chave-idempotencia", action="store_true",
+                   help="envia uma chave de idempotência por pedido lógico em _meta")
+    p.add_argument("--sem-aquecimento", dest="aquecimento", action="store_false",
+                   help="não faz o list_tools() inicial (só para o teste do corte antes do servidor, "
+                        "em que nenhum pedido passa)")
     p.add_argument("--trace", help="registo JSONL, uma linha por tentativa "
                                    "(por omissão, o --csv com _trace.jsonl em vez de .csv)")
     args = p.parse_args()

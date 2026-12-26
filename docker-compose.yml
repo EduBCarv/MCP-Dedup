@@ -4,13 +4,13 @@
 # para que o ensaio corra sempre com as mesmas versões.
 #
 # Caminho de um pedido:
-#   cliente -> toxiproxy:8666 -> nginx:80 -> server-a:8000 | server-b:8000 -> postgres
+#   cliente -> toxiproxy:8666 -> nginx:80 -> server-a | server-b [| server-c]:8000 -> postgres
 #
 # Nenhum serviço publica portas no anfitrião; tudo comunica pela rede do Compose.
 
 name: ensaio-mcp
 
-# Configuração comum às duas réplicas: a mesma imagem e as mesmas variáveis,
+# Configuração comum às réplicas: a mesma imagem e as mesmas variáveis,
 # exceto REPLICA_NAME.
 x-mcp-server: &mcp-server
   build: ./server
@@ -31,8 +31,9 @@ x-mcp-server-env: &mcp-server-env
   FAULT_DELAY_MS: ${FAULT_DELAY_MS:-0}
   FAULT_PROB: ${FAULT_PROB:-0.3}
   FAULT_SEED: ${FAULT_SEED:-42}
-  # Variante do Passo 7: deduplicação em memória por réplica. Por omissão desligada.
-  DEDUP_MEMORIA: ${DEDUP_MEMORIA:-0}
+  # Deduplicação pela chave de idempotência: nenhuma, memoria (cache de cada réplica)
+  # ou partilhada (tabela registo_operacoes, comum às réplicas).
+  DEDUP: ${DEDUP:-nenhuma}
 
 services:
   postgres:
@@ -63,10 +64,20 @@ services:
       <<: *mcp-server-env
       REPLICA_NAME: server-b
 
+  # Terceira réplica: só arranca nas condições com três réplicas (perfil).
+  server-c:
+    <<: *mcp-server
+    profiles: ["tres-replicas"]
+    environment:
+      <<: *mcp-server-env
+      REPLICA_NAME: server-c
+
   nginx:
     image: nginx:1.30.6-alpine@sha256:0e52bd054126cdc040b1276c0af347aeb02a41b9cfe305d6094767ac30e97949
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      # Réplicas e método de balanceamento da condição (nomes em nginx/upstream/).
+      - ./nginx/upstream/${NGINX_UPSTREAM:-alternado-2r}.conf:/etc/nginx/upstream.conf:ro
     depends_on:
       server-a:
         condition: service_healthy
