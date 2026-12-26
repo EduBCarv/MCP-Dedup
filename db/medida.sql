@@ -116,6 +116,10 @@ WITH c AS (
            count(*) FILTER (WHERE linhas >= 2)               AS pedidos_2_ou_mais_linhas,
            count(*) FILTER (WHERE linhas = 0)                AS pedidos_sem_linha,
            count(*) FILTER (WHERE resultado_final <> 'ok')   AS pedidos_sem_resposta,
+           -- v3: o cliente ficou com ok e não sabe do duplicado; ou ficou com uma falha
+           -- e o efeito aconteceu.
+           count(*) FILTER (WHERE linhas >= 2 AND resultado_final = 'ok')  AS pedidos_dup_com_ok,
+           count(*) FILTER (WHERE linhas >= 1 AND resultado_final <> 'ok') AS pedidos_falha_com_efeito,
            sum(dup_replica_dif_original)                     AS duplicados_replica_dif_original,
            sum(dup_replica_dif_anterior)                     AS duplicados_replica_dif_anterior,
            count(*) FILTER (WHERE dup_replica_dif_original > 0) AS pedidos_dup_com_repeticao_noutra_replica
@@ -148,9 +152,12 @@ SELECT c.condicao,
        c.duplicados_replica_dif_anterior,
        c.pedidos_dup_com_repeticao_noutra_replica,
        c.pedidos_sem_resposta,
-       -- Para ordenar as saídas: controlo, atraso, rede, variante do Passo 7, e o
-       -- resto por nome.
-       coalesce(array_position(ARRAY['C-controlo', 'C-atraso', 'C-rede', 'C-atraso-cache'],
+       c.pedidos_dup_com_ok,
+       c.pedidos_falha_com_efeito,
+       -- Para ordenar as saídas: a ordem das condições no plano, e o resto por nome.
+       coalesce(array_position(ARRAY['C-controlo', 'C-atraso', 'C-rede', 'C-atraso-cache',
+                                     'C-atraso-partilhado', 'C-cache-2r-aleatorio',
+                                     'C-cache-3r-aleatorio', 'C-mista-1t', 'C-mista-3t'],
                                c.condicao), 99) AS ordem
 FROM c
 JOIN r USING (condicao);

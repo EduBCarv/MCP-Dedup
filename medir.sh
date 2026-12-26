@@ -1,27 +1,37 @@
 #!/usr/bin/env bash
 # Mede os duplicados do ensaio (Passo 6).
 #
-# Carrega os CSVs do cliente (results/C-*.csv) na tabela pedidos_cliente, cria as
-# vistas de db/medida.sql e gera:
-#   results/resumo.csv    uma linha por condição (vista `resumo`)
-#   results/latencia.csv  latência sem falhas por rota (vista `latencia`)
-#   results/resumo.md     as mesmas medidas em tabelas Markdown
+# Exporta as tabelas do PostgreSQL, carrega os CSVs do cliente (C-*.csv) na tabela
+# pedidos_cliente, cria as vistas de db/medida.sql, corre client/analise.py no contentor
+# do cliente e gera, na pasta RESULTADOS (por omissão results):
+#   charges.csv, registo_operacoes.csv   conteúdo das tabelas
+#   resumo.csv       uma linha por condição (vista `resumo`)
+#   latencia.csv     latência sem falhas por rota (vista `latencia`)
+#   medidas_v3.csv   medidas da v3, com intervalos de confiança (client/analise.py)
+#   verificacao.txt  verificações de coerência; o script termina com erro se alguma falhar
+#   resumo.md        as mesmas medidas em tabelas Markdown
 #
 # Uso: ./medir.sh   (com a pilha a correr e depois de ./executar_ensaio.sh)
 
 set -euo pipefail
 cd "$(dirname "$0")"
+RESULTADOS=${RESULTADOS:-results}
 
 psql_ensaio() {
     docker compose exec -T postgres psql -U ensaio -d ensaio -v ON_ERROR_STOP=1 -q "$@"
 }
 
+psql_ensaio -c "\copy (SELECT * FROM charges ORDER BY id) TO STDOUT WITH (FORMAT csv, HEADER true)" \
+    > "$RESULTADOS/charges.csv"
+psql_ensaio -c "\copy (SELECT * FROM registo_operacoes ORDER BY reservada_em) TO STDOUT WITH (FORMAT csv, HEADER true)" \
+    > "$RESULTADOS/registo_operacoes.csv"
+
 psql_ensaio -f - < db/medida.sql
 
 shopt -s nullglob
-csvs=(results/C-*.csv)
+csvs=("$RESULTADOS"/C-*.csv)
 if [ ${#csvs[@]} -eq 0 ]; then
-    echo "ERRO: não há results/C-*.csv; corre primeiro ./executar_ensaio.sh" >&2
+    echo "ERRO: não há $RESULTADOS/C-*.csv; corre primeiro ./executar_ensaio.sh" >&2
     exit 1
 fi
 for f in "${csvs[@]}"; do
@@ -40,20 +50,27 @@ carregar_trace() {
     psql_ensaio -c "UPDATE tentativas_cliente SET rota = '$rota' WHERE rota IS NULL;"
     echo "carregado: $f"
 }
-carregar_trace "toxiproxy + nginx" results/C-controlo_trace.jsonl
-carregar_trace "nginx" results/latencia/L-nginx_trace.jsonl
-carregar_trace "direto" results/latencia/L-direto_trace.jsonl
+carregar_trace "toxiproxy + nginx" "$RESULTADOS/C-controlo_trace.jsonl"
+carregar_trace "nginx" "$RESULTADOS/latencia/L-nginx_trace.jsonl"
+carregar_trace "direto" "$RESULTADOS/latencia/L-direto_trace.jsonl"
 psql_ensaio --csv -c "SELECT rota, chamadas, mediana_ms, p95_ms, chamadas_sem_primeira,
                              mediana_sem_primeira_ms, p95_sem_primeira_ms
-                      FROM latencia ORDER BY ordem" > results/latencia.csv
+                      FROM latencia ORDER BY ordem" > "$RESULTADOS/latencia.csv"
 
 COLUNAS="condicao, repeticoes, pedidos_logicos, linhas, duplicados, pedidos_2_ou_mais_linhas,
          pedidos_sem_linha, duplicados_por_repeticao_media, duplicados_por_repeticao_dp,
          duplicados_por_repeticao_min, duplicados_por_repeticao_max, pct_pedidos_duplicados,
          duplicados_replica_dif_original, pct_duplicados_replica_dif_original,
          duplicados_replica_dif_anterior, pedidos_dup_com_repeticao_noutra_replica,
-         pedidos_sem_resposta"
-psql_ensaio --csv -c "SELECT $COLUNAS FROM resumo ORDER BY ordem, condicao" > results/resumo.csv
+         pedidos_sem_resposta, pedidos_dup_com_ok, pedidos_falha_com_efeito"
+psql_ensaio --csv -c "SELECT $COLUNAS FROM resumo ORDER BY ordem, condicao" > "$RESULTADOS/resumo.csv"
+
+# Verificações e medidas da v3. O contentor é o do cliente; --no-deps não toca na pilha.
+docker compose --profile cliente build --quiet client
+# Se uma verificação falhar, o resumo é gerado na mesma e o script termina com erro no fim.
+verificacoes_ok=1
+medidas_v3=$(docker compose run --rm --no-deps -T --entrypoint python client analise.py --dir "/$RESULTADOS") \
+    || verificacoes_ok=0
 
 md() {
     psql_ensaio -At -c "SELECT linha FROM $1 ORDER BY k, linha"
@@ -62,7 +79,11 @@ md() {
 {
     echo "# Resumo do ensaio preliminar"
     echo
-    echo "Gerado por \`medir.sh\` em $(date '+%Y-%m-%d %H:%M') a partir de \`results/C-*.csv\` e da tabela \`charges\`."
+    echo "Gerado por \`medir.sh\` em $(date '+%Y-%m-%d %H:%M') a partir de \`$RESULTADOS/C-*.csv\` e da tabela \`charges\`."
+    echo
+    echo "## Medidas da v3"
+    echo
+    printf '%s\n' "$medidas_v3"
     echo
     echo "## Duplicados por condição"
     echo
@@ -92,6 +113,10 @@ md() {
     echo "  primeira de um Client novo e é mais lenta; as duas últimas colunas deixam-na de fora."
     echo "- \"toxiproxy + nginx\" é o caminho do ensaio (registo de C-controlo); \"nginx\" passa só pelo"
     echo "  balanceador; \"direto\" vai a server-a sem intermediários. Base para o custo aceitável do gateway."
-} > results/resumo.md
+} > "$RESULTADOS/resumo.md"
 
-echo "gerado: results/resumo.csv, results/latencia.csv, results/resumo.md"
+echo "gerado em $RESULTADOS: resumo.csv, latencia.csv, medidas_v3.csv, verificacao.txt, resumo.md, charges.csv, registo_operacoes.csv"
+if [ "$verificacoes_ok" = "0" ]; then
+    echo "ERRO: há verificações que falharam; ver $RESULTADOS/verificacao.txt" >&2
+    exit 1
+fi

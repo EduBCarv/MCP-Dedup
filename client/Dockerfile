@@ -12,6 +12,6 @@ WORKDIR /app
 COPY requirements.lock .
 RUN pip install --no-cache-dir -r requirements.lock
 
-COPY ensaio.py .
+COPY ensaio.py analise.py ./
 
 ENTRYPOINT ["python", "ensaio.py"]

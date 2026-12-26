@@ -2,7 +2,7 @@
 # Executa o ensaio preliminar: para cada condição, REPETICOES repetições de
 # PEDIDOS pedidos lógicos (uma repetição = um run_id = uma execução do cliente).
 # Mede também a latência sem falhas pelo nginx e diretamente a uma réplica.
-# No fim corre ./medir.sh, que gera o resumo, e exporta as tabelas para CSV.
+# No fim corre ./medir.sh, que exporta as tabelas para CSV e gera o resumo.
 #
 # Resultados, na pasta RESULTADOS:
 #   <condicao>.csv               uma linha por pedido lógico (ver client/ensaio.py)
@@ -12,8 +12,8 @@
 #   logs/<condicao>-servidores.log  chegadas, commits, respostas, acertos da cache ou do
 #                                registo e operações incertas
 #   execucao.log                 configuração aplicada a cada condição e progresso
-#   charges.csv, registo_operacoes.csv   conteúdo das tabelas no fim da execução
-#   resumo.csv, latencia.csv, medidas_v3.csv, resumo.md   medida (medir.sh)
+#   charges.csv, registo_operacoes.csv   conteúdo das tabelas no fim da execução (medir.sh)
+#   resumo.csv, latencia.csv, medidas_v3.csv, verificacao.txt, resumo.md   medida (medir.sh)
 #
 # Uso:
 #   ./executar_ensaio.sh
@@ -33,7 +33,7 @@
 #                      0 = mantém a base de dados e apaga só as linhas das condições
 #                          que vai correr
 #   RESULTADOS  (results)  pasta dos resultados; tem de ser results ou estar dentro dela
-#   MEDIR       (1)    1 = exporta as tabelas e corre ./medir.sh no fim
+#   MEDIR       (1)    1 = no fim corre ./medir.sh, que exporta as tabelas e mede
 #
 # Condições (réplicas, balanceamento, falha, deduplicação):
 #   C-controlo            2, alternado, nenhuma, nenhuma
@@ -263,14 +263,6 @@ medir_latencia() {
     done
 }
 
-exportar_tabelas() {
-    psql_ensaio -c "\copy (SELECT * FROM charges ORDER BY id) TO STDOUT WITH (FORMAT csv, HEADER true)" \
-        >"$RESULTADOS/charges.csv"
-    psql_ensaio -c "\copy (SELECT * FROM registo_operacoes ORDER BY reservada_em) TO STDOUT WITH (FORMAT csv, HEADER true)" \
-        >"$RESULTADOS/registo_operacoes.csv"
-    log "tabelas exportadas para $RESULTADOS/charges.csv e $RESULTADOS/registo_operacoes.csv"
-}
-
 log "ensaio: CONDICOES='$CONDICOES' REPETICOES=$REPETICOES PEDIDOS=$PEDIDOS TIMEOUT_S=$TIMEOUT_S" \
     "TENTATIVAS=$TENTATIVAS ATRASO_MS=$ATRASO_MS PROB_ATRASO=$PROB_ATRASO SEMENTE=$SEMENTE" \
     "TOXICIDADE=$TOXICIDADE P_ANTES=$P_ANTES P_DEPOIS=$P_DEPOIS (toxicidade depois: $TOX_DEPOIS_MISTA)" \
@@ -289,6 +281,5 @@ configurar
 log "ensaio: concluído"
 
 if [ "$MEDIR" = "1" ]; then
-    exportar_tabelas
     RESULTADOS=$RESULTADOS ./medir.sh
 fi
