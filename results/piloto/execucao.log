@@ -1,0 +1,67 @@
+2026-12-26 17:24:14 ensaio: CONDICOES='C-controlo C-atraso C-rede C-atraso-cache C-atraso-partilhado C-cache-2r-aleatorio C-cache-3r-aleatorio C-mista-1t C-mista-3t' REPETICOES=2 PEDIDOS=20 TIMEOUT_S=2 TENTATIVAS=3 ATRASO_MS=3000 PROB_ATRASO=0.3 SEMENTE=42 TOXICIDADE=0.3 P_ANTES=0.15 P_DEPOIS=0.15 (toxicidade depois: 0.176471) LATENCIA=1 RECRIAR_BD=1 RESULTADOS=results/piloto
+2026-12-26 17:24:14 a recriar a pilha com a base de dados vazia
+2026-12-26 17:24:29 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:24:29 toxics no proxy mcp: nenhum
+2026-12-26 17:24:29 C-controlo: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:24:30 C-controlo-1: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-controlo.csv
+2026-12-26 17:24:30 C-controlo-2: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-controlo.csv
+2026-12-26 17:24:31 C-controlo: fim; linhas na tabela: 40; chegadas às réplicas: 40 ( 20 server-a 20 server-b )
+2026-12-26 17:24:37 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:24:37 toxics no proxy mcp: nenhum
+2026-12-26 17:24:37 C-atraso: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:25:00 C-atraso-1: 20 pedidos lógicos, 29 tentativas (tools/call), resultados finais {'ok': 18, 'esgotado': 2}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso.csv
+2026-12-26 17:25:15 C-atraso-2: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso.csv
+2026-12-26 17:25:15 C-atraso: fim; linhas na tabela: 56; chegadas às réplicas: 56 ( 27 server-a 29 server-b )
+2026-12-26 17:25:22 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:25:22 toxics no proxy mcp: corte_depois type=reset_peer stream=downstream toxicity=0.30 attributes=[ timeout=0 ] 
+2026-12-26 17:25:22 C-rede: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:25:23 C-rede-1: 20 pedidos lógicos, 24 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 4 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-rede.csv
+2026-12-26 17:25:24 C-rede-2: 20 pedidos lógicos, 23 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 3 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-rede.csv
+2026-12-26 17:25:24 C-rede: fim; linhas na tabela: 47; chegadas às réplicas: 47 ( 24 server-a 23 server-b )
+2026-12-26 17:25:30 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=memoria; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:25:30 toxics no proxy mcp: nenhum
+2026-12-26 17:25:30 C-atraso-cache: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:25:53 C-atraso-cache-1: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-cache.csv
+2026-12-26 17:26:08 C-atraso-cache-2: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-cache.csv
+2026-12-26 17:26:08 C-atraso-cache: fim; linhas na tabela: 55; chegadas às réplicas: 58 ( 28 server-a 30 server-b )
+2026-12-26 17:26:15 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=partilhada; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:26:15 toxics no proxy mcp: nenhum
+2026-12-26 17:26:15 C-atraso-partilhado: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:26:32 C-atraso-partilhado-1: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-partilhado.csv
+2026-12-26 17:26:45 C-atraso-partilhado-2: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-partilhado.csv
+2026-12-26 17:26:45 C-atraso-partilhado: fim; linhas na tabela: 40; chegadas às réplicas: 54 ( 27 server-a 27 server-b )
+2026-12-26 17:26:52 2 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=memoria; nginx: upstream mcp_replicas { random; server server-a:8000; server server-b:8000; } 
+2026-12-26 17:26:52 toxics no proxy mcp: nenhum
+2026-12-26 17:26:52 C-cache-2r-aleatorio: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:27:15 C-cache-2r-aleatorio-1: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-cache-2r-aleatorio.csv
+2026-12-26 17:27:28 C-cache-2r-aleatorio-2: 20 pedidos lógicos, 26 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-cache-2r-aleatorio.csv
+2026-12-26 17:27:28 C-cache-2r-aleatorio: fim; linhas na tabela: 49; chegadas às réplicas: 57 ( 23 server-a 34 server-b )
+2026-12-26 17:27:35 3 réplicas com FAULT_DELAY_MS=3000 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=memoria; nginx: upstream mcp_replicas { random; server server-a:8000; server server-b:8000; server server-c:8000; } 
+2026-12-26 17:27:35 toxics no proxy mcp: nenhum
+2026-12-26 17:27:35 C-cache-3r-aleatorio: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:27:56 C-cache-3r-aleatorio-1: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-cache-3r-aleatorio.csv
+2026-12-26 17:28:07 C-cache-3r-aleatorio-2: 20 pedidos lógicos, 25 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-cache-3r-aleatorio.csv
+2026-12-26 17:28:07 C-cache-3r-aleatorio: fim; linhas na tabela: 52; chegadas às réplicas: 55 ( 17 server-a 20 server-b 18 server-c )
+2026-12-26 17:28:14 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:28:14 toxics no proxy mcp: corte_antes type=reset_peer stream=upstream toxicity=0.15 attributes=[ timeout=0 ] corte_depois type=reset_peer stream=downstream toxicity=0.18 attributes=[ timeout=0 ] 
+2026-12-26 17:28:14 C-mista-1t: início (2 repetições x 20 pedidos, timeout 2s, 1 tentativas)
+2026-12-26 17:28:15 C-mista-1t-1: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 13, 'esgotado': 7}, cortes de ligação 7 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-mista-1t.csv
+2026-12-26 17:28:15 C-mista-1t-2: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 15, 'esgotado': 5}, cortes de ligação 5 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-mista-1t.csv
+2026-12-26 17:28:16 C-mista-1t: fim; linhas na tabela: 37; chegadas às réplicas: 37 ( 18 server-a 19 server-b )
+2026-12-26 17:28:22 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:28:22 toxics no proxy mcp: corte_antes type=reset_peer stream=upstream toxicity=0.15 attributes=[ timeout=0 ] corte_depois type=reset_peer stream=downstream toxicity=0.18 attributes=[ timeout=0 ] 
+2026-12-26 17:28:22 C-mista-3t: início (2 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:28:23 C-mista-3t-1: 20 pedidos lógicos, 28 tentativas (tools/call), resultados finais {'esgotado': 1, 'ok': 19}, cortes de ligação 9 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-mista-3t.csv
+2026-12-26 17:28:24 C-mista-3t-2: 20 pedidos lógicos, 30 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 10 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-mista-3t.csv
+2026-12-26 17:28:24 C-mista-3t: fim; linhas na tabela: 50; chegadas às réplicas: 50 ( 25 server-a 25 server-b )
+2026-12-26 17:28:31 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:28:31 toxics no proxy mcp: nenhum
+2026-12-26 17:28:31 latência L-nginx: início (http://nginx:80/mcp, 2 repetições x 20 pedidos)
+2026-12-26 17:28:31 L-nginx-1: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/latencia/L-nginx.csv
+2026-12-26 17:28:32 L-nginx-2: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/latencia/L-nginx.csv
+2026-12-26 17:28:32 latência L-direto: início (http://server-a:8000/mcp, 2 repetições x 20 pedidos)
+2026-12-26 17:28:33 L-direto-1: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/latencia/L-direto.csv
+2026-12-26 17:28:34 L-direto-2: 20 pedidos lógicos, 20 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/latencia/L-direto.csv
+2026-12-26 17:28:40 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:28:40 toxics no proxy mcp: nenhum
+2026-12-26 17:28:41 ensaio: concluído

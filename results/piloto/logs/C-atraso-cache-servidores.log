@@ -1,0 +1,195 @@
+server-b-1  | chegada: jsonrpc_id=2 run_id=C-atraso-cache-1 request_no=1
+server-b-1  | commit: jsonrpc_id=2 run_id=C-atraso-cache-1 request_no=1 charge_id=144 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=2 charge_id=144
+server-b-1  | INFO:     172.19.0.5:54562 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=4 run_id=C-atraso-cache-1 request_no=2
+server-b-1  | commit: jsonrpc_id=4 run_id=C-atraso-cache-1 request_no=2 charge_id=146 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=4 charge_id=146
+server-b-1  | INFO:     172.19.0.5:54562 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=6 run_id=C-atraso-cache-1 request_no=3
+server-b-1  | commit: jsonrpc_id=6 run_id=C-atraso-cache-1 request_no=3 charge_id=148 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=6 charge_id=148
+server-b-1  | INFO:     172.19.0.5:54562 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=8 run_id=C-atraso-cache-1 request_no=4
+server-b-1  | commit: jsonrpc_id=8 run_id=C-atraso-cache-1 request_no=4 charge_id=150 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=8 charge_id=150
+server-b-1  | INFO:     172.19.0.5:54562 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=10 run_id=C-atraso-cache-1 request_no=6
+server-b-1  | commit: jsonrpc_id=10 run_id=C-atraso-cache-1 request_no=6 charge_id=152 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=12 run_id=C-atraso-cache-1 request_no=7
+server-b-1  | commit: jsonrpc_id=12 run_id=C-atraso-cache-1 request_no=7 charge_id=154 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=12 charge_id=154
+server-a-1  | INFO:     172.19.0.5:36882 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=3 run_id=C-atraso-cache-1 request_no=2
+server-a-1  | commit: jsonrpc_id=3 run_id=C-atraso-cache-1 request_no=2 charge_id=145 fault_injected=True
+server-b-1  | INFO:     172.19.0.5:57952 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=14 run_id=C-atraso-cache-1 request_no=8
+server-b-1  | commit: jsonrpc_id=14 run_id=C-atraso-cache-1 request_no=8 charge_id=156 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=5 run_id=C-atraso-cache-1 request_no=3
+server-b-1  | chegada: jsonrpc_id=16 run_id=C-atraso-cache-1 request_no=9
+server-b-1  | commit: jsonrpc_id=16 run_id=C-atraso-cache-1 request_no=9 charge_id=157 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=16 charge_id=157
+server-b-1  | INFO:     172.19.0.5:57962 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=18 run_id=C-atraso-cache-1 request_no=10
+server-b-1  | commit: jsonrpc_id=18 run_id=C-atraso-cache-1 request_no=10 charge_id=159 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=18 charge_id=159
+server-a-1  | commit: jsonrpc_id=5 run_id=C-atraso-cache-1 request_no=3 charge_id=147 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=7 run_id=C-atraso-cache-1 request_no=4
+server-a-1  | commit: jsonrpc_id=7 run_id=C-atraso-cache-1 request_no=4 charge_id=149 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=9 run_id=C-atraso-cache-1 request_no=5
+server-a-1  | commit: jsonrpc_id=9 run_id=C-atraso-cache-1 request_no=5 charge_id=151 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=9 charge_id=151
+server-a-1  | INFO:     172.19.0.5:40104 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=11 run_id=C-atraso-cache-1 request_no=6
+server-a-1  | commit: jsonrpc_id=11 run_id=C-atraso-cache-1 request_no=6 charge_id=153 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=11 charge_id=153
+server-b-1  | INFO:     172.19.0.5:57962 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=20 run_id=C-atraso-cache-1 request_no=12
+server-b-1  | commit: jsonrpc_id=20 run_id=C-atraso-cache-1 request_no=12 charge_id=161 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=22 run_id=C-atraso-cache-1 request_no=13
+server-b-1  | commit: jsonrpc_id=22 run_id=C-atraso-cache-1 request_no=13 charge_id=163 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=24 run_id=C-atraso-cache-1 request_no=14
+server-b-1  | commit: jsonrpc_id=24 run_id=C-atraso-cache-1 request_no=14 charge_id=165 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=26 run_id=C-atraso-cache-1 request_no=14
+server-a-1  | INFO:     172.19.0.5:40104 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=13 run_id=C-atraso-cache-1 request_no=8
+server-a-1  | commit: jsonrpc_id=13 run_id=C-atraso-cache-1 request_no=8 charge_id=155 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=15 run_id=C-atraso-cache-1 request_no=8
+server-a-1  | cache: jsonrpc_id=15 run_id=C-atraso-cache-1 request_no=8 -> charge_id=155 (sem INSERT)
+server-a-1  | INFO:     172.19.0.5:40120 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=17 run_id=C-atraso-cache-1 request_no=10
+server-a-1  | commit: jsonrpc_id=17 run_id=C-atraso-cache-1 request_no=10 charge_id=158 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=19 run_id=C-atraso-cache-1 request_no=11
+server-a-1  | commit: jsonrpc_id=19 run_id=C-atraso-cache-1 request_no=11 charge_id=160 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=19 charge_id=160
+server-a-1  | INFO:     172.19.0.5:34510 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=21 run_id=C-atraso-cache-1 request_no=12
+server-a-1  | commit: jsonrpc_id=21 run_id=C-atraso-cache-1 request_no=12 charge_id=162 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=21 charge_id=162
+server-a-1  | INFO:     172.19.0.5:34510 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=23 run_id=C-atraso-cache-1 request_no=13
+server-a-1  | commit: jsonrpc_id=23 run_id=C-atraso-cache-1 request_no=13 charge_id=164 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=23 charge_id=164
+server-b-1  | cache: jsonrpc_id=26 run_id=C-atraso-cache-1 request_no=14 -> charge_id=165 (sem INSERT)
+server-a-1  | INFO:     172.19.0.5:34510 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=28 run_id=C-atraso-cache-1 request_no=16
+server-b-1  | commit: jsonrpc_id=28 run_id=C-atraso-cache-1 request_no=16 charge_id=168 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=28 charge_id=168
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=30 run_id=C-atraso-cache-1 request_no=18
+server-a-1  | chegada: jsonrpc_id=25 run_id=C-atraso-cache-1 request_no=14
+server-a-1  | commit: jsonrpc_id=25 run_id=C-atraso-cache-1 request_no=14 charge_id=166 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=27 run_id=C-atraso-cache-1 request_no=15
+server-a-1  | commit: jsonrpc_id=27 run_id=C-atraso-cache-1 request_no=15 charge_id=167 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=27 charge_id=167
+server-a-1  | INFO:     172.19.0.5:34524 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=29 run_id=C-atraso-cache-1 request_no=17
+server-a-1  | commit: jsonrpc_id=29 run_id=C-atraso-cache-1 request_no=17 charge_id=169 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=29 charge_id=169
+server-a-1  | INFO:     172.19.0.5:34524 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | commit: jsonrpc_id=30 run_id=C-atraso-cache-1 request_no=18 charge_id=170 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=30 charge_id=170
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=32 run_id=C-atraso-cache-1 request_no=20
+server-b-1  | commit: jsonrpc_id=32 run_id=C-atraso-cache-1 request_no=20 charge_id=172 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=32 charge_id=172
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=2 run_id=C-atraso-cache-2 request_no=1
+server-b-1  | commit: jsonrpc_id=2 run_id=C-atraso-cache-2 request_no=1 charge_id=173 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=2 charge_id=173
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=31 run_id=C-atraso-cache-1 request_no=19
+server-a-1  | commit: jsonrpc_id=31 run_id=C-atraso-cache-1 request_no=19 charge_id=171 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=31 charge_id=171
+server-a-1  | INFO:     172.19.0.5:34524 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | INFO:     172.19.0.5:34524 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=3 run_id=C-atraso-cache-2 request_no=2
+server-a-1  | commit: jsonrpc_id=3 run_id=C-atraso-cache-2 request_no=2 charge_id=174 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=5 run_id=C-atraso-cache-2 request_no=3
+server-a-1  | commit: jsonrpc_id=5 run_id=C-atraso-cache-2 request_no=3 charge_id=176 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=7 run_id=C-atraso-cache-2 request_no=4
+server-a-1  | commit: jsonrpc_id=7 run_id=C-atraso-cache-2 request_no=4 charge_id=178 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=7 charge_id=178
+server-a-1  | INFO:     172.19.0.5:43108 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=9 run_id=C-atraso-cache-2 request_no=5
+server-a-1  | commit: jsonrpc_id=9 run_id=C-atraso-cache-2 request_no=5 charge_id=180 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=9 charge_id=180
+server-a-1  | INFO:     172.19.0.5:43108 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=4 run_id=C-atraso-cache-2 request_no=2
+server-b-1  | commit: jsonrpc_id=4 run_id=C-atraso-cache-2 request_no=2 charge_id=175 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=4 charge_id=175
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=6 run_id=C-atraso-cache-2 request_no=3
+server-b-1  | commit: jsonrpc_id=6 run_id=C-atraso-cache-2 request_no=3 charge_id=177 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=6 charge_id=177
+server-b-1  | INFO:     172.19.0.5:45624 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=8 run_id=C-atraso-cache-2 request_no=5
+server-b-1  | commit: jsonrpc_id=8 run_id=C-atraso-cache-2 request_no=5 charge_id=179 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=10 run_id=C-atraso-cache-2 request_no=6
+server-b-1  | commit: jsonrpc_id=10 run_id=C-atraso-cache-2 request_no=6 charge_id=181 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=10 charge_id=181
+server-b-1  | INFO:     172.19.0.5:40588 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=12 run_id=C-atraso-cache-2 request_no=8
+server-b-1  | commit: jsonrpc_id=12 run_id=C-atraso-cache-2 request_no=8 charge_id=183 fault_injected=True
+server-b-1  | chegada: jsonrpc_id=14 run_id=C-atraso-cache-2 request_no=9
+server-b-1  | commit: jsonrpc_id=14 run_id=C-atraso-cache-2 request_no=9 charge_id=185 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=14 charge_id=185
+server-b-1  | INFO:     172.19.0.5:40594 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=16 run_id=C-atraso-cache-2 request_no=10
+server-b-1  | commit: jsonrpc_id=16 run_id=C-atraso-cache-2 request_no=10 charge_id=187 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=11 run_id=C-atraso-cache-2 request_no=7
+server-a-1  | commit: jsonrpc_id=11 run_id=C-atraso-cache-2 request_no=7 charge_id=182 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=11 charge_id=182
+server-a-1  | INFO:     172.19.0.5:43108 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=13 run_id=C-atraso-cache-2 request_no=8
+server-b-1  | chegada: jsonrpc_id=18 run_id=C-atraso-cache-2 request_no=11
+server-b-1  | commit: jsonrpc_id=18 run_id=C-atraso-cache-2 request_no=11 charge_id=188 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=18 charge_id=188
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=20 run_id=C-atraso-cache-2 request_no=13
+server-b-1  | commit: jsonrpc_id=20 run_id=C-atraso-cache-2 request_no=13 charge_id=190 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=20 charge_id=190
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=22 run_id=C-atraso-cache-2 request_no=14
+server-b-1  | commit: jsonrpc_id=22 run_id=C-atraso-cache-2 request_no=14 charge_id=192 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=22 charge_id=192
+server-a-1  | commit: jsonrpc_id=13 run_id=C-atraso-cache-2 request_no=8 charge_id=184 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=13 charge_id=184
+server-a-1  | INFO:     172.19.0.5:43108 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=15 run_id=C-atraso-cache-2 request_no=10
+server-a-1  | commit: jsonrpc_id=15 run_id=C-atraso-cache-2 request_no=10 charge_id=186 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=17 run_id=C-atraso-cache-2 request_no=10
+server-a-1  | cache: jsonrpc_id=17 run_id=C-atraso-cache-2 request_no=10 -> charge_id=186 (sem INSERT)
+server-a-1  | INFO:     172.19.0.5:55376 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=19 run_id=C-atraso-cache-2 request_no=12
+server-a-1  | commit: jsonrpc_id=19 run_id=C-atraso-cache-2 request_no=12 charge_id=189 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=19 charge_id=189
+server-a-1  | INFO:     172.19.0.5:55376 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=24 run_id=C-atraso-cache-2 request_no=16
+server-b-1  | commit: jsonrpc_id=24 run_id=C-atraso-cache-2 request_no=16 charge_id=194 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=24 charge_id=194
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=26 run_id=C-atraso-cache-2 request_no=18
+server-b-1  | commit: jsonrpc_id=26 run_id=C-atraso-cache-2 request_no=18 charge_id=196 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=26 charge_id=196
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=28 run_id=C-atraso-cache-2 request_no=20
+server-b-1  | commit: jsonrpc_id=28 run_id=C-atraso-cache-2 request_no=20 charge_id=198 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=28 charge_id=198
+server-b-1  | INFO:     172.19.0.5:58724 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=21 run_id=C-atraso-cache-2 request_no=14
+server-a-1  | commit: jsonrpc_id=21 run_id=C-atraso-cache-2 request_no=14 charge_id=191 fault_injected=True
+server-a-1  | chegada: jsonrpc_id=23 run_id=C-atraso-cache-2 request_no=15
+server-a-1  | commit: jsonrpc_id=23 run_id=C-atraso-cache-2 request_no=15 charge_id=193 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=23 charge_id=193
+server-a-1  | INFO:     172.19.0.5:55384 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=25 run_id=C-atraso-cache-2 request_no=17
+server-a-1  | commit: jsonrpc_id=25 run_id=C-atraso-cache-2 request_no=17 charge_id=195 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=25 charge_id=195
+server-a-1  | INFO:     172.19.0.5:55384 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=27 run_id=C-atraso-cache-2 request_no=19
+server-a-1  | commit: jsonrpc_id=27 run_id=C-atraso-cache-2 request_no=19 charge_id=197 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=27 charge_id=197
+server-a-1  | INFO:     172.19.0.5:55384 - "POST /mcp HTTP/1.1" 200 OK

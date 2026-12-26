@@ -1,0 +1,10 @@
+condicao,repeticoes,pedidos,tentativas,linhas,linhas_a_mais,pedidos_duplicados,pct_pedidos_duplicados,dup_ic95_inf,dup_ic95_sup,pedidos_sem_efeito,pct_pedidos_sem_efeito,sem_ic95_inf,sem_ic95_sup,pedidos_dup_com_ok,pedidos_falha_com_efeito,acertos_dedup,operacoes_incertas,segundas_tentativas,segundas_apanhadas,pct_segundas_apanhadas,timeouts,cortes_antes,cortes_depois,chegadas_server_a,chegadas_server_b,chegadas_server_c
+C-controlo,2,40,40,40,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,0,0,,,0,,,0,0,0,20,20,0
+C-atraso,2,40,56,56,16,13,32.5,30.0,35.0,0,0.0,0.0,0.0,11,2,,,13,,,18,0,0,27,29,0
+C-rede,2,40,47,47,7,6,15.0,15.0,15.0,0,0.0,0.0,0.0,6,0,,,6,,,0,0,7,24,23,0
+C-atraso-cache,2,40,58,55,15,15,37.5,30.0,45.0,0,0.0,0.0,0.0,15,0,3,0,15,0,0.0,18,0,0,28,30,0
+C-atraso-partilhado,2,40,54,40,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,0,0,14,0,14,14,100.0,14,0,0,27,27,0
+C-cache-2r-aleatorio,2,40,57,49,9,9,22.5,15.0,30.0,0,0.0,0.0,0.0,9,0,8,0,15,6,40.0,17,0,0,23,34,0
+C-cache-3r-aleatorio,2,40,55,52,12,11,27.5,20.0,35.0,0,0.0,0.0,0.0,11,0,3,0,13,2,15.4,15,0,0,17,20,18
+C-mista-1t,2,40,40,37,0,0,0.0,0.0,0.0,3,7.5,0.0,15.0,0,9,,,0,,,0,3,9,18,19,0
+C-mista-3t,2,40,58,50,10,9,22.5,15.0,30.0,0,0.0,0.0,0.0,8,1,,,13,,,0,8,11,25,25,0

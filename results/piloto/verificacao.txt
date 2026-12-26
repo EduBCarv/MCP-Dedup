@@ -1,0 +1,81 @@
+OK    geral: todas as condições presentes são conhecidas
+OK    C-controlo: tentativas no CSV = linhas no registo JSONL, pedido a pedido [40 e 40]
+OK    C-controlo: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-controlo: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-controlo: ensaio/medida corresponde ao pedido
+OK    C-controlo: sem chave de idempotência em _meta
+OK    C-controlo: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-controlo: chegadas = linhas em charges + acertos + operações incertas + recusadas [40 = 40 + 0 + 0 + 0]
+OK    C-controlo: sem duplicados nem pedidos sem efeito [0 duplicados, 0 sem efeito]
+OK    C-controlo: nenhum corte antes do servidor [0]
+OK    C-controlo: medida em Python = medida em SQL
+OK    C-atraso: tentativas no CSV = linhas no registo JSONL, pedido a pedido [56 e 56]
+OK    C-atraso: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-atraso: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-atraso: ensaio/medida corresponde ao pedido
+OK    C-atraso: sem chave de idempotência em _meta
+OK    C-atraso: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-atraso: chegadas = linhas em charges + acertos + operações incertas + recusadas [56 = 56 + 0 + 0 + 0]
+OK    C-atraso: nenhum corte antes do servidor [0]
+OK    C-atraso: medida em Python = medida em SQL
+OK    C-rede: tentativas no CSV = linhas no registo JSONL, pedido a pedido [47 e 47]
+OK    C-rede: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-rede: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-rede: ensaio/medida corresponde ao pedido
+OK    C-rede: sem chave de idempotência em _meta
+OK    C-rede: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-rede: chegadas = linhas em charges + acertos + operações incertas + recusadas [47 = 47 + 0 + 0 + 0]
+OK    C-rede: nenhum corte antes do servidor [0]
+OK    C-rede: medida em Python = medida em SQL
+OK    C-atraso-cache: tentativas no CSV = linhas no registo JSONL, pedido a pedido [58 e 58]
+OK    C-atraso-cache: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-atraso-cache: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-atraso-cache: ensaio/medida corresponde ao pedido
+OK    C-atraso-cache: chave de idempotência igual nas tentativas de cada pedido e diferente entre pedidos [40 chaves, 40 pedidos]
+OK    C-atraso-cache: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-atraso-cache: chegadas = linhas em charges + acertos + operações incertas + recusadas [58 = 55 + 3 + 0 + 0]
+OK    C-atraso-cache: nenhum corte antes do servidor [0]
+OK    C-atraso-cache: medida em Python = medida em SQL
+OK    C-atraso-partilhado: tentativas no CSV = linhas no registo JSONL, pedido a pedido [54 e 54]
+OK    C-atraso-partilhado: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-atraso-partilhado: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-atraso-partilhado: ensaio/medida corresponde ao pedido
+OK    C-atraso-partilhado: chave de idempotência igual nas tentativas de cada pedido e diferente entre pedidos [40 chaves, 40 pedidos]
+OK    C-atraso-partilhado: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-atraso-partilhado: chegadas = linhas em charges + acertos + operações incertas + recusadas [54 = 40 + 14 + 0 + 0]
+OK    C-atraso-partilhado: nenhum corte antes do servidor [0]
+OK    C-atraso-partilhado: medida em Python = medida em SQL
+OK    C-cache-2r-aleatorio: tentativas no CSV = linhas no registo JSONL, pedido a pedido [57 e 57]
+OK    C-cache-2r-aleatorio: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-cache-2r-aleatorio: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-cache-2r-aleatorio: ensaio/medida corresponde ao pedido
+OK    C-cache-2r-aleatorio: chave de idempotência igual nas tentativas de cada pedido e diferente entre pedidos [40 chaves, 40 pedidos]
+OK    C-cache-2r-aleatorio: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-cache-2r-aleatorio: chegadas = linhas em charges + acertos + operações incertas + recusadas [57 = 49 + 8 + 0 + 0]
+OK    C-cache-2r-aleatorio: nenhum corte antes do servidor [0]
+OK    C-cache-2r-aleatorio: medida em Python = medida em SQL
+OK    C-cache-3r-aleatorio: tentativas no CSV = linhas no registo JSONL, pedido a pedido [55 e 55]
+OK    C-cache-3r-aleatorio: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-cache-3r-aleatorio: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-cache-3r-aleatorio: ensaio/medida corresponde ao pedido
+OK    C-cache-3r-aleatorio: chave de idempotência igual nas tentativas de cada pedido e diferente entre pedidos [40 chaves, 40 pedidos]
+OK    C-cache-3r-aleatorio: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-cache-3r-aleatorio: chegadas = linhas em charges + acertos + operações incertas + recusadas [55 = 52 + 3 + 0 + 0]
+OK    C-cache-3r-aleatorio: nenhum corte antes do servidor [0]
+OK    C-cache-3r-aleatorio: medida em Python = medida em SQL
+OK    C-mista-1t: tentativas no CSV = linhas no registo JSONL, pedido a pedido [40 e 40]
+OK    C-mista-1t: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-mista-1t: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-mista-1t: ensaio/medida corresponde ao pedido
+OK    C-mista-1t: sem chave de idempotência em _meta
+OK    C-mista-1t: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-mista-1t: chegadas = linhas em charges + acertos + operações incertas + recusadas [37 = 37 + 0 + 0 + 0]
+OK    C-mista-1t: medida em Python = medida em SQL
+OK    C-mista-3t: tentativas no CSV = linhas no registo JSONL, pedido a pedido [58 e 58]
+OK    C-mista-3t: cada tentativa tem um id JSON-RPC diferente (dentro da repetição)
+OK    C-mista-3t: argumentos iguais em todos os pedidos e tentativas [{"amount_cents": 1000}]
+OK    C-mista-3t: ensaio/medida corresponde ao pedido
+OK    C-mista-3t: sem chave de idempotência em _meta
+OK    C-mista-3t: todas as tentativas com resposta ou timeout chegaram a uma réplica
+OK    C-mista-3t: chegadas = linhas em charges + acertos + operações incertas + recusadas [50 = 50 + 0 + 0 + 0]
+OK    C-mista-3t: medida em Python = medida em SQL

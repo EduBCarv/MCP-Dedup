@@ -1,0 +1,64 @@
+ Container ensaio-mcp-client-run-32b1a469a27f Creating 
+ Container ensaio-mcp-client-run-32b1a469a27f Created 
+2026-12-26 17:25:31,490 C-atraso-cache-1 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.023 s) [charge_id=144 replica=server-b]
+2026-12-26 17:25:33,498 C-atraso-cache-1 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.007 s)
+2026-12-26 17:25:33,507 C-atraso-cache-1 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.009 s) [charge_id=146 replica=server-b]
+2026-12-26 17:25:35,510 C-atraso-cache-1 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.002 s)
+2026-12-26 17:25:35,513 C-atraso-cache-1 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.004 s) [charge_id=148 replica=server-b]
+2026-12-26 17:25:37,517 C-atraso-cache-1 pedido 4 tentativa 1/3 jsonrpc_id=7 -> timeout (2.004 s)
+2026-12-26 17:25:37,526 C-atraso-cache-1 pedido 4 tentativa 2/3 jsonrpc_id=8 -> ok (0.008 s) [charge_id=150 replica=server-b]
+2026-12-26 17:25:37,531 C-atraso-cache-1 pedido 5 tentativa 1/3 jsonrpc_id=9 -> ok (0.005 s) [charge_id=151 replica=server-a]
+2026-12-26 17:25:39,534 C-atraso-cache-1 pedido 6 tentativa 1/3 jsonrpc_id=10 -> timeout (2.003 s)
+2026-12-26 17:25:39,545 C-atraso-cache-1 pedido 6 tentativa 2/3 jsonrpc_id=11 -> ok (0.011 s) [charge_id=153 replica=server-a]
+2026-12-26 17:25:39,551 C-atraso-cache-1 pedido 7 tentativa 1/3 jsonrpc_id=12 -> ok (0.006 s) [charge_id=154 replica=server-b]
+2026-12-26 17:25:41,557 C-atraso-cache-1 pedido 8 tentativa 1/3 jsonrpc_id=13 -> timeout (2.006 s)
+2026-12-26 17:25:43,568 C-atraso-cache-1 pedido 8 tentativa 2/3 jsonrpc_id=14 -> timeout (2.011 s)
+2026-12-26 17:25:43,576 C-atraso-cache-1 pedido 8 tentativa 3/3 jsonrpc_id=15 -> ok (0.007 s) [charge_id=155 replica=server-a]
+2026-12-26 17:25:43,582 C-atraso-cache-1 pedido 9 tentativa 1/3 jsonrpc_id=16 -> ok (0.007 s) [charge_id=157 replica=server-b]
+2026-12-26 17:25:45,587 C-atraso-cache-1 pedido 10 tentativa 1/3 jsonrpc_id=17 -> timeout (2.005 s)
+2026-12-26 17:25:45,600 C-atraso-cache-1 pedido 10 tentativa 2/3 jsonrpc_id=18 -> ok (0.013 s) [charge_id=159 replica=server-b]
+2026-12-26 17:25:45,609 C-atraso-cache-1 pedido 11 tentativa 1/3 jsonrpc_id=19 -> ok (0.009 s) [charge_id=160 replica=server-a]
+2026-12-26 17:25:47,616 C-atraso-cache-1 pedido 12 tentativa 1/3 jsonrpc_id=20 -> timeout (2.006 s)
+2026-12-26 17:25:47,627 C-atraso-cache-1 pedido 12 tentativa 2/3 jsonrpc_id=21 -> ok (0.011 s) [charge_id=162 replica=server-a]
+2026-12-26 17:25:49,632 C-atraso-cache-1 pedido 13 tentativa 1/3 jsonrpc_id=22 -> timeout (2.005 s)
+2026-12-26 17:25:49,644 C-atraso-cache-1 pedido 13 tentativa 2/3 jsonrpc_id=23 -> ok (0.011 s) [charge_id=164 replica=server-a]
+2026-12-26 17:25:51,649 C-atraso-cache-1 pedido 14 tentativa 1/3 jsonrpc_id=24 -> timeout (2.005 s)
+2026-12-26 17:25:53,665 C-atraso-cache-1 pedido 14 tentativa 2/3 jsonrpc_id=25 -> timeout (2.017 s)
+2026-12-26 17:25:53,676 C-atraso-cache-1 pedido 14 tentativa 3/3 jsonrpc_id=26 -> ok (0.011 s) [charge_id=165 replica=server-b]
+2026-12-26 17:25:53,685 C-atraso-cache-1 pedido 15 tentativa 1/3 jsonrpc_id=27 -> ok (0.009 s) [charge_id=167 replica=server-a]
+2026-12-26 17:25:53,692 C-atraso-cache-1 pedido 16 tentativa 1/3 jsonrpc_id=28 -> ok (0.006 s) [charge_id=168 replica=server-b]
+2026-12-26 17:25:53,696 C-atraso-cache-1 pedido 17 tentativa 1/3 jsonrpc_id=29 -> ok (0.004 s) [charge_id=169 replica=server-a]
+2026-12-26 17:25:53,700 C-atraso-cache-1 pedido 18 tentativa 1/3 jsonrpc_id=30 -> ok (0.004 s) [charge_id=170 replica=server-b]
+2026-12-26 17:25:53,704 C-atraso-cache-1 pedido 19 tentativa 1/3 jsonrpc_id=31 -> ok (0.004 s) [charge_id=171 replica=server-a]
+2026-12-26 17:25:53,707 C-atraso-cache-1 pedido 20 tentativa 1/3 jsonrpc_id=32 -> ok (0.003 s) [charge_id=172 replica=server-b]
+2026-12-26 17:25:53,708 C-atraso-cache-1: 20 pedidos lógicos, 31 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-cache.csv
+ Container ensaio-mcp-client-run-3f49c0d39089 Creating 
+ Container ensaio-mcp-client-run-3f49c0d39089 Created 
+2026-12-26 17:25:54,510 C-atraso-cache-2 pedido 1 tentativa 1/3 jsonrpc_id=2 -> ok (0.021 s) [charge_id=173 replica=server-b]
+2026-12-26 17:25:56,522 C-atraso-cache-2 pedido 2 tentativa 1/3 jsonrpc_id=3 -> timeout (2.012 s)
+2026-12-26 17:25:56,532 C-atraso-cache-2 pedido 2 tentativa 2/3 jsonrpc_id=4 -> ok (0.010 s) [charge_id=175 replica=server-b]
+2026-12-26 17:25:58,537 C-atraso-cache-2 pedido 3 tentativa 1/3 jsonrpc_id=5 -> timeout (2.005 s)
+2026-12-26 17:25:58,549 C-atraso-cache-2 pedido 3 tentativa 2/3 jsonrpc_id=6 -> ok (0.011 s) [charge_id=177 replica=server-b]
+2026-12-26 17:25:58,556 C-atraso-cache-2 pedido 4 tentativa 1/3 jsonrpc_id=7 -> ok (0.008 s) [charge_id=178 replica=server-a]
+2026-12-26 17:26:00,562 C-atraso-cache-2 pedido 5 tentativa 1/3 jsonrpc_id=8 -> timeout (2.005 s)
+2026-12-26 17:26:00,571 C-atraso-cache-2 pedido 5 tentativa 2/3 jsonrpc_id=9 -> ok (0.009 s) [charge_id=180 replica=server-a]
+2026-12-26 17:26:00,576 C-atraso-cache-2 pedido 6 tentativa 1/3 jsonrpc_id=10 -> ok (0.006 s) [charge_id=181 replica=server-b]
+2026-12-26 17:26:00,580 C-atraso-cache-2 pedido 7 tentativa 1/3 jsonrpc_id=11 -> ok (0.004 s) [charge_id=182 replica=server-a]
+2026-12-26 17:26:02,583 C-atraso-cache-2 pedido 8 tentativa 1/3 jsonrpc_id=12 -> timeout (2.003 s)
+2026-12-26 17:26:02,593 C-atraso-cache-2 pedido 8 tentativa 2/3 jsonrpc_id=13 -> ok (0.010 s) [charge_id=184 replica=server-a]
+2026-12-26 17:26:02,599 C-atraso-cache-2 pedido 9 tentativa 1/3 jsonrpc_id=14 -> ok (0.006 s) [charge_id=185 replica=server-b]
+2026-12-26 17:26:04,607 C-atraso-cache-2 pedido 10 tentativa 1/3 jsonrpc_id=15 -> timeout (2.008 s)
+2026-12-26 17:26:06,612 C-atraso-cache-2 pedido 10 tentativa 2/3 jsonrpc_id=16 -> timeout (2.004 s)
+2026-12-26 17:26:06,618 C-atraso-cache-2 pedido 10 tentativa 3/3 jsonrpc_id=17 -> ok (0.006 s) [charge_id=186 replica=server-a]
+2026-12-26 17:26:06,623 C-atraso-cache-2 pedido 11 tentativa 1/3 jsonrpc_id=18 -> ok (0.005 s) [charge_id=188 replica=server-b]
+2026-12-26 17:26:06,627 C-atraso-cache-2 pedido 12 tentativa 1/3 jsonrpc_id=19 -> ok (0.004 s) [charge_id=189 replica=server-a]
+2026-12-26 17:26:06,630 C-atraso-cache-2 pedido 13 tentativa 1/3 jsonrpc_id=20 -> ok (0.003 s) [charge_id=190 replica=server-b]
+2026-12-26 17:26:08,634 C-atraso-cache-2 pedido 14 tentativa 1/3 jsonrpc_id=21 -> timeout (2.004 s)
+2026-12-26 17:26:08,641 C-atraso-cache-2 pedido 14 tentativa 2/3 jsonrpc_id=22 -> ok (0.007 s) [charge_id=192 replica=server-b]
+2026-12-26 17:26:08,646 C-atraso-cache-2 pedido 15 tentativa 1/3 jsonrpc_id=23 -> ok (0.005 s) [charge_id=193 replica=server-a]
+2026-12-26 17:26:08,650 C-atraso-cache-2 pedido 16 tentativa 1/3 jsonrpc_id=24 -> ok (0.003 s) [charge_id=194 replica=server-b]
+2026-12-26 17:26:08,653 C-atraso-cache-2 pedido 17 tentativa 1/3 jsonrpc_id=25 -> ok (0.003 s) [charge_id=195 replica=server-a]
+2026-12-26 17:26:08,655 C-atraso-cache-2 pedido 18 tentativa 1/3 jsonrpc_id=26 -> ok (0.003 s) [charge_id=196 replica=server-b]
+2026-12-26 17:26:08,658 C-atraso-cache-2 pedido 19 tentativa 1/3 jsonrpc_id=27 -> ok (0.003 s) [charge_id=197 replica=server-a]
+2026-12-26 17:26:08,660 C-atraso-cache-2 pedido 20 tentativa 1/3 jsonrpc_id=28 -> ok (0.002 s) [charge_id=198 replica=server-b]
+2026-12-26 17:26:08,661 C-atraso-cache-2: 20 pedidos lógicos, 27 tentativas (tools/call), resultados finais {'ok': 20}, cortes de ligação 0 (+0 no aquecimento), POSTs extra 0 -> /results/piloto/C-atraso-cache.csv

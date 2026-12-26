@@ -1,0 +1,202 @@
+server-b-1  | chegada: jsonrpc_id=2 run_id=C-mista-3t-1 request_no=1
+server-b-1  | commit: jsonrpc_id=2 run_id=C-mista-3t-1 request_no=1 charge_id=377 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=2 charge_id=377
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=5 run_id=C-mista-3t-1 request_no=2
+server-b-1  | commit: jsonrpc_id=5 run_id=C-mista-3t-1 request_no=2 charge_id=379 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=5 charge_id=379
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=7 run_id=C-mista-3t-1 request_no=4
+server-b-1  | commit: jsonrpc_id=7 run_id=C-mista-3t-1 request_no=4 charge_id=381 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=7 charge_id=381
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=10 run_id=C-mista-3t-1 request_no=6
+server-b-1  | commit: jsonrpc_id=10 run_id=C-mista-3t-1 request_no=6 charge_id=383 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=10 charge_id=383
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=12 run_id=C-mista-3t-1 request_no=7
+server-b-1  | commit: jsonrpc_id=12 run_id=C-mista-3t-1 request_no=7 charge_id=385 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=12 charge_id=385
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=14 run_id=C-mista-3t-1 request_no=9
+server-b-1  | commit: jsonrpc_id=14 run_id=C-mista-3t-1 request_no=9 charge_id=387 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=14 charge_id=387
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=4 run_id=C-mista-3t-1 request_no=1
+server-a-1  | commit: jsonrpc_id=4 run_id=C-mista-3t-1 request_no=1 charge_id=378 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=4 charge_id=378
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=6 run_id=C-mista-3t-1 request_no=3
+server-a-1  | commit: jsonrpc_id=6 run_id=C-mista-3t-1 request_no=3 charge_id=380 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=6 charge_id=380
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=8 run_id=C-mista-3t-1 request_no=5
+server-a-1  | commit: jsonrpc_id=8 run_id=C-mista-3t-1 request_no=5 charge_id=382 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=8 charge_id=382
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=16 run_id=C-mista-3t-1 request_no=10
+server-b-1  | commit: jsonrpc_id=16 run_id=C-mista-3t-1 request_no=10 charge_id=389 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=16 charge_id=389
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=18 run_id=C-mista-3t-1 request_no=12
+server-b-1  | commit: jsonrpc_id=18 run_id=C-mista-3t-1 request_no=12 charge_id=391 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=18 charge_id=391
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=20 run_id=C-mista-3t-1 request_no=14
+server-b-1  | commit: jsonrpc_id=20 run_id=C-mista-3t-1 request_no=14 charge_id=393 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=20 charge_id=393
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=11 run_id=C-mista-3t-1 request_no=7
+server-a-1  | commit: jsonrpc_id=11 run_id=C-mista-3t-1 request_no=7 charge_id=384 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=11 charge_id=384
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=13 run_id=C-mista-3t-1 request_no=8
+server-a-1  | commit: jsonrpc_id=13 run_id=C-mista-3t-1 request_no=8 charge_id=386 fault_injected=False
+server-b-1  | chegada: jsonrpc_id=22 run_id=C-mista-3t-1 request_no=15
+server-b-1  | commit: jsonrpc_id=22 run_id=C-mista-3t-1 request_no=15 charge_id=395 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=22 charge_id=395
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=24 run_id=C-mista-3t-1 request_no=17
+server-a-1  | resposta: jsonrpc_id=13 charge_id=386
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=15 run_id=C-mista-3t-1 request_no=9
+server-a-1  | commit: jsonrpc_id=15 run_id=C-mista-3t-1 request_no=9 charge_id=388 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=15 charge_id=388
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=17 run_id=C-mista-3t-1 request_no=11
+server-a-1  | commit: jsonrpc_id=17 run_id=C-mista-3t-1 request_no=11 charge_id=390 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=17 charge_id=390
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=19 run_id=C-mista-3t-1 request_no=13
+server-a-1  | commit: jsonrpc_id=19 run_id=C-mista-3t-1 request_no=13 charge_id=392 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=19 charge_id=392
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=21 run_id=C-mista-3t-1 request_no=14
+server-a-1  | commit: jsonrpc_id=21 run_id=C-mista-3t-1 request_no=14 charge_id=394 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=21 charge_id=394
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=23 run_id=C-mista-3t-1 request_no=16
+server-a-1  | commit: jsonrpc_id=23 run_id=C-mista-3t-1 request_no=16 charge_id=396 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=23 charge_id=396
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=25 run_id=C-mista-3t-1 request_no=18
+server-a-1  | commit: jsonrpc_id=25 run_id=C-mista-3t-1 request_no=18 charge_id=398 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=25 charge_id=398
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=27 run_id=C-mista-3t-1 request_no=19
+server-a-1  | commit: jsonrpc_id=27 run_id=C-mista-3t-1 request_no=19 charge_id=400 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=27 charge_id=400
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=29 run_id=C-mista-3t-1 request_no=20
+server-a-1  | commit: jsonrpc_id=29 run_id=C-mista-3t-1 request_no=20 charge_id=402 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=29 charge_id=402
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=2 run_id=C-mista-3t-2 request_no=1
+server-a-1  | commit: jsonrpc_id=2 run_id=C-mista-3t-2 request_no=1 charge_id=403 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=2 charge_id=403
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=5 run_id=C-mista-3t-2 request_no=2
+server-a-1  | commit: jsonrpc_id=5 run_id=C-mista-3t-2 request_no=2 charge_id=405 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=5 charge_id=405
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=9 run_id=C-mista-3t-2 request_no=4
+server-a-1  | commit: jsonrpc_id=9 run_id=C-mista-3t-2 request_no=4 charge_id=407 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=9 charge_id=407
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=11 run_id=C-mista-3t-2 request_no=6
+server-a-1  | commit: jsonrpc_id=11 run_id=C-mista-3t-2 request_no=6 charge_id=409 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=11 charge_id=409
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=13 run_id=C-mista-3t-2 request_no=8
+server-a-1  | commit: jsonrpc_id=13 run_id=C-mista-3t-2 request_no=8 charge_id=411 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=13 charge_id=411
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=15 run_id=C-mista-3t-2 request_no=8
+server-a-1  | commit: jsonrpc_id=15 run_id=C-mista-3t-2 request_no=8 charge_id=413 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=15 charge_id=413
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=18 run_id=C-mista-3t-2 request_no=9
+server-a-1  | commit: jsonrpc_id=18 run_id=C-mista-3t-2 request_no=9 charge_id=415 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=18 charge_id=415
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=21 run_id=C-mista-3t-2 request_no=11
+server-a-1  | commit: jsonrpc_id=21 run_id=C-mista-3t-2 request_no=11 charge_id=417 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=21 charge_id=417
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=24 run_id=C-mista-3t-2 request_no=13
+server-a-1  | commit: jsonrpc_id=24 run_id=C-mista-3t-2 request_no=13 charge_id=419 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=24 charge_id=419
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | commit: jsonrpc_id=24 run_id=C-mista-3t-1 request_no=17 charge_id=397 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=24 charge_id=397
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=26 run_id=C-mista-3t-1 request_no=18
+server-b-1  | commit: jsonrpc_id=26 run_id=C-mista-3t-1 request_no=18 charge_id=399 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=26 charge_id=399
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=28 run_id=C-mista-3t-1 request_no=19
+server-b-1  | commit: jsonrpc_id=28 run_id=C-mista-3t-1 request_no=19 charge_id=401 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=28 charge_id=401
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=4 run_id=C-mista-3t-2 request_no=1
+server-b-1  | commit: jsonrpc_id=4 run_id=C-mista-3t-2 request_no=1 charge_id=404 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=4 charge_id=404
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=6 run_id=C-mista-3t-2 request_no=3
+server-b-1  | commit: jsonrpc_id=6 run_id=C-mista-3t-2 request_no=3 charge_id=406 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=6 charge_id=406
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=10 run_id=C-mista-3t-2 request_no=5
+server-b-1  | commit: jsonrpc_id=10 run_id=C-mista-3t-2 request_no=5 charge_id=408 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=10 charge_id=408
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=12 run_id=C-mista-3t-2 request_no=7
+server-b-1  | commit: jsonrpc_id=12 run_id=C-mista-3t-2 request_no=7 charge_id=410 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=12 charge_id=410
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=14 run_id=C-mista-3t-2 request_no=8
+server-b-1  | commit: jsonrpc_id=14 run_id=C-mista-3t-2 request_no=8 charge_id=412 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=14 charge_id=412
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=17 run_id=C-mista-3t-2 request_no=9
+server-b-1  | commit: jsonrpc_id=17 run_id=C-mista-3t-2 request_no=9 charge_id=414 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=17 charge_id=414
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=20 run_id=C-mista-3t-2 request_no=10
+server-b-1  | commit: jsonrpc_id=20 run_id=C-mista-3t-2 request_no=10 charge_id=416 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=20 charge_id=416
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=23 run_id=C-mista-3t-2 request_no=12
+server-b-1  | commit: jsonrpc_id=23 run_id=C-mista-3t-2 request_no=12 charge_id=418 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=23 charge_id=418
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=26 run_id=C-mista-3t-2 request_no=15
+server-a-1  | commit: jsonrpc_id=26 run_id=C-mista-3t-2 request_no=15 charge_id=421 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=26 charge_id=421
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=28 run_id=C-mista-3t-2 request_no=17
+server-b-1  | chegada: jsonrpc_id=25 run_id=C-mista-3t-2 request_no=14
+server-a-1  | commit: jsonrpc_id=28 run_id=C-mista-3t-2 request_no=17 charge_id=423 fault_injected=False
+server-b-1  | commit: jsonrpc_id=25 run_id=C-mista-3t-2 request_no=14 charge_id=420 fault_injected=False
+server-a-1  | resposta: jsonrpc_id=28 charge_id=423
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | chegada: jsonrpc_id=30 run_id=C-mista-3t-2 request_no=19
+server-a-1  | commit: jsonrpc_id=30 run_id=C-mista-3t-2 request_no=19 charge_id=425 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=25 charge_id=420
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=27 run_id=C-mista-3t-2 request_no=16
+server-b-1  | commit: jsonrpc_id=27 run_id=C-mista-3t-2 request_no=16 charge_id=422 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=27 charge_id=422
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=29 run_id=C-mista-3t-2 request_no=18
+server-b-1  | commit: jsonrpc_id=29 run_id=C-mista-3t-2 request_no=18 charge_id=424 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=29 charge_id=424
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-b-1  | chegada: jsonrpc_id=31 run_id=C-mista-3t-2 request_no=20
+server-b-1  | commit: jsonrpc_id=31 run_id=C-mista-3t-2 request_no=20 charge_id=426 fault_injected=False
+server-b-1  | resposta: jsonrpc_id=31 charge_id=426
+server-b-1  | INFO:     172.19.0.5:38552 - "POST /mcp HTTP/1.1" 200 OK
+server-a-1  | resposta: jsonrpc_id=30 charge_id=425
+server-a-1  | INFO:     172.19.0.5:34406 - "POST /mcp HTTP/1.1" 200 OK

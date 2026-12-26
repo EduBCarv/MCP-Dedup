@@ -1,0 +1,14 @@
+2026-12-26 17:22:53 ensaio: CONDICOES='T-corte-antes' REPETICOES=5 PEDIDOS=20 TIMEOUT_S=2 TENTATIVAS=3 ATRASO_MS=3000 PROB_ATRASO=0.3 SEMENTE=42 TOXICIDADE=0.3 P_ANTES=0.15 P_DEPOIS=0.15 (toxicidade depois: 0.176471) LATENCIA=0 RECRIAR_BD=1 RESULTADOS=results/verificacao
+2026-12-26 17:22:53 a recriar a pilha com a base de dados vazia
+2026-12-26 17:23:08 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:23:08 toxics no proxy mcp: corte_antes type=reset_peer stream=upstream toxicity=1.00 attributes=[ timeout=0 ] 
+2026-12-26 17:23:08 T-corte-antes: início (5 repetições x 20 pedidos, timeout 2s, 3 tentativas)
+2026-12-26 17:23:09 T-corte-antes-1: 20 pedidos lógicos, 60 tentativas (tools/call), resultados finais {'esgotado': 20}, cortes de ligação 60 (+0 no aquecimento), POSTs extra 0 -> /results/verificacao/T-corte-antes.csv
+2026-12-26 17:23:10 T-corte-antes-2: 20 pedidos lógicos, 60 tentativas (tools/call), resultados finais {'esgotado': 20}, cortes de ligação 60 (+0 no aquecimento), POSTs extra 0 -> /results/verificacao/T-corte-antes.csv
+2026-12-26 17:23:10 T-corte-antes-3: 20 pedidos lógicos, 60 tentativas (tools/call), resultados finais {'esgotado': 20}, cortes de ligação 60 (+0 no aquecimento), POSTs extra 0 -> /results/verificacao/T-corte-antes.csv
+2026-12-26 17:23:11 T-corte-antes-4: 20 pedidos lógicos, 60 tentativas (tools/call), resultados finais {'esgotado': 20}, cortes de ligação 60 (+0 no aquecimento), POSTs extra 0 -> /results/verificacao/T-corte-antes.csv
+2026-12-26 17:23:12 T-corte-antes-5: 20 pedidos lógicos, 60 tentativas (tools/call), resultados finais {'esgotado': 20}, cortes de ligação 60 (+0 no aquecimento), POSTs extra 0 -> /results/verificacao/T-corte-antes.csv
+2026-12-26 17:23:12 T-corte-antes: fim; linhas na tabela: 0; chegadas às réplicas: 0 ()
+2026-12-26 17:23:19 2 réplicas com FAULT_DELAY_MS=0 FAULT_PROB=0.3 FAULT_SEED=42 DEDUP=nenhuma; nginx: upstream mcp_replicas { server server-a:8000; server server-b:8000; } 
+2026-12-26 17:23:19 toxics no proxy mcp: nenhum
+2026-12-26 17:23:19 ensaio: concluído
