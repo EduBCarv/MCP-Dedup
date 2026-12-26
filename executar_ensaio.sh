@@ -23,7 +23,8 @@
 #   TENTATIVAS  (3)    máximo de tentativas por pedido (C-mista-1t usa sempre 1)
 #   ATRASO_MS   (3000) atraso pós-commit nas condições com atraso
 #   PROB_ATRASO (0.3)  probabilidade de injetar o atraso em cada chamada
-#   SEMENTE     (42)   semente do sorteio do atraso nas réplicas
+#   SEMENTE     (2026) semente do sorteio do atraso nas réplicas; a v2 e o piloto da v3
+#                      usaram a 42 (o motivo da mudança está em previsoes_v3.md)
 #   TOXICIDADE  (0.3)  probabilidade do corte depois do efeito em C-rede, por ligação
 #   P_ANTES     (0.15) C-mista: proporção das tentativas cortadas antes do servidor
 #   P_DEPOIS    (0.15) C-mista: proporção das tentativas cortadas depois do efeito
@@ -63,7 +64,7 @@ TIMEOUT_S=${TIMEOUT_S:-2}
 TENTATIVAS=${TENTATIVAS:-3}
 ATRASO_MS=${ATRASO_MS:-3000}
 PROB_ATRASO=${PROB_ATRASO:-0.3}
-SEMENTE=${SEMENTE:-42}
+SEMENTE=${SEMENTE:-2026}
 TOXICIDADE=${TOXICIDADE:-0.3}
 P_ANTES=${P_ANTES:-0.15}
 P_DEPOIS=${P_DEPOIS:-0.15}
@@ -108,6 +109,8 @@ preparar_pilha() {
     fi
     compose_tudo build --quiet
     FAULT_DELAY_MS=0 DEDUP=nenhuma docker compose up -d --wait
+    log "no início: $(psql_ensaio -c "SELECT count(*) FROM charges;") linhas em charges," \
+        "$(psql_ensaio -c "SELECT count(*) FROM registo_operacoes;") em registo_operacoes"
 }
 
 # Valores de uma condição sem falhas; cada condição muda só o que lhe interessa.
