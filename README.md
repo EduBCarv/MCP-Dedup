@@ -735,6 +735,9 @@ not store `run_id` or `request_no`: it only knows what a real tool would know.
 - **No operation was left uncertain.** The path in which a reserved key is not completed,
   and the retry gets an explicit error, was only tested separately, outside the measured
   conditions.
+- **Registry entries never expire.** A late retry always finds the entry. If entries were
+  deleted after a period, a later retry with the same key would create a second charge,
+  because the `charges` table does not store the key. This was not tested.
 - **Deduplication depends on the client.** The key only works because the experiment
   client creates it and repeats it in every attempt. The SDK does not do that on its own.
 - **There are no concurrent requests.** Two attempts of the same request are never in
@@ -1484,6 +1487,10 @@ Não há restrição `UNIQUE` em `(run_id, request_no)`, de propósito. O regist
 - **Nenhuma operação ficou incerta.** O caminho em que uma chave reservada não é concluída,
   e a repetição recebe um erro explícito, só foi testado à parte, fora das condições
   medidas.
+- **As entradas do registo nunca expiram.** Uma repetição tardia encontra sempre a entrada.
+  Se as entradas fossem apagadas ao fim de algum tempo, uma repetição posterior com a mesma
+  chave criava uma segunda cobrança, porque a tabela `charges` não guarda a chave. Isto não
+  foi testado.
 - **A deduplicação depende do cliente.** A chave só funciona porque o cliente de ensaio a
   cria e a repete em todas as tentativas. O SDK não faz isso sozinho.
 - **Não há pedidos concorrentes.** Duas tentativas do mesmo pedido nunca estão em curso ao
